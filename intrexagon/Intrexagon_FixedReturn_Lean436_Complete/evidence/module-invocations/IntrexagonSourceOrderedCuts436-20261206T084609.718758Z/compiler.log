@@ -1,5 +1,0 @@
-IntrexagonSourceOrderedCuts436.lean:35:23: error: unexpected token 'protected'; expected rcasesPat
-IntrexagonSourceOrderedCuts436.lean:35:4: error: Unexpected syntax
-  failed to pretty print term (use 'set_option pp.rawOnError true' for raw representation)
-IntrexagonSourceOrderedCuts436.lean:35:32: error: unexpected token '⟩'; expected 'lemma'
-IntrexagonSourceOrderedCuts436.lean:70:23: error: unexpected identifier; expected 'lemma'

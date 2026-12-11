@@ -1,3 +1,0 @@
-'KnotRemanence.Oriented.ClassicalTame.finite_type_knot_remanence_on_tame_types' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]

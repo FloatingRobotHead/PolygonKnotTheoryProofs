@@ -1,3 +1,0 @@
-COMMAND: ['/workspace/scratch/2b95c89360f4/work/fixed_return/environment/runtime/lean-4.36.0-linux/bin/lake', 'env', 'lean', '-s', '65536', '-Dbackward.isDefEq.respectTransparency=false', '-Dbackward.isDefEq.respectTransparency.types=false', '-Dbackward.isDefEq.respectTransparency.instanceSearchTypes=false', '-Dbackward.defeqAttrib.useBackward=true', '-Dbackward.whnf.reducibleClassField=true', '-DmaxHeartbeats=800000', 'Intrexagon/FixedReturn/ResolutionProfile.lean']
-
-EXIT: 0

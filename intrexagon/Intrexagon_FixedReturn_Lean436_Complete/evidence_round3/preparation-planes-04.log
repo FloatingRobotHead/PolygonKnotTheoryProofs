@@ -1,6 +1,0 @@
-Intrexagon/FixedReturn/PreparationPlanes.lean:218:6: error: Type mismatch: After simplification, term
-  hs
- has type
-  s ∈ {s | Q (K.curve s) - Q (K.curve a) = 0}
-but is expected to have type
-  Q (K.curve s) - Q (K.curve a) = 0

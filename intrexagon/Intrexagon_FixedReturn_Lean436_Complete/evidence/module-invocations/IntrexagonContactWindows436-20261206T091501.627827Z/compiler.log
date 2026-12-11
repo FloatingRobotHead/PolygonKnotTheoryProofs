@@ -1,6 +1,0 @@
-IntrexagonContactWindows436.lean:206:8: error(lean.invalidField): Invalid field `endpoint_frame`: The environment does not contain `Trefoil.OneHole.Extraction.OriginalArcCut.endpoint_frame`, so it is not possible to project the field `endpoint_frame` from an expression
-  cut
-of type `OriginalArcCut K a l r b G`
-IntrexagonContactWindows436.lean:206:40: error(lean.invalidField): Invalid field `endpoint_frame`: The environment does not contain `Trefoil.OneHole.Extraction.OriginalArcCut.endpoint_frame`, so it is not possible to project the field `endpoint_frame` from an expression
-  cut
-of type `OriginalArcCut K a l r b G`

@@ -1,8 +1,0 @@
-IntrexagonSpectatorClearance436.lean:38:29: error: Invalid argument name `a` for function `sub_left_injective`
-
-Hint: Perhaps you meant one of the following parameter names:
-  • `G`: a̵G̲
-  • `b`: a̵b̲
-  • `a₁`: a₁̲
-  • `a₂`: a₂̲
-IntrexagonSpectatorClearance436.lean:39:4: error: No goals to be solved

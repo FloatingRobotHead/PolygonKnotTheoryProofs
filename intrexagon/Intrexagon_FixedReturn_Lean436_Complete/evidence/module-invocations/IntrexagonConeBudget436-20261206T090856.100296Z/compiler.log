@@ -1,2 +1,0 @@
-IntrexagonConeBudget436.lean:22:38: warning: `mul_le_one₀` has been deprecated: No replacement, use constituent lemmas from proof.
-IntrexagonConeBudget436.lean:56:8: warning: `mul_le_one₀` has been deprecated: No replacement, use constituent lemmas from proof.

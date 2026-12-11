@@ -1,4 +1,0 @@
-import TrexagonCompat
-import Trefoil.FourierExample
-import Trefoil.PhysicalSwitchExterior
-import Trefoil.MovingFocusManuscript

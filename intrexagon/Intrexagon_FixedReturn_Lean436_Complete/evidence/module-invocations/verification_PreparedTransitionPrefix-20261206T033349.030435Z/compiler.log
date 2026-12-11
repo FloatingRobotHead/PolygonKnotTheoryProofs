@@ -1,2 +1,0 @@
-'Trefoil.OneHole.Extraction.ShortcutTransition.contact' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Trefoil.OneHole.Extraction.ShortcutTransition.selected' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,7 +1,0 @@
-'Trefoil.Intrexagon.incidence_rectangle_planar' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Trefoil.Intrexagon.incidence_chart_of_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Trefoil.Intrexagon.generic_countable_obstructed_secants' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Trefoil.Intrexagon.almost_every_avoiding_plane_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Trefoil.Intrexagon.AvoidingPlaneAnchor.choose_secant' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Trefoil.Intrexagon.CutPlanesAvoid.crossing_center_not_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Trefoil.Intrexagon.prepared_loss_at_all_scales' depends on axioms: [propext, Classical.choice, Quot.sound]

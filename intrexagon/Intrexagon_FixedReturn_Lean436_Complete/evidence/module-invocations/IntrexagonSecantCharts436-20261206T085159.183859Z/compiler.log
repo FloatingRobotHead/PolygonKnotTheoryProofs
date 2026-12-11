@@ -1,1 +1,0 @@
-IntrexagonSecantCharts436.lean:81:35: warning: `ContDiffAt.hasStrictFDerivAt'` has been deprecated: Use `ContDiffAt.hasStrictFDerivAt` instead

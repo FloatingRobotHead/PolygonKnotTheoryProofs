@@ -1,9 +1,0 @@
-IntrexagonSelectedRestoration436.lean:16:30: warning: Ambiguous namespace `Intrexagon`: it is interpreted as `_root_.Trefoil.Intrexagon` because this `open` occurs inside `namespace Trefoil.OneHole.Extraction`, while `_root_.Intrexagon` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.Trefoil.Intrexagon`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
-
-Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
-IntrexagonSelectedRestoration436.lean:146:9: warning: Variable name `fan` is not explicitly referenced.
-
-Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
-  [apply] _fan
-
-Note: This linter can be disabled with `set_option linter.unusedVariables false`

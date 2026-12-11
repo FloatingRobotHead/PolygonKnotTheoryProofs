@@ -1,3 +1,0 @@
-Intrexagon/FixedReturn/StageAttachments.lean:118:59: error(lean.invalidField): Invalid field `symm`: The environment does not contain `Function.symm`, so it is not possible to project the field `symm` from an expression
-  different
-of type `t = d → False`

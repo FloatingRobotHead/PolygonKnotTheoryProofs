@@ -1,6 +1,0 @@
-import IntrinsicEndpoint
-import ClassicalTameEndpoint
-import CornerAudit
-
-#print axioms KnotRemanence.Oriented.SpatialOrderAudit.manuscript_from_immersions
-#print axioms KnotRemanence.Oriented.ClassicalTame.finite_type_knot_remanence_on_tame_types

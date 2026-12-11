@@ -1,4 +1,0 @@
-IntrexagonContactOrder436.lean:426:20: error(lean.synthInstanceFailed): failed to synthesize instance of type class
-  MulLeftStrictMono ℝ
-
-Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.

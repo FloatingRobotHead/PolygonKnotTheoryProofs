@@ -1,6 +1,0 @@
-IntrexagonContactOrder436.lean:919:15: warning: `ContinuousLinearMap.neg_apply` has been deprecated: Use `neg_apply` instead
-
-Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.neg_apply` to `neg_apply x`).
-
-Hint: Replace the deprecated name:
-  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵n̵e̵g̵_̵a̵p̵p̵l̵y̵n̲e̲g̲_̲a̲p̲p̲l̲y̲

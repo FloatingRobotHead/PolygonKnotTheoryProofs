@@ -1,5 +1,0 @@
-'Trefoil.FixedReturn.original_arc_cone_collision_supplies_hexagon' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
-'Trefoil.FixedReturn.hasTrefoilHexagon_of_knotted' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Trefoil.FixedReturn.mainClaim' depends on axioms: [propext, Classical.choice, Quot.sound]

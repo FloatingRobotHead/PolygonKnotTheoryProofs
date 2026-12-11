@@ -1,6 +1,0 @@
-["git", "init", "-q"]
-["git", "remote", "add", "origin", "https://github.com/leanprover/lean4-cli"]
-["git", "fetch", "--depth", "1", "origin", "50810f72af7618bee62fe9800dc26e806c188703"]
-From https://github.com/leanprover/lean4-cli
- * branch            50810f72af7618bee62fe9800dc26e806c188703 -> FETCH_HEAD
-["git", "checkout", "--detach", "-q", "FETCH_HEAD"]

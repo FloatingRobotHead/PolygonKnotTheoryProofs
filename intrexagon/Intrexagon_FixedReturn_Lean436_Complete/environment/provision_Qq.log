@@ -1,6 +1,0 @@
-["git", "init", "-q"]
-["git", "remote", "add", "origin", "https://github.com/leanprover-community/quote4"]
-["git", "fetch", "--depth", "1", "origin", "ff055a2fcc835935e0ae607339b455a5f5896b4b"]
-From https://github.com/leanprover-community/quote4
- * branch            ff055a2fcc835935e0ae607339b455a5f5896b4b -> FETCH_HEAD
-["git", "checkout", "--detach", "-q", "FETCH_HEAD"]

@@ -1,3 +1,0 @@
-IntrexagonUnavailableRestoration436.lean:36:58: error(lean.invalidField): Invalid field `symm`: The environment does not contain `Function.symm`, so it is not possible to project the field `symm` from an expression
-  atStart
-of type `w = 0 → False`

@@ -1,6 +1,0 @@
-["git", "init", "-q"]
-["git", "remote", "add", "origin", "https://github.com/leanprover-community/aesop"]
-["git", "fetch", "--depth", "1", "origin", "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a"]
-From https://github.com/leanprover-community/aesop
- * branch            66ff77cf0c4c898799e4b94d14db55f7a02d0c5a -> FETCH_HEAD
-["git", "checkout", "--detach", "-q", "FETCH_HEAD"]

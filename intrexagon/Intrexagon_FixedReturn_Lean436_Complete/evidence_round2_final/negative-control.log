@@ -1,6 +1,0 @@
-verification/FixedReturnNegative.lean:5:19: error: Type mismatch
-  True.intro
-has type
-  True
-but is expected to have type
-  False

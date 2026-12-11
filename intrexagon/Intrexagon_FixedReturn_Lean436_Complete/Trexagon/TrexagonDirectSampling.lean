@@ -1,5 +1,0 @@
-import TrexagonCompat
-import TrexagonDirectSamplingOuterNegative
-import TrexagonDirectSamplingOuterPositive
-import TrexagonDirectSamplingMiddleLow
-import TrexagonDirectSamplingOuterSector
