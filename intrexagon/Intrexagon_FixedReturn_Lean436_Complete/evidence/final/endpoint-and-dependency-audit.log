@@ -1,0 +1,283 @@
+CHECKED_DEPENDENCY_CONSTANTS: 58329
+COMPILED_DEPENDENCY_PATH: Trefoil.Intrexagon.hasTrefoilHexagon_of_knotted -> Trefoil.Intrexagon.prepared_loss_at_all_scales
+COMPILED_DEPENDENCY_PATH: Trefoil.Intrexagon.hasTrefoilHexagon_of_knotted -> Trefoil.Intrexagon.prepared_loss_at_all_scales -> Trefoil.Intrexagon.generic_countable_obstructed_secants
+COMPILED_DEPENDENCY_PATH: Trefoil.Intrexagon.hasTrefoilHexagon_of_knotted -> Trefoil.Intrexagon.prepared_loss_at_all_scales -> Trefoil.Intrexagon.avoiding_plane_anchor_choice -> Trefoil.Intrexagon.almost_every_avoiding_plane_anchor
+COMPILED_DEPENDENCY_PATH: Trefoil.Intrexagon.hasTrefoilHexagon_of_knotted -> Trefoil.Intrexagon.contact_windows_exist
+COMPILED_DEPENDENCY_PATH: Trefoil.Intrexagon.hasTrefoilHexagon_of_knotted -> Intrexagon.ContactOrder.available_contacts_order
+COMPILED_DEPENDENCY_PATH: Trefoil.Intrexagon.hasTrefoilHexagon_of_knotted -> Intrexagon.ContactOrder.available_contacts_order -> Intrexagon.ContactOrder.hexagon_after_changing_return
+COMPILED_DEPENDENCY_PATH: Trefoil.Intrexagon.hasTrefoilHexagon_of_knotted -> Intrexagon.ContactOrder.available_contacts_order -> Intrexagon.ContactOrder.hexagon_of_reversed_available -> Intrexagon.ReversedChords.hexagon_of_two_reversed_chords
+COMPILED_DEPENDENCY_PATH: Trefoil.Intrexagon.hasTrefoilHexagon_of_knotted -> Trefoil.OneHole.Extraction.uniform_scale_for_restored_trace_hexagon -> Trefoil.Intrexagon.common_late_cone_clearance
+COMPILED_DEPENDENCY_PATH: Trefoil.Intrexagon.hasTrefoilHexagon_of_knotted -> Trefoil.OneHole.Extraction.restore_selected_unavailable
+COMPILED_DEPENDENCY_PATH: Trefoil.Intrexagon.hasTrefoilHexagon_of_knotted -> Trefoil.OneHole.Extraction.restore_selected_unavailable -> Trefoil.OneHole.Extraction.assemble_restored_chord_traces
+COMPILED_DEPENDENCY_PATH: Trefoil.Intrexagon.hasTrefoilHexagon_of_knotted -> Trefoil.OneHole.Extraction.uniform_scale_for_restored_trace_hexagon -> Trefoil.OneHole.Extraction.hexagon_of_restored_chord_rooms -> Trefoil.OneHole.Extraction.hexagon_of_restored_source_traces
+COMPILED_DEPENDENCY_PATH: Trefoil.Intrexagon.hasTrefoilHexagon_of_knotted -> Trefoil.OneHole.Extraction.uniform_scale_for_restored_trace_hexagon -> Trefoil.OneHole.Extraction.hexagon_of_restored_chord_rooms -> Trefoil.OneHole.Extraction.hexagon_of_restored_source_traces -> Trefoil.OneHole.Extraction.crossing_of_restored_original_arc_buffers -> Trefoil.OneHole.Extraction.OriginalArcCut.sphere_of_buffers -> Trefoil.OneHole.Extraction.OriginalArcCut.localized_cone_clearance -> Trefoil.OneHole.Extraction.original_arcs_protected_clear_at_all_small_scales -> Trefoil.OneHole.Extraction.original_arcs_clear_at_all_small_scales
+NO_OLD_ENDPOINT_DEPENDENCY: Trefoil.OneHole.Extraction.DirectAligned.direct_main_claim
+NO_OLD_ENDPOINT_DEPENDENCY: Trefoil.OneHole.Extraction.DirectAligned.direct_circle_claim
+NO_OLD_ENDPOINT_DEPENDENCY: Trefoil.OneHole.Extraction.DirectAligned.direct_manuscript_claim
+NO_OLD_ENDPOINT_DEPENDENCY: Trefoil.OneHole.Extraction.prepared_main_claim
+NO_OLD_ENDPOINT_DEPENDENCY: Trefoil.OneHole.Extraction.prepared_circle_claim
+NO_OLD_ENDPOINT_DEPENDENCY: Trefoil.OneHole.Extraction.prepared_manuscript_claim
+NO_OLD_ENDPOINT_DEPENDENCY: Trefoil.OneHole.Extraction.PreparedTransition.hexagon
+NO_OLD_ENDPOINT_DEPENDENCY: Trefoil.OneHole.Extraction.hexagon_of_selected_ruling
+NO_OLD_ENDPOINT_DEPENDENCY: Trefoil.OneHole.Extraction.DirectAligned.aligned_loss_excluded
+PROJECT_PROOF_DEPENDENCY_MODULE_COUNT: 225
+PROJECT_PROOF_DEPENDENCY_MODULES: [AffineHexagonType,
+ AlignedSpectatorClearance,
+ AlternateWallCircle,
+ AlternateWallCircleFamily,
+ AlternateWallComponents,
+ AlternateWallParametrization,
+ AlternateWallSurgery,
+ AsymmetricCorner,
+ CentralAffineCaps,
+ CentralAffineMarkedChart,
+ CentralCapGeometry,
+ CentralCornerTraces,
+ CrossingBands,
+ CurvedChamber,
+ CurvedModelClassification,
+ CurvedModelCoordinates,
+ CurvedModelFrame,
+ CurvedModelSource,
+ CyclicSourceOrder,
+ EmbeddedHexagonMotion,
+ EndpointBall,
+ ExtractFromLoops,
+ FocusCasesEditedClosures,
+ GoodPlaneExtraction,
+ InscribedTrefoilWithHole,
+ IntrexagonAssembleRestoration436,
+ IntrexagonAvailability436,
+ IntrexagonCenterPlanes436,
+ IntrexagonCenterSelection436,
+ IntrexagonConeBudget436,
+ IntrexagonContactOrder436,
+ IntrexagonContactWindows436,
+ IntrexagonCorner436,
+ IntrexagonEventRestoration436,
+ IntrexagonFiniteRestoration436,
+ IntrexagonGraphCutData436,
+ IntrexagonLocalBuffers436,
+ IntrexagonNewApproach436,
+ IntrexagonNewConeAlgebra436,
+ IntrexagonOrderedCone436,
+ IntrexagonOrderedEvent436,
+ IntrexagonOriginalArcCone436,
+ IntrexagonPreparedEvent436,
+ IntrexagonRadialChart436,
+ IntrexagonRelativeGraph436,
+ IntrexagonReversedChords436,
+ IntrexagonSecantCenters436,
+ IntrexagonSecantCharts436,
+ IntrexagonSecantRectangle436,
+ IntrexagonSelectedRestoration436,
+ IntrexagonSingleCrossing436,
+ IntrexagonSourceOrderedCuts436,
+ IntrexagonSpectatorClearance436,
+ IntrexagonUnavailableRestoration436,
+ IntrexagonUniformCone436,
+ MarkedChordBandTrace,
+ MarkedChordEmbeddedMovie,
+ MarkedChordEvent,
+ MarkedChordExterior,
+ MarkedChordFaces,
+ MarkedChordFamily,
+ MarkedChordMovie,
+ MarkedChordNear,
+ MarkedChordSlide,
+ MarkedChordSmoothingMovie,
+ MarkedChordSplitNeighborhood,
+ NearbyQuad,
+ NondevelopableTemplate,
+ PhysicalEventApproximation,
+ PiercingCoordinates,
+ PlaneSelection,
+ PrivateCutExtraction,
+ PrivateRadialClearance,
+ RationalModelWitness,
+ RegularCutLevels,
+ ResolutionPair,
+ ResolvedHexagon,
+ RestoreSpectators,
+ RestoreTransverseSite,
+ ReversePrivateProtection,
+ SideCanonicalModel,
+ SideCrossingDiagram,
+ SideRegularDiagram,
+ SideSourceModel,
+ SixSourceResolutions,
+ SmoothedDiskPiercing,
+ SourceCrossingResolution,
+ SplitBandCoreClearance,
+ StandardBraidView,
+ StandardTorusAlignment,
+ StandardTorusAngles,
+ StandardTorusCrossingOrder,
+ StandardTorusCrossings,
+ StandardTorusDiagramLift,
+ StandardTorusGaugeOrder,
+ StandardTorusHeights,
+ StandardTorusIdentification,
+ StandardTorusLift,
+ StandardTorusLiftedProfile,
+ StandardTorusMatching,
+ StandardTorusPhase,
+ StandardTorusProfileExtension,
+ StandardTorusProfiles,
+ StandardTorusRadial,
+ StandardTorusRadialMarks,
+ StandardTorusRadialMatch,
+ StandardTorusSheetMatch,
+ StandardTorusSourceAngles,
+ StandardTorusTarget,
+ StandardTorusTrace,
+ StraightResolutions,
+ TransferGeometry,
+ TransferProgress,
+ TrefoilSmoothedResolutions,
+ TrexagonCompat,
+ TrexagonDirectAligned,
+ TrexagonDirectAlignedIncidence,
+ TrexagonDirectAlignedLevel,
+ TrexagonDirectAlignedLocalization,
+ TrexagonDirectAlignedMotion,
+ TrexagonDirectSamplingAffine,
+ TrexagonDirectSamplingChamber,
+ TrexagonDirectSamplingCoordinates,
+ TrexagonDirectSamplingCore,
+ TrexagonDirectSamplingEndpoint,
+ TrexagonDirectSamplingExclusions,
+ TrexagonDirectSamplingIdentities,
+ TrexagonDirectSamplingPolygon,
+ TrexagonDirectSamplingSource,
+ Trefoil.Ambient,
+ Trefoil.AnalyticBranches,
+ Trefoil.AnalyticDirection,
+ Trefoil.Anchor,
+ Trefoil.AnchoredLossResolution,
+ Trefoil.AnchoredSecantSelection,
+ Trefoil.AngleSlide,
+ Trefoil.AngularObservation,
+ Trefoil.ArcReplacement,
+ Trefoil.BandTwistLocalization,
+ Trefoil.Cap,
+ Trefoil.Clearance,
+ Trefoil.CommonRailShell,
+ Trefoil.Cone,
+ Trefoil.ContactBoundary,
+ Trefoil.ContactFiniteness,
+ Trefoil.ContactIntervals,
+ Trefoil.ContactLimits,
+ Trefoil.CriticalContact,
+ Trefoil.CrossingModel,
+ Trefoil.CrossingWindow,
+ Trefoil.CutMovie,
+ Trefoil.DiagramLift,
+ Trefoil.DisplacedContraction,
+ Trefoil.EndpointTangents,
+ Trefoil.ExposedPlaneAnchor,
+ Trefoil.FanClearance,
+ Trefoil.FanMotion,
+ Trefoil.FiberFrame,
+ Trefoil.FiberTrackMotion,
+ Trefoil.FiniteSweep,
+ Trefoil.FixedCrossingDetour,
+ Trefoil.FullBandSpanningArc,
+ Trefoil.GenericContacts,
+ Trefoil.GenericSecants,
+ Trefoil.Incidence,
+ Trefoil.IncidenceChart,
+ Trefoil.IncidenceRectangle,
+ Trefoil.Initial,
+ Trefoil.Interpolation,
+ Trefoil.IsolatedBandSphere,
+ Trefoil.JetWitness,
+ Trefoil.LocalCrossingBox,
+ Trefoil.LocalProductCrossing,
+ Trefoil.LossStatus,
+ Trefoil.MaskedSlide,
+ Trefoil.MatchedCrossingExterior,
+ Trefoil.Normalize,
+ Trefoil.OrdinaryTransition,
+ Trefoil.OrientedSmoothing,
+ Trefoil.OsculatingPlane,
+ Trefoil.PhysicalCrossingChart,
+ Trefoil.PhysicalCrossingConvexHulls,
+ Trefoil.PhysicalExteriorTransport,
+ Trefoil.PhysicalRailClosure,
+ Trefoil.PhysicalTransition,
+ Trefoil.PlanarUnknot,
+ Trefoil.Planarity,
+ Trefoil.PlaneMotion,
+ Trefoil.PlanesThroughAnchor,
+ Trefoil.Polygon,
+ Trefoil.PowerCoordinate,
+ Trefoil.RadialJet,
+ Trefoil.RadialSeparatingSphere,
+ Trefoil.RegularBandSphere,
+ Trefoil.RegularRailSphere,
+ Trefoil.Relabel,
+ Trefoil.RelativeCrossingClosure,
+ Trefoil.RoundPhysicalCrossing,
+ Trefoil.SelectedContact,
+ Trefoil.SharedRulingBranch,
+ Trefoil.Shear,
+ Trefoil.ShortcutCap,
+ Trefoil.ShortcutFan,
+ Trefoil.SimpleProjection,
+ Trefoil.SimultaneousCuts,
+ Trefoil.SimultaneousGoodPlaneCuts,
+ Trefoil.SourceFan,
+ Trefoil.SourceReturnCrossing,
+ Trefoil.SpectatorCut,
+ Trefoil.SpectatorTrackClearance,
+ Trefoil.SphericalRailMotion,
+ Trefoil.Stability,
+ Trefoil.StartingCap,
+ Trefoil.Statement,
+ Trefoil.SupportingLineBranch,
+ Trefoil.SweepSamples,
+ Trefoil.TangleMotion,
+ Trefoil.TangleWinding,
+ Trefoil.TerminalCap,
+ Trefoil.TorusDiagram,
+ Trefoil.TransverseContact,
+ Trefoil.TransverseLevel,
+ Trefoil.TransverseRailCrossing,
+ Trefoil.Trisecant,
+ Trefoil.Tube]
+Trefoil.Intrexagon.hasTrefoilHexagon_of_knotted (K : Trefoil.AnalyticKnot)
+  (knotted : ¬Trefoil.IsUnknot (Set.range K.curve)) : Trefoil.HasTrefoilHexagon K
+Trefoil.Intrexagon.mainClaim : Trefoil.MainClaim
+Trefoil.Intrexagon.circleClaim : Trefoil.Manuscript.CircleClaim
+Trefoil.Intrexagon.manuscriptClaim : Trefoil.Manuscript.ManuscriptClaim
+structure Trefoil.AnalyticKnot : Type
+number of parameters: 0
+fields:
+  Trefoil.AnalyticKnot.curve : ℝ → Trefoil.Space
+  Trefoil.AnalyticKnot.periodic : Function.Periodic self.curve 1
+  Trefoil.AnalyticKnot.analytic : AnalyticOnNhd ℝ self.curve Set.univ
+  Trefoil.AnalyticKnot.regular : ∀ (t : ℝ), deriv self.curve t ≠ 0
+  Trefoil.AnalyticKnot.embedded : Set.InjOn self.curve (Set.Ico 0 1)
+constructor:
+  Trefoil.AnalyticKnot.mk (curve : ℝ → Trefoil.Space) (periodic : Function.Periodic curve 1)
+    (analytic : AnalyticOnNhd ℝ curve Set.univ) (regular : ∀ (t : ℝ), deriv curve t ≠ 0)
+    (embedded : Set.InjOn curve (Set.Ico 0 1)) : Trefoil.AnalyticKnot
+def Trefoil.HasTrefoilHexagon : Trefoil.AnalyticKnot → Prop :=
+fun K =>
+  ∃ t,
+    StrictMono t ∧
+      (∀ (i : Fin 6), t i ∈ Set.Ico 0 1) ∧
+        Function.Injective (Trefoil.polygonMap (K.curve ∘ t)) ∧
+          ∃ m, Trefoil.AmbientIsotopic (Set.range (Trefoil.polygonMap (K.curve ∘ t))) (Trefoil.torusTrefoil m)
+def Trefoil.AmbientIsotopic : Set Trefoil.Space → Set Trefoil.Space → Prop :=
+fun S T =>
+  ∃ H,
+    (Continuous fun z => (H z.1) z.2) ∧
+      (Continuous fun z => (H z.1).symm z.2) ∧
+        (∀ (x : Trefoil.Space), (H ⟨0, Trefoil.AmbientIsotopic._proof_1⟩) x = x) ∧
+          ⇑(H ⟨1, Trefoil.AmbientIsotopic._proof_2⟩) '' S = T
+'Trefoil.Intrexagon.hasTrefoilHexagon_of_knotted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trefoil.Intrexagon.mainClaim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trefoil.Intrexagon.circleClaim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trefoil.Intrexagon.manuscriptClaim' depends on axioms: [propext, Classical.choice, Quot.sound]

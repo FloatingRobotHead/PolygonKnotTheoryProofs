@@ -1,0 +1,15 @@
+{
+  "command": [
+    "/workspace/scratch/2b95c89360f4/work/fixed_return/environment/runtime/lean-4.36.0-linux/bin/lake",
+    "build",
+    "+NondevelopableTemplate:olean",
+    "+IntrexagonUniformCone436:olean",
+    "+ReversePrivateProtection:olean",
+    "+EndpointBall:olean",
+    "+IntrexagonRelativeGraph436:olean",
+    "+IntrexagonContactOrder436:olean"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 331.4803991317749,
+  "log": "/workspace/scratch/2b95c89360f4/work/fixed_return/evidence_fixed_return/shared-dependencies-build.log"
+}

@@ -1,0 +1,119 @@
+Intrexagon/FixedReturn/PreparationPlanes.lean:110:32: error: Invalid `⟨...⟩` notation: The expected type `?m.137.1 s` is not an inductive type
+
+Note: This notation can only be used when the expected type is an inductive type with a single constructor
+Intrexagon/FixedReturn/PreparationPlanes.lean:213:38: error: Type mismatch: After simplification, term
+  hs
+ has type
+  s ∈ {s | Q (K.curve s) - Q (K.curve a) = 0}
+but is expected to have type
+  Q (K.curve s) - Q (K.curve a) = 0
+Intrexagon/FixedReturn/PreparationPlanes.lean:218:33: error: Invalid projection: Projection operates on types of the form `C ...` where C is a constant. The expression
+  hs
+has type `?m.453.1 s` which does not have the necessary form.
+Intrexagon/FixedReturn/PreparationPlanes.lean:281:58: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  z • ![K.curve x - K.curve s, K.curve y - K.curve s] 1
+in the target expression
+  K.curve s + (K.curve x - K.curve s) = K.curve s + z • (K.curve y - K.curve s)
+
+K : AnalyticKnot
+a b : ℝ
+F : ReturnCenter K a b
+nonplanar : ¬LiesInPlane K
+anchor_partners : (Intrexagon.obstructedSecants K a).Countable
+P Q : Space →L[ℝ] ℝ
+p0 : P (K.curve b - K.curve a) = 0
+q0 : Q (K.curve b - K.curve a) = 0
+qn : Q ≠ 0
+pn : ∀ (c : ℝ), P - c • Q ≠ 0
+axis : ∀ (X : Space), P X = 0 → Q X = 0 → ∃ z, X = z • (K.curve b - K.curve a)
+f : ℝ → ℝ := fun s => P (K.curve s - K.curve a)
+g : ℝ → ℝ := fun s => Q (K.curve s - K.curve a)
+W : ℝ → ℝ := fun s => deriv f s * g s - f s * deriv g s
+ratio : ℝ → ℝ := fun s => f s / g s
+tangentRatio : ℝ → ℝ := fun s => P (deriv K.curve s) / Q (deriv K.curve s)
+N : ℝ → Space →L[ℝ] ℝ := fun k => P - k • Q
+analytic : ∀ (M : Space →L[ℝ] ℝ) (s : ℝ), AnalyticAt ℝ (fun s => M (K.curve s - K.curve a)) s
+derivative : ∀ (M : Space →L[ℝ] ℝ) (s : ℝ), deriv (fun s => M (K.curve s - K.curve a)) s = M (deriv K.curve s)
+countW : {s | W s = 0}.Countable
+countG : {s | g s = 0}.Countable
+badValues : Set ℝ :=
+  ratio '' {s | W s = 0} ∪ tangentRatio '' {s | f s = 0 ∧ g s = 0} ∪
+    ratio '' (Intrexagon.obstructedSecants K a ∪ Intrexagon.obstructedSecants K b)
+countValues : badValues.Countable
+bad : Set ℝ := {s | g s = 0} ∪ ⋃ k ∈ badValues, {s | (N k) (K.curve s) = (N k) (K.curve a)}
+countBad : bad.Countable
+c : ℝ
+outside : c ∉ bad
+gc : g c ≠ 0
+k : ℝ := ratio c
+onC : (N k) (K.curve c) = (N k) (K.curve a)
+regularValue : k ∉ badValues
+onAxis : (N k) (K.curve b) = (N k) (K.curve a)
+planeValue : ∀ (s : ℝ), (N k) (K.curve s) = (N k) (K.curve a) → f s = k * g s
+transverse : ∀ (s : ℝ), (N k) (K.curve s) = (N k) (K.curve a) → (N k) (deriv K.curve s) ≠ 0
+s : ℝ
+anchored : s = a ∨ s = b
+x y : ℝ
+_onX : (N k) (K.curve x) = (N k) (K.curve a)
+onY : (N k) (K.curve y) = (N k) (K.curve a)
+xs : K.curve x ≠ K.curve s
+ys : K.curve y ≠ K.curve s
+yx : K.curve y ≠ K.curve x
+z : ℝ
+equation : z • ![K.curve x - K.curve s, K.curve y - K.curve s] 1 = ![K.curve x - K.curve s, K.curve y - K.curve s] 0
+⊢ K.curve s + (K.curve x - K.curve s) = K.curve s + z • (K.curve y - K.curve s)
+Intrexagon/FixedReturn/PreparationPlanes.lean:308:60: error(lean.unknownIdentifier): Unknown identifier `b`
+Intrexagon/FixedReturn/PreparationPlanes.lean:311:10: error: ring failed, ring expressions not equal
+K : AnalyticKnot
+a : ℝ
+nonplanar : ¬LiesInPlane K
+anchor_partners : (Intrexagon.obstructedSecants K a).Countable
+P Q : Space →L[ℝ] ℝ
+qn : Q ≠ 0
+pn : ∀ (c : ℝ), P - c • Q ≠ 0
+f : ℝ → ℝ := ⋯
+g : ℝ → ℝ := ⋯
+W : ℝ → ℝ := ⋯
+ratio : ℝ → ℝ := ⋯
+tangentRatio : ℝ → ℝ := ⋯
+N : ℝ → Space →L[ℝ] ℝ := ⋯
+analytic : ∀ (M : Space →L[ℝ] ℝ) (s : ℝ), AnalyticAt ℝ (fun s => M (K.curve s - K.curve a)) s
+derivative : ∀ (M : Space →L[ℝ] ℝ) (s : ℝ), deriv (fun s => M (K.curve s - K.curve a)) s = M (deriv K.curve s)
+countW : {s | W s = 0}.Countable
+countG : {s | g s = 0}.Countable
+c : ℝ
+gc : g c ≠ 0
+k : ℝ := ⋯
+onC : (N k) (K.curve c) = (N k) (K.curve a)
+planeValue : ∀ (s : ℝ), (N k) (K.curve s) = (N k) (K.curve a) → f s = k * g s
+transverse : ∀ (s : ℝ), (N k) (K.curve s) = (N k) (K.curve a) → (N k) (deriv K.curve s) ≠ 0
+s x y : ℝ
+_onX : (N k) (K.curve x) = (N k) (K.curve a)
+onY : (N k) (K.curve y) = (N k) (K.curve a)
+xs : K.curve x ≠ K.curve s
+ys : K.curve y ≠ K.curve s
+yx : K.curve y ≠ K.curve x
+z : ℝ
+equation : z • ![K.curve x - K.curve s, K.curve y - K.curve s] 1 = ![K.curve x - K.curve s, K.curve y - K.curve s] 0
+hit : K.curve x = edge (K.curve s) (K.curve a) z
+z0 : z ≠ 0
+z1 : z ≠ 1
+gy : g y = 0
+fy : f y = 0
+v : ℝ
+F : ReturnCenter K a s
+p0 : P (K.curve s - K.curve a) = 0
+q0 : Q (K.curve s - K.curve a) = 0
+axis : ∀ (X : Space), P X = 0 → Q X = 0 → ∃ z, X = z • (K.curve s - K.curve a)
+badValues : Set ℝ := ⋯
+countValues : badValues.Countable
+bad : Set ℝ := ⋯
+countBad : bad.Countable
+outside : c ∉ bad
+regularValue : k ∉ badValues
+onAxis : (N k) (K.curve s) = (N k) (K.curve a)
+blocked : y ∈ Intrexagon.obstructedSecants K a ∪ Intrexagon.obstructedSecants K s
+line : K.curve y - K.curve a = v • (K.curve s - K.curve a)
+yLine : K.curve y = edge (K.curve a) (K.curve s) v
+atA : K.curve y = K.curve a
+⊢ 1 - z = 0

@@ -1,0 +1,4 @@
+IntrexagonFiniteRestoration436.lean:49:27: error(lean.unknownIdentifier): Unknown identifier `i`
+IntrexagonFiniteRestoration436.lean:49:31: error(lean.unknownIdentifier): Unknown identifier `i`
+IntrexagonFiniteRestoration436.lean:51:24: error(lean.unknownIdentifier): Unknown identifier `i`
+IntrexagonFiniteRestoration436.lean:52:18: error(lean.unknownIdentifier): Unknown identifier `i`

@@ -1,0 +1,26 @@
+Intrexagon.ConeAlgebra.first_incidence.{u_1} {V : Type u_1} [AddCommGroup V] [Module ℝ V] {A E L R F B : V}
+  {l q g z ε : ℝ} (cross : L = l • A - q • R + g • B)
+  (hit : (1 - z) • A + z • E = (ε / 2) • B + (ε / 2) • R + (1 - ε) • F) :
+  (g * (1 - z) + ε * l / 2) • A + (g * z) • E = (ε / 2) • L + (ε * (g + q) / 2) • R + (g * (1 - ε)) • F
+'Intrexagon.ConeAlgebra.first_incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+Intrexagon.ConeAlgebra.second_incidence.{u_1} {V : Type u_1} [AddCommGroup V] [Module ℝ V] {A E L R F B : V}
+  {l q g z ε : ℝ} (cross : L = l • A - q • R + g • B)
+  (hit : (1 - z) • A + z • E = (ε / 2) • B + (ε / 2) • R + (1 - ε) • F) :
+  (q * (1 - z) - ε * l / 2) • A + (q * z) • E + (ε / 2) • L = (q * (1 - ε)) • F + (ε * (q + g) / 2) • B
+'Intrexagon.ConeAlgebra.second_incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+Intrexagon.ConeAlgebra.equal_weight_sums {l q g z ε : ℝ} (affine : l - q + g = 1) :
+  g * (1 - z) + ε * l / 2 + g * z = ε / 2 + ε * (g + q) / 2 + g * (1 - ε) ∧
+    q * (1 - z) - ε * l / 2 + q * z + ε / 2 = q * (1 - ε) + ε * (q + g) / 2
+'Intrexagon.ConeAlgebra.equal_weight_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+Intrexagon.ConeAlgebra.positive_gap_of_distance_budget {d D l q z ε : ℝ} (_dp : 0 < d) (Dp : 0 < D) (lp : 0 < l)
+  (qp : 0 < q) (ep : 0 < ε) (separation : d / 2 ≤ (1 - z) * D) (small : ε < d * q / (2 * D * l)) :
+  0 < q * (1 - z) - ε * l / 2
+'Intrexagon.ConeAlgebra.positive_gap_of_distance_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Intrexagon.ConeAlgebra.positive_weights {l q g z ε : ℝ} (lp : 0 < l) (qp : 0 < q) (gp : 0 < g) (zp : 0 < z) (zu : z < 1)
+  (ep : 0 < ε) (eu : ε < 1) (gap : 0 < q * (1 - z) - ε * l / 2) :
+  0 < g * (1 - z) + ε * l / 2 ∧
+    0 < g * z ∧
+      0 < ε / 2 ∧
+        0 < ε * (g + q) / 2 ∧
+          0 < g * (1 - ε) ∧ 0 < q * (1 - z) - ε * l / 2 ∧ 0 < q * z ∧ 0 < q * (1 - ε) ∧ 0 < ε * (q + g) / 2
+'Intrexagon.ConeAlgebra.positive_weights' depends on axioms: [propext, Classical.choice, Quot.sound]

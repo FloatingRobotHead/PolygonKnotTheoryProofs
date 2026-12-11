@@ -1,0 +1,14 @@
+{
+  "module": "Intrexagon.FixedReturn.PreparationOrdered",
+  "source": "Trexagon/Intrexagon/FixedReturn/PreparationOrdered.lean",
+  "sha256": "5e8cdad9c501bd8707eb9383e8ecc77c87d2403db228f6dc70caaf020976a443",
+  "lines": 186,
+  "public_theorems": 18,
+  "private_theorems": 1,
+  "definitions": 2,
+  "direct_log": "evidence_round3/preparation-ordered-02.log",
+  "lake_log": "evidence_round3/preparation-ordered-lake.log",
+  "direct_exit": 0,
+  "lake_exit": 0,
+  "namespace": "Trefoil.ResolvedSweep"
+}

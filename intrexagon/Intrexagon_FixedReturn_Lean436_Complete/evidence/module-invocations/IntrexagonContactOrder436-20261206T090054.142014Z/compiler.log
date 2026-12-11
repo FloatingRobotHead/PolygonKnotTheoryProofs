@@ -1,0 +1,43 @@
+IntrexagonContactOrder436.lean:174:4: error: ring failed, ring expressions not equal
+E : Type u_1
+F : Type u_2
+inst✝³ : NormedAddCommGroup E
+inst✝² : NormedSpace ℝ E
+inst✝¹ : NormedAddCommGroup F
+inst✝ : NormedSpace ℝ F
+ρ : E →L[ℝ] ℝ
+P : E →L[ℝ] F
+D : E
+γ : ℝ → E
+s : ℝ
+v : E
+hγ : HasDerivAt γ v s
+depth : ρ (γ s - D) ≠ 0
+hρ : HasDerivAt (⇑ρ ∘ fun x => γ x - D) (ρ v) s
+hP : HasDerivAt (⇑P ∘ fun x => γ x - D) (P v) s
+⊢ (ρ (γ s - D))⁻¹ = (⇑ρ ∘ fun x => γ x - D)⁻¹ s
+IntrexagonContactOrder436.lean:173:66: warning: This simp argument is unused:
+  inv_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [radialProjection, smul_sub, smul_smul, div_eq_mul_inv]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+IntrexagonContactOrder436.lean:268:2: error: 'change' tactic failed, pattern
+  k 0 • T (A - D) + k 1 • T (B - D) + k 2 • T v = 0
+is not definitionally equal to target
+  T (k 0 • ![A - D, B - D, v] 0 + k 1 • ![A - D, B - D, v] 1 + k 2 • ![A - D, B - D, v] 2) = 0
+IntrexagonContactOrder436.lean:267:13: warning: This simp argument is unused:
+  map_sum
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [map_smul, map_zero, Fin.sum_univ_three] at mapped
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+IntrexagonContactOrder436.lean:267:21: warning: This simp argument is unused:
+  map_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [map_sum, map_zero, Fin.sum_univ_three] at mapped
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

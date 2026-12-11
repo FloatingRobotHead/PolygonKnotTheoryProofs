@@ -1,0 +1,58 @@
+Intrexagon/FixedReturn/RadialMotion.lean:29:10: warning: `continuousOn_iff_continuous_restrict` has been deprecated: Use `continuousOn_iff_continuous_domRestrict` instead
+
+Hint: Replace the deprecated name:
+  continuousOn_iff_continuous_r̵d̲o̲m̲R̲estrict
+Intrexagon/FixedReturn/RadialMotion.lean:44:10: warning: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Intrexagon/FixedReturn/RadialMotion.lean:61:14: warning: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Intrexagon/FixedReturn/RadialMotion.lean:83:43: error: Type mismatch
+  Continuous.smul continuous_const ca
+has type
+  Continuous ((fun x => ?m.126) • a)
+but is expected to have type
+  Continuous (A t)
+Intrexagon/FixedReturn/RadialMotion.lean:209:49: error: Application type mismatch: The argument
+  r
+has type
+  ℝ
+but is expected to have type
+  ↑(Icc r₀ r₁)
+in the application
+  f r
+Intrexagon/FixedReturn/RadialMotion.lean:209:55: error: Application type mismatch: The argument
+  r
+has type
+  ℝ
+but is expected to have type
+  ↑(Icc r₀ r₁)
+in the application
+  g r
+Intrexagon/FixedReturn/RadialMotion.lean:246:37: error: Application type mismatch: The argument
+  r
+has type
+  ℝ
+but is expected to have type
+  ↑(Ioc 0 R)
+in the application
+  f r
+Intrexagon/FixedReturn/RadialMotion.lean:246:43: error: Application type mismatch: The argument
+  r
+has type
+  ℝ
+but is expected to have type
+  ↑(Ioc 0 R)
+in the application
+  g r
+Intrexagon/FixedReturn/RadialMotion.lean:304:13: error: Application type mismatch: The argument
+  hr
+has type
+  r ∈ Ici 0
+but is expected to have type
+  ?m.148 ≤ ?m.149
+in the application
+  LE.le.eq_or_lt hr

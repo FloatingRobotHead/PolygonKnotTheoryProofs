@@ -1,0 +1,196 @@
+COMMAND ['/workspace/scratch/2b95c89360f4/work/fixed_return/environment/runtime/lean-4.36.0-linux/bin/lake', 'env', 'lean', '-s', '65536', '-Dbackward.isDefEq.respectTransparency=false', '-Dbackward.isDefEq.respectTransparency.types=false', '-Dbackward.isDefEq.respectTransparency.instanceSearchTypes=false', '-Dbackward.defeqAttrib.useBackward=true', '-Dbackward.whnf.reducibleClassField=true', '-DmaxHeartbeats=800000', 'Intrexagon/FixedReturn/PreparationOrdered.lean']
+Intrexagon/FixedReturn/PreparationOrdered.lean:27:6: error(lean.invalidField): Invalid field `orderedSite`: The environment does not contain `Trefoil.ResolvedSweep.orderedSite`, so it is not possible to project the field `orderedSite` from an expression
+  D
+of type `ResolvedSweep K a L R`
+Intrexagon/FixedReturn/PreparationOrdered.lean:29:36: error(lean.invalidField): Invalid field `orderedSite`: The environment does not contain `Trefoil.ResolvedSweep.orderedSite`, so it is not possible to project the field `orderedSite` from an expression
+  D
+of type `ResolvedSweep K a L R`
+Intrexagon/FixedReturn/PreparationOrdered.lean:32:46: error(lean.invalidField): Invalid field `orderedSite`: The environment does not contain `Trefoil.ResolvedSweep.orderedSite`, so it is not possible to project the field `orderedSite` from an expression
+  D
+of type `ResolvedSweep K a L R`
+Intrexagon/FixedReturn/PreparationOrdered.lean:33:2: error(lean.unknownIdentifier): Unknown identifier `D.orderedSite.strictMono`
+Intrexagon/FixedReturn/PreparationOrdered.lean:37:34: error(lean.invalidField): Invalid field `orderedSite`: The environment does not contain `Trefoil.ResolvedSweep.orderedSite`, so it is not possible to project the field `orderedSite` from an expression
+  D
+of type `ResolvedSweep K a L R`
+Intrexagon/FixedReturn/PreparationOrdered.lean:40:26: error(lean.invalidField): Invalid field `orderedSite`: The environment does not contain `Trefoil.ResolvedSweep.orderedSite`, so it is not possible to project the field `orderedSite` from an expression
+  D
+of type `ResolvedSweep K a L R`
+Intrexagon/FixedReturn/PreparationOrdered.lean:40:43: error(lean.invalidField): Invalid field `orderedSite_range`: The environment does not contain `Trefoil.ResolvedSweep.orderedSite_range`, so it is not possible to project the field `orderedSite_range` from an expression
+  D
+of type `ResolvedSweep K a L R`
+Intrexagon/FixedReturn/PreparationOrdered.lean:44:19: error(lean.invalidField): Invalid field `orderedSite_mem`: The environment does not contain `Trefoil.ResolvedSweep.orderedSite_mem`, so it is not possible to project the field `orderedSite_mem` from an expression
+  D
+of type `ResolvedSweep K a L R`
+Intrexagon/FixedReturn/PreparationOrdered.lean:58:48: error: unsolved goals
+case this
+K : AnalyticKnot
+a L R : ℝ
+D : ResolvedSweep K a L R
+s t : ℝ
+hs : s ∈ D.sites
+ht : t ∈ D.sites
+st : s < t
+gap : ¬(D.cut s).2 < (D.cut t).1
+overlap : (D.cut t).1 ≤ (D.cut s).2
+so : a < (D.cut s).1 ∧ (D.cut s).1 < s ∧ s < (D.cut s).2 ∧ (D.cut s).2 < L
+⊢ ?m.64
+
+K : AnalyticKnot
+a L R : ℝ
+D : ResolvedSweep K a L R
+s t : ℝ
+hs : s ∈ D.sites
+ht : t ∈ D.sites
+st : s < t
+gap : ¬(D.cut s).2 < (D.cut t).1
+overlap : (D.cut t).1 ≤ (D.cut s).2
+so : a < (D.cut s).1 ∧ (D.cut s).1 < s ∧ s < (D.cut s).2 ∧ (D.cut s).2 < L
+this : ?m.64
+⊢ False
+Intrexagon/FixedReturn/PreparationOrdered.lean:62:7: error: unexpected token 'to'; expected command
+Intrexagon/FixedReturn/PreparationOrdered.lean:72:22: error(lean.invalidField): Invalid field `orderedSite`: The environment does not contain `Trefoil.ResolvedSweep.orderedSite`, so it is not possible to project the field `orderedSite` from an expression
+  D
+of type `ResolvedSweep K a L R`
+Intrexagon/FixedReturn/PreparationOrdered.lean:73:23: error(lean.invalidField): Invalid field `orderedSite`: The environment does not contain `Trefoil.ResolvedSweep.orderedSite`, so it is not possible to project the field `orderedSite` from an expression
+  D
+of type `ResolvedSweep K a L R`
+Intrexagon/FixedReturn/PreparationOrdered.lean:78:7: error(lean.invalidField): Invalid field `cuts_strictly_ordered`: The environment does not contain `Trefoil.ResolvedSweep.cuts_strictly_ordered`, so it is not possible to project the field `cuts_strictly_ordered` from an expression
+  D
+of type `ResolvedSweep K a L R`
+Intrexagon/FixedReturn/PreparationOrdered.lean:75:27: error(lean.invalidField): Invalid field `orderedSite_mem`: The environment does not contain `Trefoil.ResolvedSweep.orderedSite_mem`, so it is not possible to project the field `orderedSite_mem` from an expression
+  D
+of type `ResolvedSweep K a L R`
+Intrexagon/FixedReturn/PreparationOrdered.lean:74:13: error: unsolved goals
+K : AnalyticKnot
+a L R : ℝ
+D : ResolvedSweep K a L R
+f : ℝ
+Lf : L < f
+i : Fin D.sites.card
+⊢ a < (D.cut sorry).1 ∧ (D.cut sorry).1 < (D.cut sorry).2 ∧ (D.cut sorry).2 < f
+Intrexagon/FixedReturn/PreparationOrdered.lean:82:47: error(lean.invalidField): Invalid field `orderedSite`: The environment does not contain `Trefoil.ResolvedSweep.orderedSite`, so it is not possible to project the field `orderedSite` from an expression
+  D
+of type `ResolvedSweep K a L R`
+Intrexagon/FixedReturn/PreparationOrdered.lean:82:7: error(lean.invalidField): Invalid field `orderedWindows`: The environment does not contain `Trefoil.ResolvedSweep.orderedWindows`, so it is not possible to project the field `orderedWindows` from an expression
+  D
+of type `ResolvedSweep K a L R`
+Intrexagon/FixedReturn/PreparationOrdered.lean:85:48: error(lean.invalidField): Invalid field `orderedSite`: The environment does not contain `Trefoil.ResolvedSweep.orderedSite`, so it is not possible to project the field `orderedSite` from an expression
+  D
+of type `ResolvedSweep K a L R`
+Intrexagon/FixedReturn/PreparationOrdered.lean:85:7: error(lean.invalidField): Invalid field `orderedWindows`: The environment does not contain `Trefoil.ResolvedSweep.orderedWindows`, so it is not possible to project the field `orderedWindows` from an expression
+  D
+of type `ResolvedSweep K a L R`
+Intrexagon/FixedReturn/PreparationOrdered.lean:88:22: error: Function expected at
+  Ioo ?m.13 i
+but this term has type
+  Set (Fin D.sites.card)
+
+Note: Expected a function because this term is being applied to the argument
+  (D.orderedWindows f Lf).right
+Intrexagon/FixedReturn/PreparationOrdered.lean:88:6: error(lean.invalidField): Invalid field `orderedSite`: The environment does not contain `Trefoil.ResolvedSweep.orderedSite`, so it is not possible to project the field `orderedSite` from an expression
+  D
+of type `ResolvedSweep K a L R`
+Intrexagon/FixedReturn/PreparationOrdered.lean:88:29: error(lean.invalidField): Invalid field `orderedWindows`: The environment does not contain `Trefoil.ResolvedSweep.orderedWindows`, so it is not possible to project the field `orderedWindows` from an expression
+  D
+of type `ResolvedSweep K a L R`
+Intrexagon/FixedReturn/PreparationOrdered.lean:90:25: error(lean.invalidField): Invalid field `orderedSite_mem`: The environment does not contain `Trefoil.ResolvedSweep.orderedSite_mem`, so it is not possible to project the field `orderedSite_mem` from an expression
+  D
+of type `ResolvedSweep K a L R`
+Intrexagon/FixedReturn/PreparationOrdered.lean:89:41: error: unsolved goals
+K : AnalyticKnot
+a L R : ℝ
+D : ResolvedSweep K a L R
+f : ℝ
+Lf : L < f
+i : Fin D.sites.card
+⊢ sorry ∈ sorry
+Intrexagon/FixedReturn/PreparationOrdered.lean:95:7: error(lean.invalidField): Invalid field `orderedWindows`: The environment does not contain `Trefoil.ResolvedSweep.orderedWindows`, so it is not possible to project the field `orderedWindows` from an expression
+  D
+of type `ResolvedSweep K a L R`
+Intrexagon/FixedReturn/PreparationOrdered.lean:95:41: error(lean.invalidField): Invalid field `orderedWindows`: The environment does not contain `Trefoil.ResolvedSweep.orderedWindows`, so it is not possible to project the field `orderedWindows` from an expression
+  D
+of type `ResolvedSweep K a L R`
+Intrexagon/FixedReturn/PreparationOrdered.lean:96:4: error(lean.invalidField): Invalid field `cuts_strictly_ordered`: The environment does not contain `Trefoil.ResolvedSweep.cuts_strictly_ordered`, so it is not possible to project the field `cuts_strictly_ordered` from an expression
+  D
+of type `ResolvedSweep K a L R`
+Intrexagon/FixedReturn/PreparationOrdered.lean:101:52: error(lean.invalidField): Invalid field `orderedSite`: The environment does not contain `Trefoil.ResolvedSweep.orderedSite`, so it is not possible to project the field `orderedSite` from an expression
+  D
+of type `ResolvedSweep K a L R`
+Intrexagon/FixedReturn/PreparationOrdered.lean:100:23: error(lean.invalidField): Invalid field `orderedWindows`: The environment does not contain `Trefoil.ResolvedSweep.orderedWindows`, so it is not possible to project the field `orderedWindows` from an expression
+  D
+of type `ResolvedSweep K a L R`
+Intrexagon/FixedReturn/PreparationOrdered.lean:101:10: error(lean.invalidField): Invalid field `orderedWindows`: The environment does not contain `Trefoil.ResolvedSweep.orderedWindows`, so it is not possible to project the field `orderedWindows` from an expression
+  D
+of type `ResolvedSweep K a L R`
+Intrexagon/FixedReturn/PreparationOrdered.lean:102:18: error(lean.invalidField): Invalid field `orderedSite_mem`: The environment does not contain `Trefoil.ResolvedSweep.orderedSite_mem`, so it is not possible to project the field `orderedSite_mem` from an expression
+  D
+of type `ResolvedSweep K a L R`
+Intrexagon/FixedReturn/PreparationOrdered.lean:106:52: error(lean.invalidField): Invalid field `orderedSite`: The environment does not contain `Trefoil.ResolvedSweep.orderedSite`, so it is not possible to project the field `orderedSite` from an expression
+  D
+of type `ResolvedSweep K a L R`
+Intrexagon/FixedReturn/PreparationOrdered.lean:105:27: error(lean.invalidField): Invalid field `orderedWindows`: The environment does not contain `Trefoil.ResolvedSweep.orderedWindows`, so it is not possible to project the field `orderedWindows` from an expression
+  D
+of type `ResolvedSweep K a L R`
+Intrexagon/FixedReturn/PreparationOrdered.lean:106:10: error(lean.invalidField): Invalid field `orderedWindows`: The environment does not contain `Trefoil.ResolvedSweep.orderedWindows`, so it is not possible to project the field `orderedWindows` from an expression
+  D
+of type `ResolvedSweep K a L R`
+Intrexagon/FixedReturn/PreparationOrdered.lean:107:19: error(lean.invalidField): Invalid field `orderedSite_mem`: The environment does not contain `Trefoil.ResolvedSweep.orderedSite_mem`, so it is not possible to project the field `orderedSite_mem` from an expression
+  D
+of type `ResolvedSweep K a L R`
+Intrexagon/FixedReturn/PreparationOrdered.lean:111:7: error(lean.invalidField): Invalid field `orderedWindows`: The environment does not contain `Trefoil.ResolvedSweep.orderedWindows`, so it is not possible to project the field `orderedWindows` from an expression
+  D
+of type `ResolvedSweep K a L R`
+Intrexagon/FixedReturn/PreparationOrdered.lean:117:26: error(lean.invalidField): Invalid field `orderedSite`: The environment does not contain `Trefoil.ResolvedSweep.orderedSite`, so it is not possible to project the field `orderedSite` from an expression
+  D
+of type `ResolvedSweep K a L R`
+Intrexagon/FixedReturn/PreparationOrdered.lean:117:43: error(lean.invalidField): Invalid field `orderedSite_range`: The environment does not contain `Trefoil.ResolvedSweep.orderedSite_range`, so it is not possible to project the field `orderedSite_range` from an expression
+  D
+of type `ResolvedSweep K a L R`
+Intrexagon/FixedReturn/PreparationOrdered.lean:125:7: error(lean.invalidField): Invalid field `orderedWindows`: The environment does not contain `Trefoil.ResolvedSweep.orderedWindows`, so it is not possible to project the field `orderedWindows` from an expression
+  D
+of type `ResolvedSweep K a L R`
+Intrexagon/FixedReturn/PreparationOrdered.lean:133:26: error(lean.invalidField): Invalid field `orderedSite`: The environment does not contain `Trefoil.ResolvedSweep.orderedSite`, so it is not possible to project the field `orderedSite` from an expression
+  D
+of type `ResolvedSweep K a L R`
+Intrexagon/FixedReturn/PreparationOrdered.lean:133:43: error(lean.invalidField): Invalid field `orderedSite_range`: The environment does not contain `Trefoil.ResolvedSweep.orderedSite_range`, so it is not possible to project the field `orderedSite_range` from an expression
+  D
+of type `ResolvedSweep K a L R`
+Intrexagon/FixedReturn/PreparationOrdered.lean:146:7: error(lean.invalidField): Invalid field `orderedWindows`: The environment does not contain `Trefoil.ResolvedSweep.orderedWindows`, so it is not possible to project the field `orderedWindows` from an expression
+  D
+of type `ResolvedSweep K a L R`
+Intrexagon/FixedReturn/PreparationOrdered.lean:154:7: error(lean.invalidField): Invalid field `orderedWindows`: The environment does not contain `Trefoil.ResolvedSweep.orderedWindows`, so it is not possible to project the field `orderedWindows` from an expression
+  D
+of type `ResolvedSweep K a L R`
+Intrexagon/FixedReturn/PreparationOrdered.lean:155:6: error: Failed to rewrite using equation theorems for `OrderedWindows.prefixTrace`
+Intrexagon/FixedReturn/PreparationOrdered.lean:166:34: error(lean.invalidField): Invalid field `orderedWindows`: The environment does not contain `Trefoil.ResolvedSweep.orderedWindows`, so it is not possible to project the field `orderedWindows` from an expression
+  D
+of type `ResolvedSweep K a L R`
+Intrexagon/FixedReturn/PreparationOrdered.lean:167:10: error(lean.invalidField): Invalid field `orderedWindows`: The environment does not contain `Trefoil.ResolvedSweep.orderedWindows`, so it is not possible to project the field `orderedWindows` from an expression
+  D
+of type `ResolvedSweep K a L R`
+Intrexagon/FixedReturn/PreparationOrdered.lean:170:7: error(lean.invalidField): Invalid field `orderedSite`: The environment does not contain `Trefoil.ResolvedSweep.orderedSite`, so it is not possible to project the field `orderedSite` from an expression
+  D
+of type `ResolvedSweep K a L R`
+Intrexagon/FixedReturn/PreparationOrdered.lean:170:23: error(lean.invalidField): Invalid field `orderedSite_mem`: The environment does not contain `Trefoil.ResolvedSweep.orderedSite_mem`, so it is not possible to project the field `orderedSite_mem` from an expression
+  D
+of type `ResolvedSweep K a L R`
+Intrexagon/FixedReturn/PreparationOrdered.lean:176:17: error(lean.invalidField): Invalid field `orderedWindows`: The environment does not contain `Trefoil.ResolvedSweep.orderedWindows`, so it is not possible to project the field `orderedWindows` from an expression
+  D
+of type `ResolvedSweep K a L R`
+Intrexagon/FixedReturn/PreparationOrdered.lean:178:8: error(lean.invalidField): Invalid field `orderedWindows_previousChords_all`: The environment does not contain `Trefoil.ResolvedSweep.orderedWindows_previousChords_all`, so it is not possible to project the field `orderedWindows_previousChords_all` from an expression
+  D
+of type `ResolvedSweep K a L R`
+Intrexagon/FixedReturn/PreparationOrdered.lean:177:34: error: unsolved goals
+K : AnalyticKnot
+a L R : ℝ
+D : ResolvedSweep K a L R
+ha : a ∈ Ico 0 1
+Ra : R < a + 1
+f : ℝ
+Lf : L < f
+fR : f ≤ R
+regular : f ∉ D.events
+⊢ Disjoint sorry (chordTrace K.curve a f)
+
+EXIT 1
+SECONDS 33.296

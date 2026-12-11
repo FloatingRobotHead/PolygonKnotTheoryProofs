@@ -1,0 +1,27 @@
+IntrexagonReversedChords436.lean:224:14: warning: This simp argument is unused:
+  finrank_euclideanSpace_fin
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+IntrexagonReversedChords436.lean:443:37: error: Application type mismatch: The argument
+  hz
+has type
+  k 2 = 0 ∨ V.ofLp 2 = 0
+but is expected to have type
+  ?m.114 * ?m.115 = 0
+in the application
+  mul_eq_zero.mp hz
+IntrexagonReversedChords436.lean:521:70: error: Invalid `⟨...⟩` notation: The expected type of this term could not be determined
+IntrexagonReversedChords436.lean:521:57: error: invalid `▸` notation, the equality
+  Eq.symm szero
+has type 
+  b = station 0
+but neither side of the equality is mentioned in the type
+  ?m.921
+IntrexagonReversedChords436.lean:527:55: error(lean.invalidField): Invalid field `and`: The environment does not contain `Exists.and`, so it is not possible to project the field `and` from an expression
+  self_mem_nhdsWithin
+of type
+  ∃ a ∈ 𝓝 0, ∃ b ∈ 𝓟 {0}ᶜ, {0}ᶜ = a ∩ b
+IntrexagonReversedChords436.lean:526:9: error: Tactic `rcases` failed: `x✝ : ?m.922` is not an inductive datatype

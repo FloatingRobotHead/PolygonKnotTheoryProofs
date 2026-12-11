@@ -1,0 +1,11 @@
+{
+  "command": [
+    "/workspace/scratch/2b95c89360f4/work/fixed_return/environment/runtime/lean-4.36.0-linux/bin/lake",
+    "build",
+    "+Intrexagon.FixedReturn.Restoration:olean"
+  ],
+  "cwd": "/workspace/scratch/2b95c89360f4/work/fixed_return/Trexagon",
+  "exit_code": 0,
+  "elapsed_seconds": 5.898,
+  "log": "/workspace/scratch/2b95c89360f4/work/fixed_return/evidence_fixed_return/restoration-build-1.log"
+}

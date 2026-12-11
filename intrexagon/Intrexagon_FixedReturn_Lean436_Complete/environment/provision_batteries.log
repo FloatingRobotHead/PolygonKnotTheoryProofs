@@ -1,0 +1,6 @@
+["git", "init", "-q"]
+["git", "remote", "add", "origin", "https://github.com/leanprover-community/batteries"]
+["git", "fetch", "--depth", "1", "origin", "b4b25a3886a16daacaf6615c2eea7170a6e8f458"]
+From https://github.com/leanprover-community/batteries
+ * branch            b4b25a3886a16daacaf6615c2eea7170a6e8f458 -> FETCH_HEAD
+["git", "checkout", "--detach", "-q", "FETCH_HEAD"]

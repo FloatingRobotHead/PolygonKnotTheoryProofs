@@ -1,0 +1,76 @@
+IntrexagonContactOrder436.lean:726:4: error: linarith failed to find a contradiction
+case refine_1
+f : ℝ → ℝ
+cf : Continuous f
+a b c d : ℝ
+ab : a ≤ b
+cd : c ≤ d
+ordered : ∀ u ∈ Icc a b, ∀ v ∈ Icc c d, f u < f v
+u : ℝ
+hu : u ∈ Icc a b
+maxU : IsMaxOn f (Icc a b) u
+v : ℝ
+hv : v ∈ Icc c d
+minV : IsMinOn f (Icc c d) v
+gap : f u < f v
+x : ℝ
+hx : x ∈ Icc a b
+bound : x ∈ {x | (fun x => f x ≤ f u) x}
+a✝ : (f u + f v) / 2 ≤ f x
+⊢ False
+failed
+IntrexagonContactOrder436.lean:729:4: error: linarith failed to find a contradiction
+case refine_2
+f : ℝ → ℝ
+cf : Continuous f
+a b c d : ℝ
+ab : a ≤ b
+cd : c ≤ d
+ordered : ∀ u ∈ Icc a b, ∀ v ∈ Icc c d, f u < f v
+u : ℝ
+hu : u ∈ Icc a b
+maxU : IsMaxOn f (Icc a b) u
+v : ℝ
+hv : v ∈ Icc c d
+minV : IsMinOn f (Icc c d) v
+gap : f u < f v
+x : ℝ
+hx : x ∈ Icc c d
+bound : x ∈ {x | (fun x => f v ≤ f x) x}
+a✝ : f x ≤ (f u + f v) / 2
+⊢ False
+failed
+IntrexagonContactOrder436.lean:741:2: error: linarith failed to find a contradiction
+S : Set ℝ
+compact : IsCompact S
+nonempty : S.Nonempty
+f : ℝ → ℝ
+cf : Continuous f
+r : ℝ
+before : ∀ s ∈ S, f s < r
+u : ℝ
+hu : u ∈ S
+maxU : IsMaxOn f S u
+gap : f u < r
+x : ℝ
+hx : x ∈ S
+bound : x ∈ {x | (fun x => f x ≤ f u) x}
+a✝ : (f u + r) / 2 ≤ f x
+⊢ False
+failed
+IntrexagonContactOrder436.lean:753:30: error: Application type mismatch: The argument
+  eq
+has type
+  (fun x => ((-ρ) x, P x)) x = (fun x => ((-ρ) x, P x)) y
+but is expected to have type
+  (fun x => (ρ x, P x)) x = (fun x => (ρ x, P x)) y
+in the application
+  congrArg Prod.snd eq
+IntrexagonContactOrder436.lean:761:30: error: Application type mismatch: The argument
+  hx
+has type
+  (fun x => (ρ x, P x)) x = (-r, p)
+but is expected to have type
+  (fun x => ((-ρ) x, P x)) x = (r, p)
+in the application
+  congrArg Prod.snd hx

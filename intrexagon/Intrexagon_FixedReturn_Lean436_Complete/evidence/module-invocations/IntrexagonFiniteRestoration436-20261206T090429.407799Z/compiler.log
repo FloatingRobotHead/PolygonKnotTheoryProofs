@@ -1,0 +1,13 @@
+IntrexagonFiniteRestoration436.lean:23:22: error: unexpected token 'protected'; expected '_' or identifier
+IntrexagonFiniteRestoration436.lean:23:31: error: unexpected token ':'; expected 'lemma'
+IntrexagonFiniteRestoration436.lean:24:35: error: unexpected token ','; expected 'lemma'
+IntrexagonFiniteRestoration436.lean:27:34: error: unexpected token ','; expected 'lemma'
+IntrexagonFiniteRestoration436.lean:29:62: error: unexpected token 'with'; expected 'lemma'
+IntrexagonFiniteRestoration436.lean:36:16: error: unexpected token ':='; expected 'lemma'
+IntrexagonFiniteRestoration436.lean:36:29: error: unexpected token '∪'; expected 'lemma'
+IntrexagonFiniteRestoration436.lean:86:36: error: unexpected token ','; expected ')'
+IntrexagonFiniteRestoration436.lean:95:14: error: unexpected token ':='; expected 'lemma'
+IntrexagonFiniteRestoration436.lean:108:46: error(lean.invalidField): Invalid field `mono`: The environment does not contain `Function.mono`, so it is not possible to project the field `mono` from an expression
+  Metric.cthickening_mem_nhdsSet T positive
+of type
+  ?m.20 ∈ 𝓝 '' T → ?m.20 ∈ {t | Metric.cthickening δ T ∈ t}

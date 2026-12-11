@@ -1,0 +1,24 @@
+'Intrexagon.NewConeAlgebra.two_strict_incidences' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Intrexagon.NewConeAlgebra.strict_incidence_of_closed_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trefoil.OneHole.Extraction.original_arc_cone_collision_supplies_hexagon' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Trefoil.OneHole.Extraction.corner_incidence_supplies_hexagon' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Trefoil.OneHole.Extraction.closed_corner_collision_supplies_hexagon' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Trefoil.OneHole.Extraction.OriginalArcCut.buffers_of_spectator_clearance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Trefoil.OneHole.Extraction.OriginalArcCut.localized_cone_clearance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Trefoil.OneHole.Extraction.hexagon_of_single_edited_crossing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Trefoil.OneHole.Extraction.hexagon_of_restored_source_traces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Trefoil.OneHole.Extraction.restore_graph_cut_off_track' depends on axioms: [propext, Classical.choice, Quot.sound]

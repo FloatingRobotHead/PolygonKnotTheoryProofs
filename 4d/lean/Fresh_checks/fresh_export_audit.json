@@ -1,0 +1,10 @@
+{
+  "theorem": "KnotRemanence.Oriented.SpatialOrderAudit.manuscript_from_immersions",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "bytes": 440824584,
+  "sha256": "b3bfc4d2edd42ccfdf7617ded08e97c1f6b01b7400d60db3da8790b958463146"
+}

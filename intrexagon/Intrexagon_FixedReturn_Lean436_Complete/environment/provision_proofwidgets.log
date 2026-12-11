@@ -1,0 +1,6 @@
+["git", "init", "-q"]
+["git", "remote", "add", "origin", "https://github.com/leanprover-community/ProofWidgets4"]
+["git", "fetch", "--depth", "1", "origin", "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203"]
+From https://github.com/leanprover-community/ProofWidgets4
+ * branch            2f0f3520daeac2d9310ff25b7a877a0e5cdaa203 -> FETCH_HEAD
+["git", "checkout", "--detach", "-q", "FETCH_HEAD"]

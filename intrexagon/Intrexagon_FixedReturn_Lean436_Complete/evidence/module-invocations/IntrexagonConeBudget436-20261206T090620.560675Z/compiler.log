@@ -1,0 +1,4 @@
+IntrexagonConeBudget436.lean:21:38: warning: `mul_le_one₀` has been deprecated: No replacement, use constituent lemmas from proof.
+IntrexagonConeBudget436.lean:55:8: warning: `mul_le_one₀` has been deprecated: No replacement, use constituent lemmas from proof.
+IntrexagonConeBudget436.lean:108:13: error: unexpected token ')'; expected term
+IntrexagonConeBudget436.lean:141:9: error: Tactic `rcases` failed: `x✝ : ?m.129` is not an inductive datatype

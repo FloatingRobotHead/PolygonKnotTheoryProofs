@@ -1,0 +1,6 @@
+["git", "init", "-q"]
+["git", "remote", "add", "origin", "https://github.com/leanprover-community/mathlib4"]
+["git", "fetch", "--depth", "1", "origin", "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"]
+From https://github.com/leanprover-community/mathlib4
+ * branch            fc4f59e577feb1a4956671bc04ac18aaaf8cd842 -> FETCH_HEAD
+["git", "checkout", "--detach", "-q", "FETCH_HEAD"]

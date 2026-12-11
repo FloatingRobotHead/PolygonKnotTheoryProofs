@@ -1,0 +1,81 @@
+IntrexagonCenterPlanes436.lean:35:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+IntrexagonCenterPlanes436.lean:37:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+IntrexagonCenterPlanes436.lean:41:4: error: Type mismatch: After simplification, term
+  nullImage
+ has type
+  @Eq ENNReal (volume (chart '' domain)) 0
+but is expected to have type
+  @Eq ENNReal (volume {a | a ∈ chart '' domain}) 0
+IntrexagonCenterPlanes436.lean:48:2: error: Tactic `apply` failed: could not unify the conclusion of `Prod.ext rfl`
+  ?m.456 = ?m.456
+with the goal
+  chart (p.1, s) = p
+
+Note: The full type of `Prod.ext rfl` is
+  ?m.456.2 = ?m.456.2 → ?m.456 = ?m.456
+
+K : AnalyticKnot
+np : ¬LiesInPlane K
+bad : Set ℝ
+nullBad : volume bad = 0
+X Y Z : Space →L[ℝ] ℝ
+sep : ∀ (v : Space), X v = 0 → Y v = 0 → Z v = 0 → v = 0
+chart : PlaneParams → PlaneParams := fun p => (p.1, (cutNormal X Y Z p) (K.curve p.2))
+domain : Set PlaneParams := univ ×ˢ bad
+zero : volume domain = 0
+dK : Differentiable ℝ K.curve
+smooth : DifferentiableOn ℝ chart domain
+this✝ : volume.IsAddHaarMeasure
+this : volume.IsAddHaarMeasure
+nullImage : volume (chart '' domain) = 0
+avoid : ∀ᵐ (p : PlaneParams), p ∉ chart '' domain
+p : PlaneParams
+out : p ∉ chart '' domain
+G : GoodCut K
+normal : G.normal = cutNormal X Y Z p
+level : G.level = p.2
+s : ℝ
+hs : s ∈ bad
+hit : G.normal (K.curve s) = G.level
+⊢ chart (p.1, s) = p
+IntrexagonCenterPlanes436.lean:136:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+IntrexagonCenterPlanes436.lean:108:66: warning: This simp argument is unused:
+  PiLp.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [N, cutNormal, P, e]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+IntrexagonCenterPlanes436.lean:117:37: warning: This simp argument is unused:
+  PiLp.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [e]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+IntrexagonCenterPlanes436.lean:124:36: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+IntrexagonCenterPlanes436.lean:124:36: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`

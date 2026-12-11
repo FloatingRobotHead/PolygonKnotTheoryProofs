@@ -1,0 +1,4 @@
+IntrexagonSecantCenters436.lean:70:4: error: `dsimp` made no progress
+IntrexagonSecantCenters436.lean:97:28: error: Invalid projection: Projection operates on types of the form `C ...` where C is a constant. The expression
+  h
+has type `?m.238.1 x✝` which does not have the necessary form.

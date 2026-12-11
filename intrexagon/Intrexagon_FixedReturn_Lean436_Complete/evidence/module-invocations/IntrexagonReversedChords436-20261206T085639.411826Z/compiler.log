@@ -1,0 +1,16 @@
+IntrexagonReversedChords436.lean:224:14: warning: This simp argument is unused:
+  finrank_euclideanSpace_fin
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+IntrexagonReversedChords436.lean:550:46: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+IntrexagonReversedChords436.lean:550:50: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+IntrexagonReversedChords436.lean:550:50: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`

@@ -1,0 +1,15 @@
+IntrexagonCenterSelection436.lean:44:44: warning: `Set.Infinite.diff` has been deprecated: Use `Set.Infinite.sdiff` instead
+IntrexagonCenterSelection436.lean:48:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [PiLp.single_apply] at z
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+IntrexagonCenterSelection436.lean:94:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`

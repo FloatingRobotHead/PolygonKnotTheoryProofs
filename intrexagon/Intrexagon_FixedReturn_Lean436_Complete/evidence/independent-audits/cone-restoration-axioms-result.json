@@ -1,0 +1,18 @@
+{
+  "command": [
+    "/workspace/scratch/4bf4d54cda61/lean_pass436/environment/toolchain/lean-4.36.0-linux/bin/lake",
+    "env",
+    "lean",
+    "-s",
+    "65536",
+    "-Dbackward.isDefEq.respectTransparency=false",
+    "-Dbackward.isDefEq.respectTransparency.types=false",
+    "-Dbackward.isDefEq.respectTransparency.instanceSearchTypes=false",
+    "-Dbackward.defeqAttrib.useBackward=true",
+    "-Dbackward.whnf.reducibleClassField=true",
+    "-DmaxHeartbeats=800000",
+    "/workspace/scratch/4bf4d54cda61/new_approach436/audit/IntrexagonConeRestorationAudit436.lean"
+  ],
+  "exit_code": 0,
+  "source_sha256": "eec390b766aace36e8268b8c4c75c4b0ab23ae307fe221634885d34e3ff3fffa"
+}

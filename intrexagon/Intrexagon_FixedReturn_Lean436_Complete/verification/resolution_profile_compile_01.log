@@ -1,0 +1,83 @@
+COMMAND: ['/workspace/scratch/2b95c89360f4/work/fixed_return/environment/runtime/lean-4.36.0-linux/bin/lake', 'env', 'lean', '-s', '65536', '-Dbackward.isDefEq.respectTransparency=false', '-Dbackward.isDefEq.respectTransparency.types=false', '-Dbackward.isDefEq.respectTransparency.instanceSearchTypes=false', '-Dbackward.defeqAttrib.useBackward=true', '-Dbackward.whnf.reducibleClassField=true', '-DmaxHeartbeats=800000', 'Intrexagon/FixedReturn/ResolutionProfile.lean']
+Intrexagon/FixedReturn/ResolutionProfile.lean:55:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  advancingChord g c d x
+in the target expression
+  heightBumpedChord p (g c) (g d) N amp χ ((x - c) / (d - c)) = (fun x => advancingChord g c d x + (amp * χ x) • N) x
+
+case pos
+g : ℝ → Space
+p : Space →L[ℝ] ℝ
+c d e : ℝ
+cd : c < d
+de : d ≤ e
+height : ∀ x ∈ Icc c e, p (g x) = x
+amp : ℝ
+χ : ℝ → ℝ
+N : Space
+support : Function.support χ ⊆ Ioo c d
+positive : 0 < d - c
+hc : p (g c) = c
+hd : p (g d) = d
+chordHeight : ∀ (u : ℝ), p (edge (g c) (g d) u) = c + u * (d - c)
+x : ℝ
+hx : x ∈ Icc c e
+xd : x ≤ d
+hu : (x - c) / (d - c) ∈ Icc 0 1
+coord : c + (x - c) / (d - c) * (d - c) = x
+⊢ heightBumpedChord p (g c) (g d) N amp χ ((x - c) / (d - c)) = (fun x => advancingChord g c d x + (amp * χ x) • N) x
+Intrexagon/FixedReturn/ResolutionProfile.lean:71:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  advancingChord g c d x
+in the target expression
+  (fun x => advancingChord g c d x + (amp * χ x) • N) x = heightBumpedChord p (g c) (g d) N amp χ u
+
+case mpr.inl
+g : ℝ → Space
+p : Space →L[ℝ] ℝ
+c d e : ℝ
+cd : c < d
+de : d ≤ e
+height : ∀ x ∈ Icc c e, p (g x) = x
+amp : ℝ
+χ : ℝ → ℝ
+N : Space
+support : Function.support χ ⊆ Ioo c d
+positive : 0 < d - c
+hc : p (g c) = c
+hd : p (g d) = d
+chordHeight : ∀ (u : ℝ), p (edge (g c) (g d) u) = c + u * (d - c)
+u : ℝ
+hu : u ∈ Icc 0 1
+x : ℝ := c + u * (d - c)
+cx : c ≤ x
+xd : x ≤ d
+fraction : (x - c) / (d - c) = u
+⊢ (fun x => advancingChord g c d x + (amp * χ x) • N) x = heightBumpedChord p (g c) (g d) N amp χ u
+Intrexagon/FixedReturn/ResolutionProfile.lean:97:4: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (fun x => advancingChord H.graph ((⇑p ∘ K.curve) c) ((⇑p ∘ K.curve) d) x + (amp * χ x) • N) ''
+    Icc ((⇑p ∘ K.curve) c) ((⇑p ∘ K.curve) e)
+in the target expression
+  (fun x => advancingChord H.graph (p (K.curve c)) (p (K.curve d)) x + (amp * χ x) • N) ''
+      Icc (p (K.curve c)) (p (K.curve e)) =
+    heightBumpedChord p (K.curve c) (K.curve d) N amp χ '' Icc 0 1 ∪ K.curve '' Icc d e
+
+K : AnalyticKnot
+p : Space →L[ℝ] ℝ
+l r c d e : ℝ
+H : HeightCoordinates K p l r
+hc : c ∈ Icc l r
+he : e ∈ Icc l r
+cd : c < d
+de : d ≤ e
+amp : ℝ
+χ : ℝ → ℝ
+N : Space
+support : Function.support χ ⊆ Ioo (p (K.curve c)) (p (K.curve d))
+hd : d ∈ Icc l r
+heightCD : (⇑p ∘ K.curve) c < (⇑p ∘ K.curve) d
+heightDE : (⇑p ∘ K.curve) d ≤ (⇑p ∘ K.curve) e
+graphHeight : ∀ x ∈ Icc (p (K.curve c)) (p (K.curve e)), p (H.graph x) = x
+⊢ (fun x => advancingChord H.graph (p (K.curve c)) (p (K.curve d)) x + (amp * χ x) • N) ''
+      Icc (p (K.curve c)) (p (K.curve e)) =
+    heightBumpedChord p (K.curve c) (K.curve d) N amp χ '' Icc 0 1 ∪ K.curve '' Icc d e
+
+EXIT: 1

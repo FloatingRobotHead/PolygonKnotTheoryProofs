@@ -1,0 +1,7 @@
+verification/UniformConePrefixCheck.lean:172:9: error: Function expected at
+  isOpen_ne
+but this term has type
+  IsOpen[?m.1429] {y | y ≠ ?m.1431}
+
+Note: Expected a function because this term is being applied to the argument
+  lc

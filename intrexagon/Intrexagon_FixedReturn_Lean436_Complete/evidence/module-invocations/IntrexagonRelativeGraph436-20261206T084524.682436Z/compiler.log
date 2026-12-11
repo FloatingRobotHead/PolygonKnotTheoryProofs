@@ -1,0 +1,14 @@
+IntrexagonRelativeGraph436.lean:30:36: warning: This simp argument is unused:
+  smul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [map_add, map_smul, ny, nz, add_zero, map_zero, smul_eq_mul, mul_zero] at tests
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+IntrexagonRelativeGraph436.lean:77:14: warning: This simp argument is unused:
+  finrank_euclideanSpace_fin
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

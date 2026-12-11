@@ -1,0 +1,40 @@
+COMMAND: ['/workspace/scratch/2b95c89360f4/work/fixed_return/environment/runtime/lean-4.36.0-linux/bin/lake', 'env', 'lean', '-s', '65536', '-Dbackward.isDefEq.respectTransparency=false', '-Dbackward.isDefEq.respectTransparency.types=false', '-Dbackward.isDefEq.respectTransparency.instanceSearchTypes=false', '-Dbackward.defeqAttrib.useBackward=true', '-Dbackward.whnf.reducibleClassField=true', '-DmaxHeartbeats=800000', 'Intrexagon/FixedReturn/ResolutionProfile.lean']
+Intrexagon/FixedReturn/ResolutionProfile.lean:171:6: error: Type mismatch
+  add_le_add_left (mul_le_mul_of_nonneg_right (shellProfile_abs_le p P V amp bounds r) (norm_nonneg N)) ?m.218
+has type
+  |shellProfile p P V amp χ r| * ‖N‖ + ?m.218 ≤ |amp| * ‖N‖ + ?m.218
+but is expected to have type
+  |r - 1| * ‖V‖ + |shellProfile p P V amp χ r| * ‖N‖ ≤ |r - 1| * ‖V‖ + |amp| * ‖N‖
+Intrexagon/FixedReturn/ResolutionProfile.lean:206:31: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  DivisionMonoid (Sort ?u.50)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+Intrexagon/FixedReturn/ResolutionProfile.lean:206:30: error: Application type mismatch: The argument
+  ⋯.mpr ?m.55
+has type
+  (-?m.52)⁻¹
+but is expected to have type
+  (height D - height C)⁻¹ < 0
+in the application
+  mul_neg_of_neg_of_pos (inv_neg.mpr ?m.55)
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Intrexagon/FixedReturn/ResolutionProfile.lean:223:54: error: unsolved goals
+case e_s
+height p : Space →L[ℝ] ℝ
+F P C D N : Space
+lam₀ : ℝ
+crossing : P = edge C D lam₀
+atCrossing : height (P - F) = 1
+negative : height (D - C) < 0
+amp : ℝ
+χ : ℝ → ℝ
+difference : height (D - C) = height (D - F) - height (C - F)
+u : ℝ
+⊢ u * height (D - C) * (height (D - C))⁻¹ = u
+
+EXIT: 1

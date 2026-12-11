@@ -1,0 +1,481 @@
+
+===== PAGE 1 =====
+Intrexagons in analytic knots
+Theorem 1. Every nontrivial regular real-analytic knot K : R/Z →R3 has six distinct points, in their
+cyclic order on K, whose consecutive straight segments form an embedded trefoil or its mirror.
+Outline of the proof
+Choose a suitable exposed point A and grow an arc of K from A to F, closing it by the straight return
+AF. The shortcut starts unknotted and becomes knotted. At a transition the return meets finitely many
+interior points. Replace small arcs around them by chords. At a suitable nearby embedded shortcut these
+edits change whether it is knotted. Fix that nearby return.
+Edits in windows supported by a plane through the return preserve knot type. Insert the remaining
+chords in their order along K, extending each from its fixed first endpoint. One isolated chord-return
+crossing must change whether the shortcut is knotted.
+The order gives geometric clearance. Two transverse original chords give the required trefoil hexagon if
+they cross the return in reverse source order, with the earlier chord crossing nearer F. Applying this
+observation also to auxiliary secants shows that, in the absence of such a hexagon, earlier edits miss the
+cone from F over the untouched late arc and its corner triangle.
+At the selected crossing, if a slight contraction of the original early arc meets the late cone, six original
+vertices satisfy the three-piercing test below. Otherwise the early loop can be cleared from the cone. A
+sphere separates the two loops except at the crossing, and an explicit ambient isotopy exchanges its two
+resolutions. This contradicts their different knot statuses.
+Here a regular knot is an embedding with K′ ̸= 0. Its period-one lift is also denoted K. An ambient
+isotopy is a family of homeomorphisms starting at the identity, with maps and inverses jointly continuous
+in time and space. Nontrivial means not ambient isotopic to a circle. The trefoil is
+T (t) = ((2 + cos 3t) cos 2t, (2 + cos 3t) sin 2t, sin 3t),
+t
+(mod 2π).
+Fix K as in the theorem. It is nonplanar, since regular planar loops are unknotted (Appendix B). An
+original point belongs to K. An intrexagon is a hexagon as in the theorem; its edges need not avoid
+the rest of K. Write U < V for source order on an oriented arc of K, UV = [U, V ] for a segment, and
+[U, V, W] for a filled triangle. A piercing, written UV ⋔[X, Y, Z], is a transverse intersection of the
+open segment with the relative interior of a nondegenerate triangle. Piercings persist under small vertex
+changes.
+Lemma 2 (Three piercings). If six points in cyclic order A, B, C, D, E, F satisfy
+AB ⋔[C, D, E],
+CD ⋔[E, F, A],
+EF ⋔[A, B, C],
+(1)
+their polygon is embedded and ambient isotopic to T or its mirror.
+Appendix C proves this test, including identification with the displayed trefoil.
+1
+Original chords
+A plane through distinct original points A, F is good for AF if every intersection with K is transverse
+(the tangent is not parallel to the plane there) and no three collinear original points in the plane include
+A or F (an anchored collinear triple). A plane supports an arc if the arc lies in one closed half-space. A
+height H is a nonconstant affine function; its plane is H = 0.
+1
+
+===== PAGE 2 =====
+Lemma 3 (Supporting plane or crossing chord). Suppose an original closed subarc I misses the line
+through U, V . Suppose also that a linear coordinate takes every point of I strictly between its values at U
+and V . Either a plane through UV supports I, or an original chord with endpoints interior to I crosses
+open UV and K is transverse to the common plane at both chord endpoints.
+Proof. Project perpendicular to UV , with its line projecting to zero. The directions of the projected arc
+form a compact connected subset of the circle. If it lies in a closed semicircle, the required supporting
+plane exists. Otherwise it overlaps its antipodal image in an open arc. The angular derivative vanishes
+only where det(V −U, K(t) −U, K′(t)) = 0, a finite set by Appendix A. Choose opposite directions in
+the overlap avoiding their images, the endpoint directions, and all their antipodes. Their preimages give
+an interior-ended chord meeting the axis between the endpoint levels. Nonzero angular derivatives give
+transversality.
+Lemma 4 (Corner and reversed chords). Suppose original A < C < D < F lie in a plane Π, open
+AF, CD cross at X, and K is transverse to Π at D. An earlier chord UV , with A ≤U < V < C,
+whose open segment meets the relative interior of [X, F, D], gives an intrexagon. If UV ⊂Π, also
+require transversality at U, V . Consequently transverse original chords in disjoint source windows give an
+intrexagon when they cross a return in reverse source order: the earlier chord meets the return closer to
+its terminal.
+Proof. If UV ⊂Π, write a corner point as (1 −k)U + kV . Move U off Π, strictly after A, and adjust V
+so that H(V ) = −(1 −k)H(U)/k, where H = 0 defines Π. The same chord fraction now gives a point of
+the plane near the old intersection, hence still inside the corner; the chord is transverse. For Q = UV ∩Π,
+we have UV ⋔[C, D, F]. The section CQ of [U, V, C] crosses open XF, so FA ⋔[U, V, C]. Move D
+along K to U’s side of Π. The plane FAU crosses CD at X. After the move its intersection with CD′
+remains interior to that segment, and has a small positive U coordinate in the triangle FAU. Its F, A
+coordinates remain positive because X was inside FA. Thus CD′ ⋔[F, A, U]. They give the intrexagon
+U, V, C, D′, F, A.
+For reversed chords UV, CD, the first return intersection lies in open XF. If their planes coincide,
+rotate the UV plane about AF; transversality supplies nearby original endpoints. Let H1 = 0 be the
+plane of UV and AF, distinct from Π. Move U slightly along K toward the sign of H1(D), keeping V
+fixed. The new intersection with Π is near the old return intersection, and its H1 value has the sign of
+H1(D) because its U coefficient is positive. Thus it lies inside XFD, reducing to the preceding case.
+For a set Y and vertex V , write CV (Y ) = {(1−s)V +sQ : Q ∈Y, 0 ≤s ≤1}. The following comparison
+is proved in Section 3.
+The two local resolutions of an isolated transverse crossing replace the chord by small normal bumps
+of opposite sign in a ball meeting only the crossing strands. Same-sign profiles are equivalent by graph
+motion in Appendix B.
+Lemma 5 (Cone comparison). Let a < c < d < b < a + 1 and A, C, D, F be their original points in a
+plane good for AF. Close K([a, b]) by AF, replace K([c, d]) by CD, and replace finitely many earlier
+subarcs by chords whose union is J. Suppose the resulting curve is embedded except for the transverse
+double point AF ∩CD = X. If
+J ∩CF (K([d, b]) ∪[X, F, D]) = ∅,
+then there is an intrexagon or the two local resolutions are ambient isotopic.
+2
+
+===== PAGE 3 =====
+2
+Fixing the return
+For a < t < a + 1, the shortcut is K([a, t]) ∪[K(t), K(a)]. Its status, if embedded, is trivial or nontrivial.
+A strictly exposed point has a plane through it with the rest of K strictly on one side. A private graph
+ball meets K in a single height-graph arc.
+Lemma 6 (Choice of anchor and cutting planes). There is a strictly exposed anchor A with nonzero
+curvature and finitely many original points on every line through it. Embedded shortcut times are dense.
+Shortcut type is locally constant relative to embedded times, also after fixed interior chord replacements in
+private graph balls. Trivial and nontrivial times have a common closure point t0 ∈(a, a + 1) with finitely
+many interior return contacts.
+In every terminal interval one can choose F so that AF contains no third original point, the original
+points Z whose line FZ contains no third original point are dense, and points C giving planes good for
+AF are dense in every original source interval away from A, F.
+See Appendix A for the proof.
+Assume no intrexagon exists. At the transition t0 write the contacts as
+Qi = K(si) = A + xi(F0 −A),
+a < s1 < · · · < sm < t0,
+0 < xi < 1,
+F0 = K(t0).
+The xi are distinct; they give spatial order, not source order. Choose disjoint closed source windows Ii
+about si in disjoint private graph balls. For an affine coordinate ξ with ξ(A) = 0, ξ(F0) = 1, shrink the
+balls to have disjoint ξ ranges ordered like the xi, between the endpoint levels even for nearby terminals.
+Shrink the arcs so every forward chord direction is an increasing height. Convexity keeps chords in their
+balls; height order keeps them off retained local pieces.
+Protecting the cone.
+If i < j and xi < mink≥j xk, then
+Qi /∈CF0(K([sj, t0])).
+A generator containing Qi would end on the old return line at a station at most xi, positive by exposure.
+The late arc has no such contact. Before choosing chord endpoints, shrink the balls, windows and terminal
+neighborhood to protect these finitely many gaps: for each such pair (i, j) the ith ball misses
+CF (K([d, b]) ∪[X, F, D])
+(2)
+whenever b is nearby, c < d belong to Ij, F = K(b), D = K(d), and X is an interior crossing of AF and
+K(c)D. A failure along shrinking neighborhoods would, by compactness, limit to the forbidden old cone:
+the late arcs limit into K([sj, t0]) and the corner triangles into [Qj, F0].
+Freezing the return.
+Choose ci < si < di interior to Ii with chords missing AF0.
+Indeed, if
+det(F0 −A, K(ci) −A, K(di) −A) vanished on an open rectangle, fixing ci off the line would put an open
+arc in a plane. The fully edited shortcut at t0 is embedded. The chords stay clear for nearby terminals,
+so at nearby original embedded times the edited shortcut is also embedded and has constant status
+by Lemma 6. Both original statuses approach t0; choose a nearby embedded time of opposite status.
+Relative local constancy and graph motion give terminal and left-endpoint intervals where clearance and
+opposite statuses persist at original embedded times.
+Apply Lemma 6 to fix F = K(b) in that terminal interval, then independently choose each ci so that
+AFCi is good for AF, where Ci = K(ci). The original and fully edited shortcuts are embedded with
+opposite statuses. The return AF stays fixed.
+3
+
+===== PAGE 4 =====
+Call a window unsupported if no plane through AF supports its original arc. Only these windows need
+to be edited. For a replacement, hold Ci fixed and advance D = K(d) from ci to di, replacing K([ci, d])
+by CiD. This is a continuous graph family with fixed window endpoints, including the zero cut. Only the
+active chord can meet AF.
+Supported replacements preserve type. A supporting height is positive at Ci: otherwise its interior
+minimum contradicts transversality to the good plane AFCi. The open active chord therefore stays
+strictly on that side of the supporting plane; its original endpoint misses AF. Graph motion gives an
+ambient isotopy regardless of edits in the other private windows. Thus the shortcut with only unsupported
+replacements still has status opposite to the original. We insert these chords in source order; the next
+lemma protects the cone.
+Lemma 7 (Order of unsupported windows). For unsupported i < j, one has xi < xk for every k ≥j.
+Proof. Both windows miss the line AF by choice of F. The chord lemma supplies transverse chords; the
+reversed-chord lemma forces xi < xj. Suppose xk < xi for some k ≥j; then k > j. Put Z = Qk. Both
+windows must also be unsupported through FZ. Otherwise a supporting height H ≥0 on window p = i
+or j, vanishing at F, Z, satisfies
+H(Qp) = (1 −xp/xk)H(A),
+hence H(A) ≤0.
+For h(Y ) = ξ(F)−ξ(Y ), positive on these windows and at A, Z, the nonzero height G = H −H(A)h/h(A)
+would support the window through A, F, a contradiction. Indeed, G ≡0 evaluated at Z forces H(A) = 0
+and then H ≡0. Unsupportedness persists for nearby Z′: otherwise supporting unit normals would limit
+to one through F, Z. Choose an original Z′ whose line with F contains no third original point, using the
+dense partners of F. Both windows lie between the levels of Z′ and F. From F to Z′ their source order
+is i, j, their spatial order j, i. The chord and reversed-chord lemmas give an intrexagon, a contradiction.
+The actual return AF has not moved.
+Selecting a crossing.
+Insert the unsupported chords in source order. Every collision in an unsupported
+window has D in the fixed good plane AFCi. There are finitely many such points: transversality makes
+the compact plane intersection discrete. Let d0 be a collision parameter. For nearby d, projection to the
+cutting plane gives a unique interior crossing with chord fraction λ(d). If H is signed normal height, its
+separation is
+β(d) = λ(d)H(K(d)),
+β′(d0) = λ(d0)(H ◦K)′(d0) ̸= 0.
+Choose one small crossing ball and a bump profile equal to one near all these projected crossings and
+zero outside the ball. From a sufficiently nearby embedded state d∗, move d to d0 while adding a normal
+bump of height β(d∗) −β(d). The separation stays β(d∗) ̸= 0. The bump preserves height along the
+chord direction at d0, and compact clearance protects the other strands. Graph motion identifies the
+nearby state with the corresponding local resolution.
+Between collision times, graph motion preserves type. The opposite initial and final statuses therefore
+force a crossing in some unsupported window j whose local resolutions have opposite statuses. All
+previous edits lie in earlier unsupported windows. Lemma 7 gives xi < mink≥j xk for each such window
+i. By (2), their chords miss the late cone. Lemma 5 now identifies the two resolutions ambiently, a
+contradiction. This proves Theorem 1.
+3
+The cone comparison
+Use the endpoints of Lemma 5, their good plane Π and crossing X. Write S = K([a, c]) and T = K([d, b]).
+4
+
+===== PAGE 5 =====
+Lemma 8 (Cone extraction). For every sufficiently small e > 0, an intersection of (1 −e)T + e(D + F)/2
+with CA(S) gives an intrexagon.
+Proof. The intersecting radial segment and contracted point give B ∈S, E ∈T with
+(1 −s)A + sB = (1 −e)E + e(D + F)/2.
+If there are collisions for arbitrarily small e, a convergent subsequence gives a limiting equality E =
+(1 −s)A + sB. Disjointness of S, T excludes s = 0, 1 and B = A. If either remaining point lay in
+Π, the distinct original points A, B, E would be collinear there, contrary to goodness for AF. Thus,
+uniformly for small collisions, s stays away from 0, 1, B, E stay off Π and lie inside their source arcs.
+Write X = (1 −τ)A + τF = (1 −λ)C + λD, where 0 < τ, λ < 1. A row (z1, z2, z3, z4) below denotes the
+affine point obtained by dividing its coefficients by their positive sum. In the frame (A, D, E, F),
+C ∼(ℓ, −q, 0, 1),
+B ∼(−r, 1, t, 1),
+ℓ= 1 −τ
+τ
+, q = λ
+τ , r = 2(1 −s)
+e
+, t = 2(1 −e)
+e
+.
+For small e, rq > ℓ. Fix such an e and one collision before moving D along K to a nearby D′ on E’s side
+of Π. In the new frame the E coefficient of C becomes w′ = q′H(D′)/H(E) > 0, where H = 0 defines Π.
+Here q′ is the positive magnitude of the negative D′ coefficient, close to q. All the other strict inequalities
+of (3) persist. The three piercings give the intrexagon A, B, C, D′, E, F, in that source order.
+A
+F
+C
+D
+X
+N
+Z
+Cutting plane Π
+A
+N
+E
+Q
+B
+Z
+Section through A, E, N
+Figure 1: Schematic sections of the cone collision Q = (1−s)A+sB = (1−e)E+eN, where N = (D+F)/2.
+The section of triangle CDE is EZ, with Z = AN ∩CD; crossing it gives the first piercing. Moving D
+to D′ along K completes the sextuple A, B, C, D′, E, F; X, N, Q, Z are auxiliary points.
+Proof of Lemma 5. Assume there is no intrexagon. Let R ⊂S be the finite union of original closed arcs
+retained after the earlier replacements. The early loop follows R ∪J from A to C, then CX, XA; the late
+loop is T ∪FX ∪XD. The corner lemma gives
+(R ∪J) ∩[X, F, D] = ∅,
+[X, A, C] ∩CF (T) = ∅.
+The first holds for J by hypothesis. An R point inside the late triangle gives a forbidden corner chord
+from A; on XF or XD it gives an additional actual intersection, and on FD an anchored collinear triple.
+For the second assertion, a generator FE, E ∈T, meets the early triangle only if E ∈Π. Interior entry
+gives the corner obstruction with source order reversed. A boundary-only hit at X, A, or C gives an
+anchored collinear triple. Otherwise FE must end on an edge or lie along it. Ending on AC gives a
+collinear triple with A, on XC an extra actual intersection, and on XA requires lying on AF. The only
+edge line containing F is AF, already excluded. The generators FF, FD directly miss the triangle.
+5
+
+===== PAGE 6 =====
+Clearing the cone.
+Reversing source order in Lemma 8 gives e0 > 0 and M = (A + C)/2 with
+((1 −η)S + ηM) ∩CF (T) = ∅
+(0 < η < e0).
+Using distance functions, choose a compactly supported Lipschitz cutoff 0 ≤χ ≤1, zero on the late loop,
+J, both corner triangles, and a small closed crossing ball disjoint from R ∪J ∪T, and positive elsewhere
+on R. For sufficiently small 0 < e < e0,
+Hu(Y ) = Y + ueχ(Y )(M −Y ),
+0 ≤u ≤1,
+has displacement Lipschitz constant below one, so is an ambient isotopy fixing that set. Each moved
+Y ∈R ⊂S has η = eχ(Y ) ∈(0, e0), so H1(Y ) misses CF (T). Fixed early points lie in J or [X, A, C],
+whose union meets the late cone only at X. Fixing [X, F, D] prevents new entry into that triangle by
+injectivity. Hence the cleared early loop meets the late cone only at X.
+Separating the loops.
+The cleared loops have strictly ordered radii on each ray from F, except where
+they meet at X. We construct a separating surface, flat near the unchanged crossing, then exchange the
+resolutions in a shell. Translate F to zero. Choose a linear height ℓ(X) = 1 increasing from late to early
+on both crossing strands and constant in their normal direction. This is possible since AF and CD are
+independent directions in Π. On the ray through X, every other early point has height above one. Every
+other late point has height below one, since otherwise its cone would contain the early return just beyond
+X. Compactness away from X and straightness near it preserve these inequalities on an angular cap.
+Thus 1/ℓseparates the loops there. On every remaining ray choose a positive radius between all late
+and early radii (omit a bound if its trace is absent). Compactness preserves these strict bounds in a
+neighborhood. Take a finite cover and average the local radii with normalized weights dist(u, S2 \ V ),
+using only the planar radius on a smaller cap. Extend the planar choice by 1/ max(ℓ, c0) with small
+c0 > 0. The positive continuous radius ρ separates the loops.
+The radial homeomorphism ru 7→ru/ρ(u) sends the separator to the unit sphere; ρ’s positive bounds
+give continuity of the map and inverse at zero. A thin shell meets only the unchanged straight strands
+in the crossing ball, by compact separation of the remote trace from the sphere. Near them its radial
+coordinate is ℓ. Choose the two normal bumps supported inside the shell and the angular cap. They
+preserve ℓ, so each resolved strand is a graph over radius. The two configurations agree near both shell
+boundaries. Each sphere contains a fixed return point and one other point. Appendix B’s radial graph
+motion exchanges these configurations while fixing the return. Conjugate by the radial map and undo
+the clearing isotopy.
+A
+Analytic preparation
+We use Mathlib’s identity theorem and its local-inverse and analytic-inverse theorems. The implicit form
+follows by inverting (u, v) 7→(u, G(u, v)) when DvG is invertible.
+Proof of Lemma 6. An affine height restricted to the nonplanar analytic curve K is a nonzero analytic
+function. Its zeros are isolated and hence finite on the parameter circle. Thus every plane, and consequently
+every line, meets K finitely.
+We will also use that, for fixed P ∈R3 and v ̸= 0,
+t 7−→det(v, K(t) −P, K′(t))
+has finitely many zeros. Otherwise it vanishes identically. Perpendicular projection to v then gives
+coordinates (x, y) with xy′−yx′ = 0. On an interval where x ̸= 0, after exchanging coordinates if necessary,
+y/x is constant. That original subarc, and hence K by analyticity, lies in a plane, a contradiction.
+6
+
+===== PAGE 7 =====
+We need centers with only countably many obstructed partners.
+Put ∆(s, t) = det(K(t) −
+K(s), K′(s), K′(t)). At a trisecant
+K(u) = (1 −λ)K(s) + λK(t)
+with distinct parameters, the Jacobian in (s, t, λ) has determinant ±λ(1 −λ)∆(s, t). Where nonzero,
+the analytic implicit-function theorem supplies analytic charts (s, t, λ)(u) on connected open intervals.
+Use local real lifts of the source parameters. The relatively open chart images cover the nondegenerate
+incidence set; its countable basis gives a countable subcover.
+Let E consist of the constant values of the first-coordinate functions s(u), modulo one. It is countable.
+Every other such function has countable fibers modulo one: each is a countable union of discrete real
+fibers on its connected chart interval. For s /∈E, nondegenerate partners therefore form a countable set;
+the remaining partners lie among the finitely many zeros of ∆(s, ·). Thus the parameters t ̸= s whose line
+K(s)K(t) contains a third original point form a countable set Os.
+Choose an original point P outside the planes {p : (p −K(s)) · K′(s) = 0}, s ∈E. This is possible
+because each meets K finitely. Let A = K(a) be farthest from P. Since (P −A) · K′(a) = 0, our choice
+gives a /∈E. Put na = A −P. Maximality gives
+na · (K(t) −A) ≤−1
+2∥K(t) −A∥2,
+na · K′′(a) ≤−∥K′(a)∥2 < 0.
+Thus A is strictly exposed and has nonzero curvature.
+In any terminal interval choose b /∈E ∪Oa ∪{t : ∆(a, t) = 0} and put F = K(b). The excluded set is
+countable. The line AF has no third original point, Ob is countable, and ∆(a, b) ̸= 0 makes AF parallel
+to neither endpoint tangent. A plane through AF tangent at a nonendpoint K(t) requires
+det(F −A, K(t) −A, K′(t)) = 0.
+There are finitely many such parameters, each determining one plane; endpoint tangencies add at most
+two planes. Collinear original triples through A or F give only countably many further planes, since
+Oa, Ob are countable. Every forbidden plane meets K finitely. Thus only countably many parameters c
+give a plane AFK(c) that is not good for AF. Each left endpoint may be chosen independently in its
+prescribed interval. Points Z whose line with F contains no third original point are dense, since Ob is
+countable.
+Appendix B proves local constancy relative to embedded times, including fixed interior edits, by
+terminal caps. Near a, tangent height increases and −na · K is strictly convex as a function of that
+height, since na · K′′(a) < 0. The short arc and return are disjoint height graphs, hence unknotted. Near
+a + 1, replacing the omitted short arc by its chord in a private graph ball preserves type. Nonembedded
+times belong to Oa, so embedded times are dense. Their trivial and nontrivial subsets are nonempty and
+relatively open; their closures in (a, a + 1) cover that interval and must meet. Relative local constancy
+excludes embeddedness at a common closure point t0, whose return has finitely many contacts.
+B
+Ambient motions
+Small displacements.
+For an L-Lipschitz displacement w : E →R3 on a nonempty subset E of R3,
+the coordinate extensions
+Wi(x) = inf
+p∈E{wi(p) + L∥x −p∥}
+agree with wi and are L-Lipschitz. If
+√
+3L < 1, then x 7→x + uW(x) is an ambient isotopy: iterating
+x 7→y −uW(x) gives a geometrically Cauchy sequence and its unique fixed point. For inverses x, x′ at
+(u, y), (v, y′), with q =
+√
+3L < 1,
+(1 −q)∥x −x′∥≤∥y −y′∥+ |u −v| ∥W(x′)∥,
+7
+
+===== PAGE 8 =====
+which gives joint continuity. Include a prescribed fixed set in E with zero displacement whenever the
+same bound holds. The formula also extends scalar data for every finite L. A path of regular embeddings,
+continuous in the piecewise C1 norm on a fixed finite subdivision and with distinct outgoing rays at joins,
+admits finitely many such steps. On short pieces, regularity gives a lower chord bound; distinct rays give
+the same bound across a join; remote parameter pairs have positive separation by compactness. Small C1
+changes therefore have arbitrarily small Lipschitz displacement relative to the old trace. Applying the
+extension along a finite subdivision gives ambient isotopy between any two members.
+Graph motions.
+A continuous family of height graphs, indexed by a compact interval and with fixed
+endpoints, extends ambiently if remote pieces stay clear and adjacent pieces have heights outside the
+moving interval. For nearby graphs f, g, use the plane maps
+y 7→y + uχ(∥y −f(h)∥)(g(h) −f(h)),
+where h is height and χ is a Lipschitz cutoff equal to one near zero and supported within the clearance.
+Uniform closeness makes the displacement Lipschitz in y with constant below one, giving continuous
+inverses in h, u. Extend by identity at endpoint heights and subdivide the family finitely.
+Two height graphs.
+Two graphs that meet only at their common endpoint heights form an unknot.
+Let those heights be h0 < h1. Subtract their midpoint, extended constantly beyond the height interval,
+to write the graphs as ±a(h), with a(h) ̸= 0 inside. Local arguments patched on overlapping subintervals
+give a continuous argument of a(h). Rotate by its negative, cutting off beyond 2∥a(h)∥. Then rescale radii
+monotonically from ∥a(h)∥to
+p
+(h −h0)(h1 −h), fixing radii beyond twice the larger value. Interpolate
+these rotations and increasing radial maps. Their supports shrink at the tips, so maps and inverses extend
+there, even for an unbounded argument. The resulting loop is a circle. A regular planar loop first lifts
+to two height graphs by height cos(2πs), where s is its period-one parameter. Local chord bounds and
+compact separation make this height Lipschitz on the loop. Its scalar extension to the plane gives the
+ambient vertical shear (x, z) 7→(x, z + uf(x)).
+Radial graph motions.
+Fix q ∈S2 and 0 ≤r0 < r1. Let p0, p1 be continuous maps into S2 \ {q} on
+[r0, r1] if r0 > 0, and on (0, r1] if r0 = 0, agreeing at every positive boundary radius. An ambient isotopy
+preserving radii and fixing the ray q carries rp0(r) to rp1(r). In stereographic coordinates σ from q, use
+on each sphere
+z 7−→z + u
+ σ(p1(r)) −σ(p0(r))
+
+.
+The inverse uses the negative translation. Near each positive radius the vectors are bounded, so maps
+and inverses extend over the pole. They tend to zero at positive boundaries, permitting extension by
+identity outside the radial interval. If r0 = 0, preservation of radius gives joint continuity of maps and
+inverses at the center, even if the translation vectors are unbounded there. This proves the assertion both
+for shells and for punctured balls.
+Terminal caps.
+Choose either the original shortcut family or a family with fixed interior chord
+replacements, and fix an embedded member. The radial construction straightens its original terminal cap
+while fixing its return. Regularity makes distance from the terminal strictly monotone along a sufficiently
+short incoming arc, uniformly for nearby terminal parameters. Choose a fixed small radius R so the
+terminal ball misses the remote trace of this chosen family. The original cap meets each sphere 0 < r ≤R
+once, in direction p(r). For an embedded member, p(r) differs from the return direction q. The radial
+graph motion with p0(r) = p(r) and p1(r) = p(R) compares this embedded member with its capped
+version, fixing the return and the boundary sphere. The capped curve has distinct outgoing rays: radial
+monotonicity handles the cap-boundary join, p(R) ̸= q the terminal, and exposure the anchor. The
+8
+
+===== PAGE 9 =====
+cap-boundary parameter solves ∥K(t) −K(b)∥2 = R2 with nonzero t derivative, so varies analytically
+with the terminal. After reparametrizing its finitely many pieces on a fixed subdivision, the capped family
+varies piecewise C1, so it remains embedded and of constant type nearby. Combining these two assertions
+proves local constancy relative to embedded times of the chosen family. Fixed interior edits cause no
+change to the argument, since the cap ball avoids their trace.
+C
+Three-piercing recognition
+Proof of Lemma 2. The middle piercing makes (A, D, E, F) an affine frame. In homogeneous barycentric
+rows, normalized by their positive sums, the three piercings are equivalent to
+B ∼(−r, s, t, 1),
+C ∼(ℓ, −q, w, 1),
+r, s, t, ℓ, q, w > 0,
+rq > sℓ,
+t > w,
+−r + s + t + 1 > 0,
+ℓ−q + w + 1 > 0.
+(3)
+In the next identities, letters denote the unnormalized homogeneous rows. Division by the common
+positive row sum then gives affine combinations:
+C + qD = ℓA + wE + F,
+B + (r + ℓ)A = C + (s + q)D + (t −w)E,
+B + (s/q)C + (r −sℓ/q)A = (t + sw/q)E + (1 + s/q)F.
+All coefficients are positive, so these give interior intersections.
+The homogeneous determinants
+(A, C, D, E), (D, E, F, A), (E, A, B, C) are 1, −1, s + q, proving transversality. Conversely, the middle
+piercing gives the row of C. The first writes B, after positive scaling, as C + αD + βE −γA, with
+α, β, γ > 0; thus its last coordinate is positive and t > w. In the last piercing, vanishing D, A coordinates
+of a positive combination of A, B, C give s > 0 and r > sℓ/q.
+Piercing edges miss triangle boundaries, separating six nonadjacent edge pairs. The F coordinate
+separates BC, DE (positive versus zero), and the E coordinate separates BC, FA; DE, FA are opposite
+frame edges. Consecutive triples are noncollinear: three are pierced triangles; in FAB, BCD, DEF, the
+points F, B, D lie outside ABC, CDE, EFA, respectively. Thus the polygon is embedded.
+For two admissible row pairs (Bi, Ci) in the same frame, set
+B∗∼(−1, s∗, t∗, 1),
+s∗= 1
+2 min
+i (qi/ℓi),
+t∗= 1 + w0 + w1.
+It pairs with either Ci. Interpolate through (B0, C0), (B∗, C0), (B∗, C1), (B1, C1). Each step preserves
+the strict linear inequalities. Frames are connected, up to reflection: translate to zero, rotate to upper
+triangular form with positive diagonal, then interpolate to the identity. Appendix B extends these
+embedded paths ambiently, so all such hexagons have the same type up to reflection.
+To identify that type, put h =
+√
+3/2 and take
+A = (1, 0, 1),
+B = (−h, 1/2, −1),
+C = (−1/2, −h, 1),
+D = (h, 1/2, −1),
+E = (−1/2, h, 1),
+F = (0, −1, −1).
+For k = 2
+√
+3 −3 ∈(0, 1), (1 −k)A + kB = (2 −
+√
+3)(C + E) + kD. The weights are positive and sum to
+one; the intersection determinant has magnitude 6 + 3
+√
+3. Rotation by 4π/3 gives the other piercings.
+The projected circular order is A, D, E, B, C, F. Alternation of endpoints gives exactly three crossings:
+AB with CD, on ray π/12 with heights k, −k, and its rotations. The angular increments along the
+polygon alternate 5π/6, π/2, giving two circuits with positive radius. After rotation by π/4, parametrize
+9
+
+===== PAGE 10 =====
+by angle 2t: P(t) = (ρ(t) cos 2t, ρ(t) sin 2t, z(t)), t (mod 2π). The radial difference ρ(t) −ρ(t + π) has
+precisely the transverse zeros t = π/6, π/2, 5π/6 modulo π. It is positive at A (t = π/8), whose radius is
+one while the other point lies inside a circle chord. Consequently
+sgn(ρ(t) −ρ(t + π)) = sgn(cos 3t).
+At its zeros, rotational symmetry gives height-difference signs +, −, +, agreeing with sin 3t. Interpolate ρ
+to 2 + cos 3t and z to sin 3t. Positive radii restrict possible collisions to t, t + π; their radial difference, or
+at its zeros their height difference, retains its sign. Positive angular tangent component gives a regular
+piecewise C1 embedded path with distinct joins. Appendix B extends it to an ambient isotopy to T .
+10

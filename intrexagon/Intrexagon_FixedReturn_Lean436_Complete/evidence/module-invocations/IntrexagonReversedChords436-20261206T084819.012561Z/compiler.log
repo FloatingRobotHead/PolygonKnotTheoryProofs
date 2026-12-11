@@ -1,0 +1,6 @@
+IntrexagonReversedChords436.lean:195:4: error: Type mismatch: After simplification, term
+  ss
+ has type
+  ChamberSigns 1 (homogeneous fun i => f (t i))
+but is expected to have type
+  ChamberSigns 1 fun i => ![1, (f (t i)).ofLp 0, (f (t i)).ofLp 1, (f (t i)).ofLp 2]

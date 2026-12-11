@@ -1,0 +1,52 @@
+Trefoil.OneHole.Extraction.extraction_of_single_displaced_hit {K : Trefoil.AnalyticKnot} {a l r b ε : ℝ} (al : a < l)
+  (rb : r < b) (he : ε ∈ Set.Ioo 0 1)
+  (clear :
+    Disjoint (Trefoil.OneHole.closedArc K a l)
+      (Trefoil.shifted ((1 / 2) • (K.curve b + K.curve r)) ε '' Trefoil.OneHole.closedArc K r b))
+  (hit :
+    ¬Disjoint (Trefoil.AlignedCut.sweep (K.curve a) (Trefoil.OneHole.closedArc K a l))
+        (Trefoil.shifted ((1 / 2) • (K.curve b + K.curve r)) ε '' Trefoil.OneHole.closedArc K r b)) :
+  Trefoil.OneHole.Extraction.SideHit K a l r b ∨ Trefoil.OneHole.Extraction.CurvedHit K a l r b ε
+'Trefoil.OneHole.Extraction.extraction_of_single_displaced_hit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Trefoil.OneHole.Extraction.curved_geometry_at_all_small_scales {K : Trefoil.AnalyticKnot} {a l r b : ℝ}
+  (pair : Trefoil.OneHole.Extraction.CutGeometry K a l r b) (G : Trefoil.OneHole.Extraction.GoodCut K)
+  (ha : G.normal (K.curve a) = G.level) (hr : G.normal (K.curve r) = G.level) (hb : G.normal (K.curve b) = G.level) :
+  ∃ δ ∈ Set.Ioc 0 1,
+    ∀ ε ∈ Set.Ioo 0 δ,
+      ∀ s ∈ Set.Ioo a l,
+        ∀ f ∈ Set.Ioo r b,
+          ∀ z ∈ Set.Ioo 0 1,
+            Trefoil.edge (K.curve a) (K.curve s) z = (ε / 2) • K.curve b + (ε / 2) • K.curve r + (1 - ε) • K.curve f →
+              Trefoil.OneHole.Extraction.CurvedGeometryAt K a l r b s f z ε
+'Trefoil.OneHole.Extraction.curved_geometry_at_all_small_scales' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Trefoil.OneHole.Extraction.trexagon_of_small_curved_hit {K : Trefoil.AnalyticKnot} {a l r b : ℝ}
+  (pair : Trefoil.OneHole.Extraction.CutGeometry K a l r b) (G : Trefoil.OneHole.Extraction.GoodCut K)
+  (ha : G.normal (K.curve a) = G.level) (hr : G.normal (K.curve r) = G.level) (hb : G.normal (K.curve b) = G.level) :
+  ∃ δ ∈ Set.Ioc 0 1, ∀ ε ∈ Set.Ioo 0 δ, Trefoil.OneHole.Extraction.CurvedHit K a l r b ε → Trefoil.HasTrefoilHexagon K
+'Trefoil.OneHole.Extraction.trexagon_of_small_curved_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Trefoil.OneHole.Extraction.private_radial_clear_at_all_small_scales {K : Trefoil.AnalyticKnot} {a l r b : ℝ}
+  {G : Trefoil.OneHole.Extraction.GoodCut K} (cut : Trefoil.OneHole.Extraction.PrivateCut K a l r b G)
+  (noHexagon : ¬Trefoil.HasTrefoilHexagon K) :
+  ∃ δ ∈ Set.Ioc 0 1,
+    ∀ ε ∈ Set.Ioo 0 δ,
+      Disjoint (Trefoil.AlignedCut.sweep (K.curve a) (Trefoil.OneHole.closedArc K a l))
+        (Trefoil.shifted ((1 / 2) • (K.curve b + K.curve r)) ε '' Trefoil.OneHole.closedArc K r b)
+'Trefoil.OneHole.Extraction.private_radial_clear_at_all_small_scales' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Trefoil.OneHole.Extraction.protected_radial_clear_at_all_small_scales {K : Trefoil.AnalyticKnot} {a l r b : ℝ}
+  {G : Trefoil.OneHole.Extraction.GoodCut K} (cut : Trefoil.OneHole.Extraction.PrivateCut K a l r b G)
+  (noHexagon : ¬Trefoil.HasTrefoilHexagon K) {B C : Set Trefoil.Space} (bC : IsCompact B) (cC : IsCompact C)
+  (early : Disjoint (Trefoil.AlignedCut.sweep (K.curve a) B) (Trefoil.OneHole.closedArc K r b ∪ C))
+  (late : Disjoint (Trefoil.AlignedCut.sweep (K.curve a) (Trefoil.OneHole.closedArc K a l)) C) :
+  ∃ δ ∈ Set.Ioc 0 1,
+    ∀ ε ∈ Set.Ioo 0 δ,
+      Disjoint (Trefoil.AlignedCut.sweep (K.curve a) (Trefoil.OneHole.closedArc K a l ∪ B))
+        (Trefoil.shifted ((1 / 2) • (K.curve b + K.curve r)) ε '' (Trefoil.OneHole.closedArc K r b ∪ C))
+'Trefoil.OneHole.Extraction.protected_radial_clear_at_all_small_scales' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

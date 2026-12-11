@@ -1,0 +1,65 @@
+[
+  {
+    "module": "HeightGraph",
+    "path": "/workspace/scratch/2b95c89360f4/work/fixed_return/Trexagon/Intrexagon/FixedReturn/HeightGraph.lean",
+    "lines": 212,
+    "sha256": "e946031f7920912aa40cfd3e19b9c4178bb66a85bf7a6bc34607759e7882f4a8",
+    "public_theorems": [
+      "continuous_graph",
+      "graph_at",
+      "graph_height",
+      "inverse_hasDerivAt",
+      "graph_hasDerivAt",
+      "height_image",
+      "graph_image",
+      "advance_height",
+      "advance_injOn",
+      "advance_zero_cut",
+      "advance_endpoints",
+      "advance_image",
+      "advance_joint_continuous"
+    ],
+    "new_axiom_or_sorry": false
+  },
+  {
+    "module": "RetainedFamily",
+    "path": "/workspace/scratch/2b95c89360f4/work/fixed_return/Trexagon/Intrexagon/FixedReturn/RetainedFamily.lean",
+    "lines": 229,
+    "sha256": "f5ed6057f38768b0298099721de2f7d0e3686c5f54e64102ed2b5f83f08e2d08",
+    "public_theorems": [
+      "retainedFamily_joint_continuous",
+      "retainedFamily_fixes_retained",
+      "retainedFamily_range",
+      "retainedFamily_zero_cut",
+      "retainedFamily_final_cut",
+      "compact_retainedFamily_range",
+      "advance_mem_ball",
+      "active_interior_disjoint_retained",
+      "retained_intersection_only_endpoints",
+      "active_return_intersection",
+      "retainedFamily_open_return_intersection",
+      "stageTrace_eq_height_family",
+      "continuous_stage_parameterization"
+    ],
+    "new_axiom_or_sorry": false
+  },
+  {
+    "module": "OrderedMotion",
+    "path": "/workspace/scratch/2b95c89360f4/work/fixed_return/Trexagon/Intrexagon/FixedReturn/OrderedMotion.lean",
+    "lines": 318,
+    "sha256": "d5dc69e22bffeff4764186e6b84ac4b3ca27befebd16244800e7e79f11f4c859",
+    "public_theorems": [
+      "relative_isotopy_union_fixed",
+      "chord_return_disjoint_of_no_collision",
+      "heightFamily_joint_continuous",
+      "heightFamily_height",
+      "heightFamily_endpoints",
+      "heightFamily_range",
+      "regular_retained_motion",
+      "regular_stage_motion",
+      "regular_stage_motion_of_private_geometry",
+      "exists_ordinary_change_of_private_stages"
+    ],
+    "new_axiom_or_sorry": false
+  }
+]

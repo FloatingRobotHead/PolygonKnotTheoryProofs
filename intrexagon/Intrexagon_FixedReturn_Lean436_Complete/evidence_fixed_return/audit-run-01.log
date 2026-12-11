@@ -1,0 +1,95 @@
+verification/FixedReturnAudit.lean:120:10: error: unexpected token 'prefix'; expected '[', '{', '|', '⦃' or term
+verification/FixedReturnAudit.lean:120:17: error: unexpected token '=>'; expected ':'
+verification/FixedReturnAudit.lean:120:44: error: unexpected token '||'; expected ':'
+verification/FixedReturnAudit.lean:120:80: error: unexpected token '++'; expected ':'
+verification/FixedReturnAudit.lean:167:0: error: Aborting evaluation since the expression depends on the 'sorry' axiom, which can lead to runtime instability and crashes.
+
+To attempt to evaluate anyway despite the risks, use the '#eval!' command.
+structure Trefoil.AnalyticKnot : Type
+number of parameters: 0
+fields:
+  Trefoil.AnalyticKnot.curve : ℝ → Trefoil.Space
+  Trefoil.AnalyticKnot.periodic : Function.Periodic self.curve 1
+  Trefoil.AnalyticKnot.analytic : AnalyticOnNhd ℝ self.curve Set.univ
+  Trefoil.AnalyticKnot.regular : ∀ (t : ℝ), deriv self.curve t ≠ 0
+  Trefoil.AnalyticKnot.embedded : Set.InjOn self.curve (Set.Ico 0 1)
+constructor:
+  Trefoil.AnalyticKnot.mk (curve : ℝ → Trefoil.Space) (periodic : Function.Periodic curve 1)
+    (analytic : AnalyticOnNhd ℝ curve Set.univ) (regular : ∀ (t : ℝ), deriv curve t ≠ 0)
+    (embedded : Set.InjOn curve (Set.Ico 0 1)) : Trefoil.AnalyticKnot
+def Trefoil.HasTrefoilHexagon : Trefoil.AnalyticKnot → Prop :=
+fun K =>
+  ∃ t,
+    StrictMono t ∧
+      (∀ (i : Fin 6), t i ∈ Set.Ico 0 1) ∧
+        Function.Injective (Trefoil.polygonMap (K.curve ∘ t)) ∧
+          ∃ m, Trefoil.AmbientIsotopic (Set.range (Trefoil.polygonMap (K.curve ∘ t))) (Trefoil.torusTrefoil m)
+def Trefoil.AmbientIsotopic : Set Trefoil.Space → Set Trefoil.Space → Prop :=
+fun S T =>
+  ∃ H,
+    (Continuous fun z => (H z.1) z.2) ∧
+      (Continuous fun z => (H z.1).symm z.2) ∧
+        (∀ (x : Trefoil.Space), (H ⟨0, Trefoil.AmbientIsotopic._proof_1⟩) x = x) ∧
+          ⇑(H ⟨1, Trefoil.AmbientIsotopic._proof_2⟩) '' S = T
+def Trefoil.AmbientIsotopicFixing : Set Trefoil.Space → Set Trefoil.Space → Set Trefoil.Space → Prop :=
+fun fixed S T =>
+  ∃ H,
+    (Continuous fun z => (H z.1) z.2) ∧
+      (Continuous fun z => (H z.1).symm z.2) ∧
+        (∀ (x : Trefoil.Space), (H 0) x = x) ∧ (∀ (t : ↑Trefoil.Time), ∀ x ∈ fixed, (H t) x = x) ∧ ⇑(H 1) '' S = T
+structure Trefoil.FixedReturn.AnchoredGoodCut (K : Trefoil.AnalyticKnot) (a b : ℝ) : Type
+number of parameters: 3
+fields:
+  Trefoil.FixedReturn.AnchoredGoodCut.normal : Trefoil.Space →L[ℝ] ℝ
+  Trefoil.FixedReturn.AnchoredGoodCut.level : ℝ
+  Trefoil.FixedReturn.AnchoredGoodCut.left_hit : self.normal (K.curve a) = self.level
+  Trefoil.FixedReturn.AnchoredGoodCut.right_hit : self.normal (K.curve b) = self.level
+  Trefoil.FixedReturn.AnchoredGoodCut.transverse : ∀ (t : ℝ),
+      self.normal (K.curve t) = self.level → self.normal (deriv K.curve t) ≠ 0
+  Trefoil.FixedReturn.AnchoredGoodCut.noThree : ∀ (x y z : ℝ),
+      x = a ∨ x = b ∨ y = a ∨ y = b ∨ z = a ∨ z = b →
+        self.normal (K.curve x) = self.level →
+          self.normal (K.curve y) = self.level →
+            self.normal (K.curve z) = self.level →
+              K.curve y ≠ K.curve x →
+                K.curve z ≠ K.curve x →
+                  K.curve z ≠ K.curve y → LinearIndependent ℝ ![K.curve y - K.curve x, K.curve z - K.curve x]
+constructor:
+  Trefoil.FixedReturn.AnchoredGoodCut.mk {K : Trefoil.AnalyticKnot} {a b : ℝ} (normal : Trefoil.Space →L[ℝ] ℝ)
+    (level : ℝ) (left_hit : normal (K.curve a) = level) (right_hit : normal (K.curve b) = level)
+    (transverse : ∀ (t : ℝ), normal (K.curve t) = level → normal (deriv K.curve t) ≠ 0)
+    (noThree :
+      ∀ (x y z : ℝ),
+        x = a ∨ x = b ∨ y = a ∨ y = b ∨ z = a ∨ z = b →
+          normal (K.curve x) = level →
+            normal (K.curve y) = level →
+              normal (K.curve z) = level →
+                K.curve y ≠ K.curve x →
+                  K.curve z ≠ K.curve x →
+                    K.curve z ≠ K.curve y → LinearIndependent ℝ ![K.curve y - K.curve x, K.curve z - K.curve x]) :
+    Trefoil.FixedReturn.AnchoredGoodCut K a b
+structure Trefoil.FixedReturn.OriginalArcCut (K : Trefoil.AnalyticKnot) (a l r b : ℝ)
+  (G : Trefoil.FixedReturn.AnchoredGoodCut K a b) : Prop
+number of parameters: 6
+fields:
+  Trefoil.FixedReturn.OriginalArcCut.order : a < l ∧ l < r ∧ r < b ∧ b < a + 1
+  Trefoil.FixedReturn.OriginalArcCut.hits : G.normal (K.curve l) = G.level ∧ G.normal (K.curve r) = G.level
+  Trefoil.FixedReturn.OriginalArcCut.crosses : ∃ v ∈ Set.Ioo 0 1,
+      ∃ w ∈ Set.Ioo 0 1, Trefoil.edge (K.curve l) (K.curve r) v = Trefoil.edge (K.curve a) (K.curve b) w
+constructor:
+  Trefoil.FixedReturn.OriginalArcCut.mk {K : Trefoil.AnalyticKnot} {a l r b : ℝ}
+    {G : Trefoil.FixedReturn.AnchoredGoodCut K a b} (order : a < l ∧ l < r ∧ r < b ∧ b < a + 1)
+    (hits : G.normal (K.curve l) = G.level ∧ G.normal (K.curve r) = G.level)
+    (crosses :
+      ∃ v ∈ Set.Ioo 0 1,
+        ∃ w ∈ Set.Ioo 0 1, Trefoil.edge (K.curve l) (K.curve r) v = Trefoil.edge (K.curve a) (K.curve b) w) :
+    Trefoil.FixedReturn.OriginalArcCut K a l r b G
+def Trefoil.FixedReturn.Pierces : Trefoil.Space →
+  Trefoil.Space → Trefoil.Space → Trefoil.Space → Trefoil.Space → Prop :=
+fun P Q A B C =>
+  Nonempty (Trefoil.ThreePiercingChamber.PositiveIncidence P Q A B C) ∧ LinearIndependent ℝ ![A - C, B - C, Q - P]
+def Trefoil.FixedReturn.ChordReturnCollision : Trefoil.AnalyticKnot → ℝ → ℝ → ℝ → ℝ → Prop :=
+fun K a c f d =>
+  ∃ u ∈ Set.Ioo 0 1, ∃ v ∈ Set.Ioo 0 1, Trefoil.edge (K.curve c) (K.curve d) u = Trefoil.edge (K.curve a) (K.curve f) v
+def Trefoil.FixedReturn.advancingChord : (ℝ → Trefoil.Space) → ℝ → ℝ → ℝ → Trefoil.Space :=
+fun g c d x => if x ≤ d then g c + (x - c) • dslope g c d else g x

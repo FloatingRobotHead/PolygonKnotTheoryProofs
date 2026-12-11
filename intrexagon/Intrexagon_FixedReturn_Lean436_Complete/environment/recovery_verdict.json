@@ -1,0 +1,129 @@
+{
+  "status": "RUNTIME_AND_MATHLIB_CONTROLS_PASS",
+  "compiler_version": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "compiler_archive": {
+    "name": "lean-4.36.0-linux.tar.zst",
+    "path": "/workspace/scratch/2b95c89360f4/work/fixed_return/environment/lean-4.36.0-linux.tar.zst",
+    "bytes": 607649028,
+    "sha256": "2b7ab1ed8b92d2e6abfaf41344823b510064dbc9c0260cac73eb496ab2dea6eb",
+    "expected_sha256_source": "official GitHub release API",
+    "url": "https://github.com/leanprover/lean4/releases/download/v4.36.0/lean-4.36.0-linux.tar.zst",
+    "elapsed_seconds": 23.6
+  },
+  "project_toolchain": "leanprover/lean4:v4.36.0",
+  "package_sources": [
+    {
+      "name": "mathlib",
+      "required_revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "observed_revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source_clean": true
+    },
+    {
+      "name": "plausible",
+      "required_revision": "054b228ce0ac61d767c6e71ba73a24728f191b72",
+      "observed_revision": "054b228ce0ac61d767c6e71ba73a24728f191b72",
+      "source_clean": true
+    },
+    {
+      "name": "LeanSearchClient",
+      "required_revision": "4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9",
+      "observed_revision": "4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9",
+      "source_clean": true
+    },
+    {
+      "name": "importGraph",
+      "required_revision": "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0",
+      "observed_revision": "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0",
+      "source_clean": true
+    },
+    {
+      "name": "proofwidgets",
+      "required_revision": "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203",
+      "observed_revision": "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203",
+      "source_clean": true
+    },
+    {
+      "name": "aesop",
+      "required_revision": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a",
+      "observed_revision": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a",
+      "source_clean": true
+    },
+    {
+      "name": "Qq",
+      "required_revision": "ff055a2fcc835935e0ae607339b455a5f5896b4b",
+      "observed_revision": "ff055a2fcc835935e0ae607339b455a5f5896b4b",
+      "source_clean": true
+    },
+    {
+      "name": "batteries",
+      "required_revision": "b4b25a3886a16daacaf6615c2eea7170a6e8f458",
+      "observed_revision": "b4b25a3886a16daacaf6615c2eea7170a6e8f458",
+      "source_clean": true
+    },
+    {
+      "name": "Cli",
+      "required_revision": "50810f72af7618bee62fe9800dc26e806c188703",
+      "observed_revision": "50810f72af7618bee62fe9800dc26e806c188703",
+      "source_clean": true
+    }
+  ],
+  "cache_origin": "https://cache.mathlib.org/mathlib4-master",
+  "downloaded_decompressed_cache_files": 3773,
+  "external_compiled_dependencies_rebuilt": false,
+  "project_theorems_checked_by_runtime_recovery": [],
+  "controls": {
+    "core": [
+      {
+        "name": "CoreGood.lean",
+        "exit_code": 0,
+        "expected_success": true,
+        "stdout": "'environment_core_control' depends on axioms: [propext]\n",
+        "stderr": ""
+      },
+      {
+        "name": "CoreBad.lean",
+        "exit_code": 1,
+        "expected_success": false,
+        "stdout": "/workspace/scratch/2b95c89360f4/work/fixed_return/environment/CoreBad.lean:2:50: error: Type mismatch\n  True.intro\nhas type\n  True\nbut is expected to have type\n  False\n",
+        "stderr": ""
+      }
+    ],
+    "mathlib": [
+      {
+        "name": "MathlibGood.lean",
+        "command": [
+          "/workspace/scratch/2b95c89360f4/work/fixed_return/environment/runtime/lean-4.36.0-linux/bin/lake",
+          "env",
+          "lean",
+          "/workspace/scratch/2b95c89360f4/work/fixed_return/environment/MathlibGood.lean"
+        ],
+        "exit_code": 0,
+        "expected_success": true,
+        "stdout": "'environment_mathlib_control' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+        "stderr": ""
+      },
+      {
+        "name": "MathlibBad.lean",
+        "command": [
+          "/workspace/scratch/2b95c89360f4/work/fixed_return/environment/runtime/lean-4.36.0-linux/bin/lake",
+          "env",
+          "lean",
+          "/workspace/scratch/2b95c89360f4/work/fixed_return/environment/MathlibBad.lean"
+        ],
+        "exit_code": 1,
+        "expected_success": false,
+        "stdout": "/workspace/scratch/2b95c89360f4/work/fixed_return/environment/MathlibBad.lean:2:56: error: Type mismatch\n  rfl\nhas type\n  ?m.8 = ?m.8\nbut is expected to have type\n  0 = 1\n",
+        "stderr": ""
+      }
+    ]
+  },
+  "limitations": [
+    "Matching Mathlib compiled dependencies obtained from official community cache; no complete from-source Mathlib rebuild or independent compiled-output provenance attestation.",
+    "No project theorem compilation performed by this runtime recovery task."
+  ],
+  "files": {
+    "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+    "lakefile.toml": "acafa72cbcebf6cd36abeb2cb505bb4cb50ecc04b293c4749f1d856f6d81fb66",
+    "lake-manifest.json": "622326109330783edff4371605ca03b2b6f772c82964ac6eac699357c2829a49"
+  }
+}

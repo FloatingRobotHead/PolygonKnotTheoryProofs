@@ -1,0 +1,25 @@
+IntrexagonSelectedRestoration436.lean:174:36: error: unsolved goals
+case this
+K : AnalyticKnot
+a t i j : ℝ
+short : t < a + 1
+x : ℝ → ℝ
+positions : ∀ p ∈ physicalSites K a t, x p ∈ Ioo 0 1 ∧ K.curve p = edge (K.curve a) (K.curve t) (x p)
+hi : i ∈ physicalSites K a t
+hj : j ∈ physicalSites K a t
+first : x i < x j
+later : ∀ k ∈ physicalSites K a t, j < k → x i < x k
+⊢ ?m.40
+
+K : AnalyticKnot
+a t i j : ℝ
+short : t < a + 1
+x : ℝ → ℝ
+positions : ∀ p ∈ physicalSites K a t, x p ∈ Ioo 0 1 ∧ K.curve p = edge (K.curve a) (K.curve t) (x p)
+hi : i ∈ physicalSites K a t
+hj : j ∈ physicalSites K a t
+first : x i < x j
+later : ∀ k ∈ physicalSites K a t, j < k → x i < x k
+this : ?m.40
+⊢ BeforeLateContacts K a t i j
+IntrexagonSelectedRestoration436.lean:175:7: error: unexpected token 'at'; expected command

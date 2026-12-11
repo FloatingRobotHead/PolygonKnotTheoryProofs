@@ -1,0 +1,35 @@
+COMMAND: ['/workspace/scratch/2b95c89360f4/work/fixed_return/environment/runtime/lean-4.36.0-linux/bin/lake', 'env', 'lean', '-s', '65536', '-Dbackward.isDefEq.respectTransparency=false', '-Dbackward.isDefEq.respectTransparency.types=false', '-Dbackward.isDefEq.respectTransparency.instanceSearchTypes=false', '-Dbackward.defeqAttrib.useBackward=true', '-Dbackward.whnf.reducibleClassField=true', '-DmaxHeartbeats=800000', 'Intrexagon/FixedReturn/GraphFamilyMotion.lean']
+Intrexagon/FixedReturn/GraphFamilyMotion.lean:35:37: error: unsolved goals
+case this
+c e : ℝ
+order : c ≤ e
+p : Space →L[ℝ] ℝ
+F : ↑Time → ↑(Icc c e) → Space
+continuousF : Continuous fun z => F z.1 z.2
+height : ∀ (t : ↑Time) (x : ↑(Icc c e)), p (F t x) = ↑x
+ends : ∀ (t : ↑Time), F t ⟨c, ⋯⟩ = F 0 ⟨c, ⋯⟩ ∧ F t ⟨e, ⋯⟩ = F 0 ⟨e, ⋯⟩
+R : Set Space
+closedR : IsClosed R
+clear : ∀ (t : ↑Time) (x : ↑(Icc c e)), F t x ∉ R
+fixedSet : Set Space := R ∪ {y | p y ≤ c ∨ e ≤ p y}
+cont : ∀ (t : ↑Time), Continuous (F t)
+⊢ ?m.138
+
+c e : ℝ
+order : c ≤ e
+p : Space →L[ℝ] ℝ
+F : ↑Time → ↑(Icc c e) → Space
+continuousF : Continuous fun z => F z.1 z.2
+height : ∀ (t : ↑Time) (x : ↑(Icc c e)), p (F t x) = ↑x
+ends : ∀ (t : ↑Time), F t ⟨c, ⋯⟩ = F 0 ⟨c, ⋯⟩ ∧ F t ⟨e, ⋯⟩ = F 0 ⟨e, ⋯⟩
+R : Set Space
+closedR : IsClosed R
+clear : ∀ (t : ↑Time) (x : ↑(Icc c e)), F t x ∉ R
+fixedSet : Set Space := R ∪ {y | p y ≤ c ∨ e ≤ p y}
+cont : ∀ (t : ↑Time), Continuous (F t)
+this : ?m.138
+⊢ AmbientIsotopicFixing (R ∪ {y | p y ≤ c ∨ e ≤ p y}) (range (F 0)) (range (F 1))
+Intrexagon/FixedReturn/GraphFamilyMotion.lean:39:12: error: unexpected token '('; expected 'add_aesop_rules', 'allow_unused_tactic', 'binder_predicate', 'builtin_cbv_simproc', 'builtin_dsimproc', 'builtin_simproc', 'cbv_simproc', 'def_eval_config_item', 'dsimproc', 'elab', 'elab_rules', 'grind_pattern', 'infix', 'infixl', 'infixr', 'instance', 'macro', 'macro_rules', 'notation', 'notation3', 'postfix', 'prefix', 'simproc', 'syntax' or 'unif_hint'
+Intrexagon/FixedReturn/GraphFamilyMotion.lean:110:25: error: unexpected identifier; expected 'add_aesop_rules', 'allow_unused_tactic', 'binder_predicate', 'builtin_cbv_simproc', 'builtin_dsimproc', 'builtin_simproc', 'cbv_simproc', 'def_eval_config_item', 'dsimproc', 'elab', 'elab_rules', 'grind_pattern', 'infix', 'infixl', 'infixr', 'instance', 'macro', 'macro_rules', 'notation', 'notation3', 'postfix', 'prefix', 'simproc', 'syntax' or 'unif_hint'
+
+EXIT: 1

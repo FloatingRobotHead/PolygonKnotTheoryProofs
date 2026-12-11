@@ -1,0 +1,30 @@
+IntrexagonSourceOrderedCuts436.lean:57:16: error: Application type mismatch: The argument
+  hj
+has type
+  j ∈ ↑(insert k F)
+but is expected to have type
+  j ∈ F
+in the application
+  old hj
+IntrexagonSourceOrderedCuts436.lean:68:33: error: Application type mismatch: The argument
+  hj
+has type
+  j ∈ insert k F
+but is expected to have type
+  j ∈ ↑F
+in the application
+  Exists.intro hj
+IntrexagonSourceOrderedCuts436.lean:68:55: error: Application type mismatch: The argument
+  hj
+has type
+  j ∈ insert k F
+but is expected to have type
+  ?m.513 ∈ F
+in the application
+  old hj
+IntrexagonSourceOrderedCuts436.lean:68:39: error: Type mismatch: After simplification, term
+  event
+ has type
+  t ∈ events j (next j)
+but is expected to have type
+  t ∈ events j (c j)

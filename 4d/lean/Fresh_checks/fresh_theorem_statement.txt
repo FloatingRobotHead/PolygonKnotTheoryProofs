@@ -1,0 +1,51 @@
+theorem KnotRemanence.Oriented.SpatialOrderAudit.manuscript_from_immersions.{u_1} :
+  forall {G : Type u_1} [inst._@.IntrinsicEndpoint.3284834604._hygCtx._hyg.3 : AddCommGroup G] {d : Nat},
+  LE.le (OfNat.ofNat 1) d → (forall (v : KnotRemanence.Oriented.Curve → G),
+  KnotRemanence.Oriented.Invariant v → KnotRemanence.Oriented.SpatialOrderAudit.PositiveImmersionOrder d v →
+  (forall (γ : Real → KnotRemanence.Point3),
+  Function.Periodic γ (OfNat.ofNat 1) → Set.InjOn γ (Set.Ico (OfNat.ofNat 0) (OfNat.ofNat 1)) → (forall (i :
+        Fin (OfNat.ofNat 3)) (t : Real),
+    AnalyticAt Real (fun (s : Real) => γ s i) t) →
+  (forall (t : Real), Ne (fun (i : Fin (OfNat.ofNat 3)) => deriv (fun (s : Real) => γ s i) t) (OfNat.ofNat 0)) → Ne
+      (v (KnotRemanence.closedSource (OfNat.ofNat 1) (OfNat.ofNat 0) γ)) (v KnotRemanence.Oriented.unknot) →
+  Exists
+    (fun (n : Nat) =>
+    Exists
+      (fun (hn : LE.le (OfNat.ofNat 3) n) =>
+      And (LE.le n (HMul.hMul (OfNat.ofNat 4) d))
+        (Exists
+          (fun (u : (forall (k : Nat), Fin (HAdd.hAdd n k) → Real)) =>
+          And
+            (forall (k : Nat),
+            And (StrictMono (u k))
+              (forall (i : Fin (HAdd.hAdd n k)), Membership.mem (Set.Ioo (OfNat.ofNat 0) (OfNat.ofNat 1)) (u k i)))
+            (And
+              (forall (k : Nat),
+              Exists
+                (fun (p : KnotRemanence.Point3) =>
+                And (Not (Membership.mem (Set.range (Function.comp γ (u k))) p))
+                  (Eq (Set.range (Function.comp γ (u (HAdd.hAdd k (OfNat.ofNat 1)))))
+                    (Insert.insert p (Set.range (Function.comp γ (u k)))))))
+              (And (forall (k : Nat), Topology.IsEmbedding (KnotRemanence.Oriented.polygon _ (Function.comp γ (u k))))
+                (And
+                  (forall (k : Nat),
+                  KnotRemanence.Oriented.SameOrientedType
+                    (KnotRemanence.Oriented.polygon _ (Function.comp γ (u (OfNat.ofNat 0))))
+                    (KnotRemanence.Oriented.polygon _ (Function.comp γ (u k))))
+                  (And
+                    (forall (k : Nat),
+                    And
+                      (Ne (v (KnotRemanence.Oriented.polygon _ (Function.comp γ (u k))))
+                        (v KnotRemanence.Oriented.unknot))
+                      (Not
+                        (KnotRemanence.Oriented.SameOrientedType
+                          (KnotRemanence.Oriented.polygon _ (Function.comp γ (u k))) KnotRemanence.Oriented.unknot)))
+                    (forall (N : Nat), LE.le n N → Exists (fun (k : Nat) => Eq (HAdd.hAdd n k) N)))))))))))) :=
+  _
+
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+

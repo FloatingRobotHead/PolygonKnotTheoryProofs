@@ -1,0 +1,636 @@
+<PARSED TEXT FOR PAGE: 1 / 12>
+                          Hopf triangles on continuous rings
+                            One coordinate pivot and two radial motions
+                                     Revised hand proof, 4 December 2026
+
+Theorem. Every nonsplit pair of continuous simple closed curves in R3 contains two inscribed tri-
+angles forming a Hopf link, one on each curve.
+
+A ring is the image of an embedding of the circle. The two rings are disjoint. Nonsplitting means
+that no embedded sphere disjoint from both separates them. An inscribed triangle joins three distinct
+points of its ring by straight segments. The conclusion uses one ambient isotopy of R3 carrying the
+union of the two triangle boundaries to the union of
+
+                 CR = {(cos t, sin t, 0) : t ∈ R},    CB = {(1 + cos t, 0, sin t) : t ∈ R}.
+
+Throughout, A and B denote the disjoint nonsplit rings of the theorem. Their embeddings may be
+wild. This manuscript supplies the mathematical argument and a Lean implementation plan. Its new
+lemmas await Lean verification.
+
+
+1    One radial intersection theorem
+
+The existing Lean theorem Trefoil.radial_hit_of_nonsplit applies to arbitrary nonempty com-
+pact sets and disjoint closed sets. In the present setting it gives the following fact.
+
+Lemma 1. For every o ∈ R3 there are x ∈ A, y ∈ B, and 0 ≤ t < 1 with
+
+                                             y = (1 − t)o + tx.                                    (1)
+
+The same conclusion holds with the colors interchanged.
+
+Proof. Translate o to zero and apply the existing radial theorem. Its separation predicate asks for a
+global homeomorphism carrying one set into a round ball and the other outside its closure. Such a
+homeomorphism would pull the round sphere back to a sphere separating the original rings, contra-
+dicting nonsplitting. The radial theorem therefore supplies an intersection at a parameter t ∈ [0, 1].
+Disjointness excludes t = 1.
+
+Choose o ∈ relint conv A in (1). Every segment from such an o to a point of conv A stays in the
+relative interior until its other endpoint. Consequently
+
+                           B ∩ relint conv A ̸= ∅,       A ∩ relint conv B ̸= ∅.                   (2)
+
+The relative interiors are ordinary three-dimensional interiors when the corresponding rings are spa-
+tial. Here spatial means contained in no affine plane. The convex-segment assertion is already in
+Mathlib’s intrinsic convex geometry.
+If A lies in a plane H, Lemma 1 also puts points of B on both sides of H. Choose o above H. The
+point in (1) has height (1 − t)h(o) > 0. A center below H gives negative height. A ring cannot lie
+on a line, since its coordinate would have an interior maximum on a small injectively parametrized
+interval, contradicting the intermediate value theorem. Thus a planar ring has a two-dimensional
+convex hull.
+
+
+
+Hopf triangles on continuous rings                                                                  1
+<PARSED TEXT FOR PAGE: 2 / 12>
+Lemma 2 (Positive-coordinate pivot). Let I be finite, with pi > 0 for every i, and suppose di > 0
+for at least one i. There are τ > 0 and k ∈ I such that
+                                                                                   pi
+               pi − τ di ≥ 0    (i ∈ I),      dk > 0,     pk − τ dk = 0,      τ≤        (di > 0).
+                                                                                   di
+If dj > pj for some j, then τ < 1.
+
+Proof. Choose k minimizing pi /di over the positive-di indices and put τ = pk /dk . If di > 0, the
+minimum inequality gives pi − τ di ≥ 0. If di ≤ 0, positivity of τ gives pi − τ di ≥ pi > 0. The residual
+at k is zero. Finally dj > pj > 0 gives τ ≤ pj /dj < 1.
+
+This single finite calculation will be used for the anchored simplex, the tetrahedron face exit, and the
+second mutual piercing point.
+
+
+2    Two radial motions give the exact Hopf link
+
+Lemma 3. Let DR , DB be nondegenerate triangular disks in distinct planes. Suppose
+
+                               b ∈ relint DR ∩ ∂DB ,        c ∈ ∂DR ∩ relint DB ,
+
+where boundaries are relative to the respective triangle planes. Their boundary union is ambient
+isotopic to CR ∪ CB .
+
+Proof. First, every affine image of the standard Hopf union S = CR ∪ CB is ambient isotopic to S.
+Write the affine equivalence as E(x) = Ax+b. The existing matrix_path in AffineHexagonType.lean
+supplies a continuous path Ft of invertible matrices from Rm = diag(1, 1, ±1) to A. Define
+
+                          Ht (x) = Ft Rm x + tb,         Ht−1 (y) = Rm Ft−1 (y − tb).
+
+These are inverse homeomorphisms, jointly continuous in time and position. Mathlib’s matrix-inverse
+continuity theorem applies because det Ft ̸= 0. Also H0 = id and H1 = E ◦ Rm . The reflection Rm
+preserves S: it fixes CR pointwise and preserves CB by t 7→ −t. Thus H1 (S) = E(S).
+Supporting-edge coordinates. The points b, c are distinct and belong to both triangle planes.
+Their line is therefore the common line. Choose a red barycentric coordinate λi vanishing at c, and
+a blue barycentric coordinate µj vanishing at b. Then
+
+                                  λi (c) = 0 < λi (b),      µj (b) = 0 < µj (c).
+
+A single vanishing coordinate suffices even if the corresponding endpoint is a triangle vertex.
+Let ex = c − b, let ey be a nonzero edge vector of the red edge λi = 0, and let ez be a nonzero edge
+vector of the blue edge µj = 0. Neither edge vector is parallel to the common line, since its affine
+coordinate changes strictly from b to c. The two triangle planes are distinct, so ex , ey , ez form a basis.
+Use the affine frame
+                                   E(x, y, z) = b + xex + yey + zez .
+The red plane becomes z = 0 and the blue plane becomes y = 0. Moreover,
+
+                       λi (E(x, y, 0)) = λi (b)(1 − x),        µj (E(x, 0, z)) = µj (c)x.
+
+Nonnegative barycentric coordinates therefore give, in these coordinates,
+
+                           DR ⊂ {x ≤ 1, z = 0},             DB ⊂ {x ≥ 0, y = 0}.                        (3)
+
+Hopf triangles on continuous rings                                                                        2
+<PARSED TEXT FOR PAGE: 3 / 12>
+The two piercing points are now b = (0, 0, 0) and c = (1, 0, 0).
+The radial motion and its fixed ray. For a compact convex planar disk K containing zero in its
+interior, let gK be its gauge and set
+
+                                   ∥v∥
+                       ρK (v) =            (v ̸= 0),    ∂K = {ρK (u)u : ∥u∥ = 1}.
+                                  gK (v)
+
+The profile is positive and continuous away from zero, by Mathlib’s gauge lemmas. The norm may
+be the product norm of the existing planar coordinates. The target disks below are explicitly the
+Euclidean disks x2 + y 2 ≤ 1 and (x − 1)2 + z 2 ≤ 1, irrespective of the norm used for these profiles.
+For source and target disks D, Q, apply extend_marks with both source profiles equal to ρD and both
+target profiles equal to ρQ . It supplies positive continuous profiles with
+
+          ε + A0 (u) = ε + B0 (u) = ρD (u),        ε + C0 (u) = ε + E0 (u) = ρQ (u)   (∥u∥ = 1).
+
+The existing radial_ambient_motion applies to any spatial set, hence to the whole boundary union.
+Its endpoint acts by mapPlane on the active planar coordinates and leaves the third coordinate fixed.
+The existing mapPlane_marks identifies the moved frontier exactly.
+If ρD (e) = ρQ (e) for one unit direction e, this endpoint fixes the whole ray {re : r ≥ 0}. Points of
+norm at most ε are fixed by the formula; for larger points all four marks coincide at direction e, and
+rayMap_id applies. The product extension consequently fixes the transverse half-plane over that ray.
+Only endpoint fixation is needed.
+Round red, then blue. Round the red disk about b = 0 to the Euclidean unit disk in z = 0. The
+source and target radial lengths on the positive x-ray are both one, since both end there at c. The
+endpoint therefore fixes {(x, 0, z) : x ≥ 0}, containing the entire blue disk by (3). The boundary
+union becomes CR ∪ ∂DB .
+Next round the blue disk about c = (1, 0, 0) to the Euclidean unit disk centered at c in y = 0. The
+source and target lengths on the negative x-ray from c are both one, since both end there at b. This
+endpoint fixes {(x, y, 0) : x ≤ 1}, containing CR . The result is exactly CR ∪ CB .
+Compose these two ambient isotopies, conjugate by the affine frame, and use the first paragraph to
+return its affine Hopf image to the specified standard union. Forward and inverse joint continuity come
+from the existing ambient-motion and matrix-path constructions. No rectangles or four-endpoint axis
+motion are used.
+
+Lemma 4. Let R, B be nondegenerate triangular disks in distinct planes. Suppose
+
+                  p ∈ ∂R ∩ relint B,       q ∈ R ∩ aff B,   q∈
+                                                             / B,       (p, q) ⊂ relint R.
+
+Here (p, q) denotes the open segment. Then their boundary union is ambient isotopic to the standard
+Hopf union.
+
+Proof. Write µ0 , µ1 , µ2 for the barycentric coordinates of B. All µi (p) > 0, and some µj (q) < 0.
+Apply Lemma 2 with
+                                   pi = µi (p),   di = µi (p) − µi (q).
+It gives 0 < τ < 1 and a point r = (1 − τ )p + τ q whose blue coordinates are all nonnegative with at
+least one zero. Thus r ∈ ∂B, while r ∈ (p, q) ⊂ relint R. The points r, p satisfy Lemma 3. To check
+the open-segment premise, it suffices that the nonnegative barycentric coordinates of p and q in R
+have no common zero.
+
+
+Hopf triangles on continuous rings                                                                   3
+<PARSED TEXT FOR PAGE: 4 / 12>
+3    Resolving a crossing on the original rings
+
+Lemma 5. Fix red and blue chords a∗ b∗ , c∗ d∗ crossing properly in a plane H, and fixed red and blue
+vertices z, q on opposite sides of H. There is an open neighborhood U of (a∗ , b∗ , c∗ , d∗ ) such that, for
+every (a, b, c, d) ∈ U , putting
+
+             r = b − a,        s = d − c,      ∆ = det(r, s, a − c),        DR = det(r, s, z − a),
+
+the condition ∆DR < 0 implies that the triangles abz and cdq form a Hopf link.
+
+Proof. For any vector v with D(v) = det(r, s, v) ̸= 0, define
+
+                          det(c − a, s, v)                 det(r, c − a, v)                 ∆
+                λ(v) =                     ,    µ(v) = −                    ,     ν(v) =        .
+                               D(v)                             D(v)                       D(v)
+Cramer’s determinant identity gives
+
+                                        a + λ(v)r = c + µ(v)s + ν(v)v.
+
+At the fixed planar crossing, the denominators for v = q − c and v = z − a are nonzero and have
+opposite signs. Both λ values equal the red crossing fraction in (0, 1), both µ values equal the blue
+fraction in (0, 1), and both ν values vanish. The strict barycentric inequalities used below and the
+opposite denominator signs hold on a common open neighborhood U , by continuity. The hypothesis
+∆DR < 0 then gives
+                                   ν(q − c) > 0,   −ν(z − a) > 0.
+For a sufficiently close configuration the first Cramer identity is a point strictly inside the red base
+and strictly inside the blue disk; the second, rearranged, is a point strictly inside the blue base and
+strictly inside the red disk. The remaining barycentric coordinates stay positive because they were
+positive at the limiting crossing. They are exactly the two mutual piercing points in Lemma 3. The
+triangles are nondegenerate, and their planes are distinct because DR ̸= 0: the blue base direction is
+not in the red plane. Thus that lemma applies directly, with no section-endpoint ordering.
+For Lean, all continuity conditions can be written as strict polynomial inequalities by clearing the
+squared denominators. Thus only determinant continuity and one coordinate Cramer identity are
+needed, with no construction of projected crossing points.
+
+Lemma 6. Suppose red and blue chords cross properly in a plane H, both rings straddle H, and
+all four chord endpoints have open source neighborhoods in H. Then the rings contain Hopf-linked
+inscribed triangles.
+
+Proof. Choose a nonzero affine height h, zero on H. Both rings take both signs. Write the properly
+crossing chords as ab, cd, and put c0 = c, c1 = d. The points a, c, d are noncollinear. By continuity,
+choose a small planar red source arc I about a and planar blue source arcs Ji about ci such that
+
+                              ⟨a − ci , r − s⟩ > 0   (r ∈ I, s ∈ Ji ),      i = 0, 1.
+
+Choose a′ ∈ I \ {a}. It cannot lie on both distinct lines ac and ad, so for one i the points a, a′ , ci
+are noncollinear. Choose any c′i ∈ Ji \ {ci }. These four source points are noncollinear, and their
+containing arcs have a uniform forward gap. Thus only three endpoint neighborhoods are used, with
+no minimum-distance estimate between the rings.
+Choose interior points p, q of their two chords so u = p − q is parallel to neither chord. If the chord
+directions are parallel, their supporting lines are distinct and every choice works. Otherwise each
+
+Hopf triangles on continuous rings                                                                        4
+<PARSED TEXT FOR PAGE: 5 / 12>
+parallelism condition excludes at most one of the choices 1/3, 2/3 for the appropriate chord fraction.
+A transverse affine coordinate in H, constant along u, takes the same value at p, q, strictly between
+its values at both pairs of endpoints. By the intermediate value theorem its ranges on the two source
+arcs overlap in an open interval. The uniform gap makes each red-minus-blue difference at a shared
+level a positive multiple of u.
+Choose two distinct levels in that open overlap and original source pairs
+
+                        ai ∈ A,      ci ∈ B,     ai − ci = Ai u,   Ai > 0,     i = 0, 1.
+
+Their forward lines are distinct, and each chosen level is interior to the transverse range of both
+restricted arcs. Fix these pairs before taking any limit. There is no need to normalize u.
+Choose o with h(o) > maxA∪B h. For positive integers N , Lemma 1 at o + N u gives
+
+                   yN − xN = ηN (o − xN + N u),              xN ∈ A,     yN ∈ B,   ηN > 0.          (4)
+
+Put
+                                                          1
+                                               vN = u +     (o − xN ).
+                                                          N
+Then (4) says
+                                     yN − xN = (N ηN )vN ,         N ηN > 0.
+Thus vN and yN − xN point along the same ray. Extract only the source pair in the compact set
+A × B:
+                                    (xN , yN ) −→ (x, y).
+Retain the original positive indices N , so N → ∞. We have vN → u and yN − xN → y − x. Mathlib’s
+identity
+                                SameRayR (v, w) ⇐⇒ ∥v∥w = ∥w∥v
+shows that the same-ray relation is closed: its right side equates continuous functions. Passing to the
+limit gives SameRayR (u, y − x). Since u ̸= 0 and disjointness gives y − x ̸= 0, Mathlib’s positive-
+multiplier lemma supplies
+                                        y − x = ℓu,       ℓ > 0.
+This is the required reverse pair. No auxiliary compact scalar, norm bound, squeeze estimate, or limit
+of ηN or N ηN is needed.
+Put Fi (v) = det(x − ai , u, v − ai ). Multilinearity gives
+
+                               F1 (o) − F0 (o) = det(a0 − a1 , u, o − x) ̸= 0.
+
+Indeed, a0 − a1 , u span the direction plane of H, while h(o) > h(x). Choose an index with Fi (o) ̸= 0,
+and write a = ai , c = ci , A0 = Ai , and F = Fi . Then P = F −1 (0) is the plane through the chosen
+forward line and reverse line, and o ∈/ P.
+There are original points z ∈ A, q ∈ B such that
+
+                                      F (o)F (z) > 0,        F (o)F (q) < 0.
+
+If P = H, F is a nonzero multiple of h, and the original positive-red and negative-blue points work
+because h(o) > 0. Otherwise P ∩ H is the selected forward line. Each restricted arc straddles it,
+so each takes both signs under F . This supplies the required vertices without a unit normal or a
+normalized height function.
+
+
+
+Hopf triangles on continuous rings                                                                   5
+<PARSED TEXT FOR PAGE: 6 / 12>
+The limiting chords [a, x] and [c, y] cross properly, with both crossing fractions A0 /(A0 + ℓ) ∈ (0, 1).
+Their directions are independent because F (o) ̸= 0. Set
+
+                ∆N = det(xN − a, yN − c, a − c),         DN = det(xN − a, yN − c, z − a).
+
+Equation (4) gives the exact identity
+
+                                     ∆N = −ηN A0 det(xN − a, u, o − c).
+
+Put GN = det(xN − a, u, o − c)DN . Determinant continuity gives
+
+                                       GN −→ (A0 + ℓ)F (o)F (z) > 0.
+
+Thus GN > 0 eventually, and the exact identity gives
+
+                                         ∆N DN = −ηN A0 GN < 0.
+
+Lemma 5 finishes. Only positivity of ηN is used; there is no division by it or assertion about its
+limit.
+
+Lemma 7. If a red chord and a blue chord cross properly in a plane P , and both rings have points
+on both sides of P , then the rings contain Hopf-linked inscribed triangles.
+
+Proof. Write the original bases as ab, cd, with crossing fractions λ, µ ∈ (0, 1), and set
+
+                                       K(v) = det(b − a, d − c, v − a).
+
+If an endpoint e is in the closure of the off-P points of its source ring S, then closure of a finite union
+gives
+                             e ∈ cl(S ∩ {K > 0}) or e ∈ cl(S ∩ {K < 0}).
+Choose such a side. For a red endpoint, choose a fixed red third vertex z with the opposite K-sign;
+for a blue endpoint, choose z with the same sign. Choose a fixed blue third vertex with sign opposite
+to z. Both rings straddle P , so these choices are possible.
+The original configuration lies in the open neighborhood from Lemma 5; restrict it further so the
+varying DR has sign K(z). Closure supplies a source endpoint e′ on the chosen side and in this
+neighborhood. Multilinearity gives ∆ equal to K(e′ ) times 1 − λ, λ, −(1 − µ), −µ, respectively when
+moving a, b, c, d. Thus ∆DR < 0, and Lemma 5 applies. Its nonzero determinants already ensure
+nondegeneracy; disjoint source rings prevent coincidences between colors. No endpoint sequence or
+separate vertex-distinctness limit is needed.
+Otherwise all four endpoints have open source neighborhoods in P , and Lemma 6 applies directly.
+
+
+4    Anchored simplices and boundary avoidance
+
+All interiors in this section are taken in the relevant affine hull. A simplex is the convex hull of affinely
+independent vertices. A triangle or tetrahedron contains a point in its relative interior exactly when
+that point has strictly positive barycentric coordinates at all vertices.
+
+Lemma 8. Let B ⊂ R3 be a continuous ring and L an affine line. If B ∩ L is nonempty, each of its
+two extreme points belongs to cl(B \ L). Moreover,
+                   (             )
+                 cl conv(B \ L) = conv B,       relint conv(B \ L) = relint conv B.
+
+Hopf triangles on continuous rings                                                                         6
+<PARSED TEXT FOR PAGE: 7 / 12>
+Proof. For an extreme point e of B ∩ L, failure of the first assertion would give a small source interval
+around e lying entirely on L. Its line coordinate would be continuous and injective with an interior
+maximum or minimum, contrary to the intermediate value theorem. This is the same local interval-
+monotonicity argument already used to exclude a ring lying on a line.
+Every removed point lies between the two extreme points. Thus
+                                                      (           )
+                               B ∩ L ⊂ [e− , e+ ] ⊂ cl conv(B \ L) .
+
+The same final inclusion holds for B \ L. Taking convex hulls proves one inclusion in the asserted
+equality; compactness of conv B gives the other. If B ∩ L is empty, equality is immediate.
+Work in E = aff B. Since finite-dimensional affine subspaces are closed, the closure equality implies
+that conv(B \ L) also has affine span E. It therefore has nonempty interior in E. Mathlib’s convex
+interior-of-closure equality, applied in E, proves the relative-interior assertion.
+
+Lemma 9. Let B ⊂ R3 be a continuous ring. If b ∈ B and a ∈ relint conv B \ B, there is an inscribed
+triangle or tetrahedron having b as a vertex and containing a in its relative interior. All its other
+vertices avoid the line ab. If B is planar, the simplex is a triangle.
+
+Proof. Translate b to zero, work in the linear space E = aff B, and put L = Ra. By Lemma 8,
+a ∈ relint conv(B \ L). Choose λ > 1 with λa ∈ conv(B \ L). Mathlib’s positive Carathéodory
+theorem gives                     ∑            ∑
+                             λa =     αi qi ,      αi = 1,   αi > 0,
+                                         i              i
+
+where the finite family qi ∈ B \ L is affinely independent.
+If zero is outside the affine span of this family, append zero with coefficient 1−1/λ, and use coefficients
+αi /λ at the other vertices. This gives an affinely independent positive expression for a.
+Otherwise write the affine coordinates of zero as
+                                         ∑                  ∑
+                                    0=       β i qi ,            βi = 1.
+                                              i              i
+
+At least one βi is positive. Apply Lemma 2 with pi = αi /λ, di = βi . It supplies s > 0 and k such that
+                                        αi
+                                αi′ =      − sβi ≥ 0,       αk′ = 0,   βk > 0.
+                                        λ
+We have                   (     )                            (     ) ∑
+                             1      ∑                           1
+                     a=    1− +s 0+   αi′ qi ,                1− +s +  αi′ = 1.
+                             λ                                  λ
+                                                  i                              i
+
+The coefficient of zero is strictly positive. Discard the zero coefficients among the qi .
+Zero cannot lie in the affine span of the surviving points: extending such an expression by zero
+coefficients would give affine coordinates of zero in the original independent family with coefficient
+zero at k, contradicting uniqueness and βk > 0. Hence adjoining zero to the surviving family is
+affinely independent.
+In either case there are at least two nonzero vertices. No surviving vertex would force a = 0; exactly
+one would put that vertex on L. There are at most dim E nonzero vertices by independence. A ring
+has dim E = 2 or 3, so the output is a triangle or tetrahedron; in the planar case it is a triangle.
+All selected points lie on the original ring, and all non-anchor vertices avoid L. No farthest-point
+optimization on a polytope is needed.
+
+
+Hopf triangles on continuous rings                                                                       7
+<PARSED TEXT FOR PAGE: 8 / 12>
+Lemma 10. Let B be a continuous ring in a plane H. Suppose an inscribed triangle T has vertex a
+and contains b strictly in its interior in H. For every q ∈ H \ {a} there is another inscribed triangle
+T ′ retaining vertex a, still containing b strictly, with q ∈
+                                                            / ∂H T ′ .
+
+Proof. If a non-anchor vertex equals q, move it slightly along the ring so that it no longer equals
+q. A ring has no isolated points, and strict barycentric inequalities persist under a sufficiently small
+perturbation. Thus assume q is not a vertex. If it is off the boundary, there is nothing to do.
+Otherwise q lies strictly inside an edge [p, r]. Choose its movable endpoint so that r ̸= a, and call the
+third vertex z. On the line L = p + R(r − p), let
+
+                                      r∗ = p + λ(r − p),      λ ≥ 1,
+
+be the source point with largest line coordinate. Compactness supplies it. The enlarged triangle
+[p, r∗ , z] still contains b strictly. Indeed, if b = αp + βr + γz has positive coefficients summing to one,
+the new coefficients are
+                                         α + β(1 − 1/λ),      β/λ,     γ.
+The point q remains strictly between p and r∗ .
+Lemma 8 gives source points off L arbitrarily near r∗ . Replace r∗ by one such point r′ , close enough
+to retain the strict barycentric inequalities. The points p, q, r′ are noncollinear, so q is off the moved
+edge [p, r′ ]. At the limit, q is noncollinear with both p, z and r∗ , z; those nonzero determinants persist
+for the other two edges. Thus q is off the whole boundary. The anchor a was retained throughout.
+
+
+5    A finite section lemma
+
+All needed finite supports are supplied by the already-required anchored-simplex lemma. For a ring
+K, if x ∈ relint conv K \ K and v ∈ K, apply Lemma 9 to obtain an inscribed simplex with vertex
+v, containing x in its relative interior and with every other vertex off xv. Retain its strictly positive
+barycentric expression for x and ignore its dimension. Thus no separate finite-support construction
+or second geometric case analysis is needed.
+
+Lemma 11. Let S be a finite set and let p be a convex combination of its elements with all weights
+strictly positive. Let ℓ, ψ be affine real-valued functions such that ℓ(p) = ψ(p) = 0. Suppose some
+c ∈ conv S has ℓ(c) = 0, ψ(c) < 0. Let R ⊃ S be finite and contain a point of positive ℓ-value. Then
+there are u, v ∈ R with ℓ(u) > 0 ≥ ℓ(v) such that u maximizes ψ(u)/ℓ(u) among the positive-ℓ points
+of R, and the cut
+                                                 ℓ(u)v − ℓ(v)u
+                                            w=
+                                                  ℓ(u) − ℓ(v)
+of their chord with ℓ = 0 has ψ(w) > 0. If ℓ(v) = 0, this cut is v itself.
+
+Proof. Choose u maximizing t = ψ(u)/ℓ(u) over the positive-ℓ members of R. Put f = ψ − tℓ. Since
+f (c) < 0, some member of S has negative f -value. Since f (p) = 0 and every weight of p is positive,
+another member v ∈ S has f (v) > 0. Maximality gives ℓ(v) ≤ 0. The displayed formula has positive
+denominator, is a convex combination of u, v, and gives
+
+                                                          ℓ(u)f (v)
+                                 ℓ(w) = 0,      ψ(w) =               > 0.
+                                                         ℓ(u) − ℓ(v)
+
+
+
+
+Hopf triangles on continuous rings                                                                        8
+<PARSED TEXT FOR PAGE: 9 / 12>
+6    Spatial rings
+
+Suppose both rings are spatial. Choose mutual anchors a ∈ A ∩ int conv B and b ∈ B ∩ int conv A from
+(2). Apply Lemma 9 on blue with vertex b and interior point a. Apply it again on red with vertex
+a and interior point b, retaining only the finite positive support S ⊂ A of b. Every other member
+of S avoids ab. Only the blue simplex is classified by dimension; the red choice supplies coefficients.
+Subsequent red vertices come from S or one additional point of positive signed height.
+
+
+The blue simplex is a triangle
+
+Call the triangle F and its plane Q. Extend its affine coordinate h at b to space, so h(b) = 1, the
+other blue vertices have h = 0, and 0 < h(a) < 1. Let ℓ be a nonzero affine height vanishing on Q
+and set ψ = h − 1. Since b is in the full interior of conv A, red straddles Q; add any positive-ℓ red
+point to R = S ∪ {that point}. It is off ab. Apply Lemma 11 with p = b and c = a. It gives u, v, w
+with w ∈ Q, h(w) > 1.
+If ℓ(v) < 0, the red triangle [a, u, v] has section [a, w] in Q. Its first endpoint is strictly inside F , its
+second outside. Its vertices are distinct and noncollinear, since a ̸= w and the only intersection of the
+line uv with Q is w. Its plane differs from Q and its open section lies in its relative interior. Lemma 4
+applies with p = a, q = w.
+If ℓ(v) = 0, the point v = w is a red source point with h(v) > 1. It differs from a, hence is off ab by
+construction of S. Follow the chord av out of F . The height h stays positive; the exit cannot be b
+because v is off ab. Thus it crosses the interior of a blue edge incident to b. This is a proper crossing,
+since a is strictly inside F . Its plane is Q, containing both anchors, so both original rings straddle Q
+by the mutual hull-interior conditions. Lemma 7 applies.
+
+
+The blue simplex is a tetrahedron
+
+Use its four affine coordinates, with vertex B0 = b and other vertices B1 , B2 , B3 . All coordinates of
+a are positive. Write h(x) = x0 . The positive expression for b containing a gives some r ∈ S with
+r0 > 1. In particular r ̸= a and r is off ab. Some non-anchor coordinate rj is negative, since r0 > 1
+and the four coordinates sum to one. Apply Lemma 2 on j = 1, 2, 3 with
+
+                             pj = aj ,     dj = aj − rj ,      c = (1 − τ )a + τ r.
+
+It supplies 0 < τ < 1, ck = 0 at an index k with ak − rk > 0, and cj ≥ 0 for the other non-anchor
+coordinates.
+          ∑ Since τ < 1 and ck = 0, necessarily rk < 0. Also c0 > 0 because a0 , r0 > 0, and
+c0 = 1 − 3j=1 cj ≤ 1. The value c0 = 1 would force c = b and r ∈ ab. Thus either one or two
+non-anchor coordinates of c are positive. If only one is positive, ar crosses the interior of a blue edge
+incident to b properly. Its plane contains both anchors, and the straddled-crossing lemma finishes.
+Otherwise c is strictly inside the blue face F = [b, Bi , Bj ] with plane Q = {x : xk = 0}. Put
+ℓ(x) = −xk , ψ(x) = x0 − 1. We have ℓ(a) < 0 < ℓ(r), ℓ(b) = ψ(b) = 0, and ℓ(c) = 0, ψ(c) < 0. Apply
+Lemma 11 with p = b, R = S and this c ∈ [a, r] ⊂ conv S. Its maximum t is strictly positive since r
+is eligible and r0 > 1. Thus u0 > 1. The cut w it supplies has w0 > 1, so w lies outside F .
+Let d be the cut of au with Q. It is an interior point of au because ℓ(a) < 0 < ℓ(u), and d0 > 0. If
+d is strictly inside F , use the red triangle [a, u, v], with section [d, w]. If d is outside F , use [a, u, r],
+with section [d, c]. In each selected triangle the two displayed section endpoints lie on its boundary,
+and their open segment lies in its relative interior, by their edge barycentric coordinates. The strict
+inside/outside inequalities make the chosen vertices distinct and noncollinear. In particular v = a
+
+Hopf triangles on continuous rings                                                                            9
+<PARSED TEXT FOR PAGE: 10 / 12>
+would force d = w, and u = r would force d = c, so neither causes a repeated vertex in its selected
+branch. Lemma 4 applies, with the inside endpoint first. Otherwise d is on the boundary of F ;
+positive d0 excludes the opposite edge, and d ̸= b since u is off ab. Thus au crosses the interior of an
+edge incident to b properly, and its plane contains both anchors. Lemma 7 finishes.
+
+
+7    A planar ring
+
+Suppose A lies in the plane H. Choose mutual anchors a ∈ A ∩ relint conv B, b ∈ B ∩ relint conv A.
+The anchored-simplex lemma gives a red triangle T with vertex a and with b strictly inside. The
+radial-intersection lemma shows blue visits both sides of H.
+Choose blue points s, t of opposite heights whose chord cuts H at q ̸= a. If every opposite-height
+chord cut at a, fixing one negative-height point would force every positive-height point onto a single
+ray from a. A point of maximum positive height is therefore an extreme point of blue on that line.
+Lemma 8 gives blue points off the line arbitrarily close to it. Continuity of height makes sufficiently
+close ones positive, a contradiction. Thus the existing line-escape argument supplies this choice too.
+By Lemma 10 adjust T to retain vertex a, keep b strictly inside and ensure q ∈     / ∂H T . If q is outside,
+the blue triangle [b, s, t] has boundary section endpoints b, q and an open section in its relative interior,
+so Lemma 4 finishes immediately.
+Otherwise q is strictly inside T . Let ψ be the affine coordinate of the adjusted triangle at a, minus
+one, extended to space. Thus ψ(a) = 0, ψ(b) < 0 and ψ ≤ 0 on T . Let ℓ vanish on H and take both
+signs on blue. Apply Lemma 9 to blue, with vertex b and interior point a, and retain its positive
+barycentric support S ⊂ B. Adjoin any blue point of positive ℓ to form R. Apply Lemma 11 with
+p = a, c = b. It gives a cut w with ψ(w) > 0, hence strictly outside T . If ℓ(v) < 0, use the blue triangle
+[b, u, v], whose section is [b, w]. If ℓ(v) = 0, then v = w is an actual blue point in H outside T ; use
+the blue triangle [v, s, t], whose section is [v, q]. Both have one section endpoint strictly inside T and
+the other strictly outside. The opposite-height vertices and the distinct section endpoints guarantee
+nondegeneracy; the section endpoints are on the blue boundary and their open segment is in the blue
+relative interior. Lemma 4, with the inside endpoint first, completes the theorem.                       □
+
+
+
+Lean work removed by the revision
+The theorem and the two-motion Hopf normalization are unchanged. The present revision removes additional
+obligations rather than compressing the implementation schedule:
+
+    • The independent finite-support construction is deleted. A second invocation of the anchored-simplex
+      lemma supplies the required coefficients, without introducing a second simplex classification.
+    • One positive-coordinate pivot replaces the three separate minimum-ratio arguments for anchoring, tetra-
+      hedron exit, and mutual piercing. Each application retains only its geometric interpretation.
+    • The closed same-ray relation replaces all scalar asymptotic estimates in the planar-arcs proof. Only the
+      two source points are extracted. Mathlib supplies the positive multiplier; no auxiliary compact scalar or
+      convergence of the original interpolation parameter, ηN , or N ηN is needed.
+    • The final determinant sign follows from an exact product identity and eventual positivity. Division by a
+      vanishing quantity is deleted.
+    • The local endpoint sequence is deleted. Closure of a finite union and the open crossing neighborhood
+      supply the perturbed point directly.
+    • The planar chord-selection argument reuses line escape; it introduces no additional local interval-extremum
+      proof.
+
+
+Hopf triangles on continuous rings                                                                           10
+<PARSED TEXT FOR PAGE: 11 / 12>
+The pivot uses the same finite minimum-ratio pattern as Mathlib’s Carathéodory proof; its reusable scalar
+statement still needs to be added. The project sources under Lean 4.36.0 have been re-inspected for the radial-
+motion and affine-transport interfaces. The same-ray theorem signatures were checked in the current official
+Mathlib documentation; their exact availability under the project pin still needs compilation. These are source
+checks, not a new build.
+The remaining new work is the C0 line-escape and anchoring geometry, the mutual-piercing normalization
+wrappers, the original-source crossing argument including its planar-arc case, and the finite triangle-extraction
+assembly. The tetrahedron and planar boundary-avoidance cases have not disappeared. None may be assumed
+as a final theorem hypothesis.
+These are mathematical reductions, not evidence that four implementation turns are comfortable or three
+suffice. A clean build and an audit of the exact definitions, statement and recursive axiom dependencies remain
+required. No new Lean compilation is claimed, and the Lean/Mathlib pins are unchanged.
+
+
+A polynomial crossing certificate
+For the notation of Lemma 5, put vB = q − c, vR = z − a and
+              Di = det(r, s, vi ),   Ni = det(c − a, s, vi ),   Mi = − det(r, c − a, vi )   (i = B, R).
+The following ten strict polynomial inequalities give an explicit finite certificate for the two mutual base
+piercings:
+                            NB DB > 0,                 MR DR > 0,
+                            (DB − NB )DB > 0,          (DR − MR )DR > 0,
+                            MB DB > 0,                 NR DR > 0,
+                            ∆DB > 0,                   −∆DR > 0,
+                            (DB − MB − ∆)DB > 0, (DR − NR + ∆)DR > 0.
+At the limiting planar crossing, eight are strictly positive. The other two are supplied by ∆DR < 0 and the
+opposite signs of DR , DB . This is the intended Lean interface: a fixed finite list of determinant inequalities, one
+Cramer identity, and the two-motion triangle normalization. It introduces no new matrix-inverse or projected-
+intersection API.
+
+
+Existing dependencies
+The relevant project sources are in the collected Lean archive.
+
+    • Trefoil/DisplacedContraction.lean proves radial_hit_of_nonsplit for arbitrary compact and
+      closed sets with the stated separation hypothesis. Its definition of SphereSeparated gives the short
+      link to the manuscript’s nonsplitting assumption.
+    • Trefoil/Statement.lean defines AmbientIsotopic by one family of ambient homeomorphisms with
+      jointly continuous inverses. Apply this existing definition to the two boundary unions. The composition
+      results are in Trefoil/Ambient.lean.
+    • The private matrix_path in AffineHexagonType.lean supplies the invertible matrix family beginning
+      at reflection in the third coordinate. Only its general ambient-family wrapper is new; the public
+      affine_image_type theorem is specialized to hexagons and is not applied to the link. Mathlib supplies
+      continuousAt_matrix_inv and Continuous.matrix_mulVec, and Matrix.mul_nonsing_inv and
+      Matrix.nonsing_inv_mul. Conjugation is already in KnotAffineTransport.lean.
+    • StandardTorusProfileExtension.lean proves extend_marks, including coincident source and target
+      marks. Together with radial_ambient_motion in StandardTorusRadial.lean and mapPlane_marks
+      in StandardTorusRadialMarks.lean, this supplies the disk motions. The ambient product extension is
+      already included.
+    • StandardTorusRadial.lean proves rayMap_id. Together with the small-radius case of mapPlane, it
+      gives the fixed-ray assertion. The ambient product extension fixes the transverse half-plane above that
+      ray. The supporting-edge coordinate wrapper and its two barycentric identities are new; no general
+      supporting-hyperplane theorem or separate axis normalization is required.
+
+
+Hopf triangles on continuous rings                                                                                11
+<PARSED TEXT FOR PAGE: 12 / 12>
+   • The convex-segment interior implication is in Mathlib’s intrinsic convex geometry. The frontier
+     description uses Mathlib’s gauge continuity, positivity, homogeneity, and frontier lemmas.
+   • The simplex choices use Carathéodory, including eq_pos_convex_span_of_mem_convexHull.
+     Uniqueness of affine coordinates and adjoining a point outside an affine span use Mathlib’s
+     affine-independence APIs. The shared scalar pivot and the finite section maximum use Mathlib’s finite
+     extrema. The minimum-ratio pattern is already used inside Mathlib’s Carathéodory proof, but the
+     reusable pivot statement in this manuscript is new. No supporting-hyperplane theorem or
+     compact-polytope far-ray theorem is needed.
+   • Line deletion in the affine hull uses Convex.interior_closure_eq_interior_of_nonempty_interior
+     and Convex.interior_nonempty_iff_affineSpan_eq_top. The nonempty-interior premise is supplied
+     explicitly through equality of affine spans. Finite-dimensional preservation of affine span under closure
+     also follows from affineSpan_intrinsicClosure and intrinsicClosure_eq_closure in Mathlib’s
+     intrinsic convex geometry.
+   • The exact interval-monotonicity theorem ContinuousOn.strictMonoOn_of_injOn_Icc’ is already
+     used in the project files ArcFlatness.lean and Trefoil/TransverseLevel.lean. It supplies the
+     contradiction at a line-coordinate extremum.
+   • TrexagonDirectSamplingIdentities.lean already proves the public identity
+     Trefoil.DirectSampling.cramer. Specializing one row to (1, 0, 0, 0) and the other rows to (0, v) gives
+     the three-dimensional identity used here. The small specialization and geometric wrapper remain to be
+     compiled.
+   • Mathlib’s IsCompact.tendsto_subseq supplies the sole compactness extraction in the
+     common-planar-arcs proof. The two-factor extraction pattern is already illustrated in
+     Trefoil/ContactLimits.lean. Finite persistence of strict scalar inequalities follows the pattern in
+     TrexagonDirectSamplingTransfer.lean. Local perturbation uses closure of a finite union and an
+     open neighborhood directly. These are reusable proof patterns, not an already formalized version of the
+     new link theorem.
+   • Mathlib’s sameRay_iff_norm_smul_eq identifies the same-ray relation with an equality of continuous
+     norm-and-scalar-multiplication expressions. Its closed graph follows from isClosed_eq. The
+     SameRay.exists_pos_left theorem then gives the positive multiplier when both vectors are nonzero.
+     This removes the separate scalar compactification and all coefficient-limit estimates.
+
+
+
+
+Hopf triangles on continuous rings                                                                         12

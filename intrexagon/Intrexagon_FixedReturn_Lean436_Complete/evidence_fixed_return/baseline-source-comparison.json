@@ -1,0 +1,24 @@
+{
+  "baseline_lean_files": 1021,
+  "changed_baseline_lean_files": [],
+  "missing_baseline_lean_files": [],
+  "added_lean_files": [
+    "ThreePiercingChamber.lean",
+    "ThreePiercingTransverse.lean",
+    "verification/FixedReturnPositive.lean",
+    "verification/FixedReturnNegative.lean",
+    "verification/FixedReturnAudit.lean",
+    "Intrexagon/FixedReturn.lean",
+    "Intrexagon/FixedReturn/AdvancingChord.lean",
+    "Intrexagon/FixedReturn/AnchoredGeometry.lean",
+    "Intrexagon/FixedReturn/Support.lean",
+    "Intrexagon/FixedReturn/AnchoredRecognition.lean",
+    "Intrexagon/FixedReturn/ChordCollisions.lean",
+    "Intrexagon/FixedReturn/ProjectedCrossing.lean",
+    "Intrexagon/FixedReturn/AnchoredConeGeometry.lean",
+    "Intrexagon/FixedReturn/RadialMotion.lean",
+    "Intrexagon/FixedReturn/Recognition.lean",
+    "Intrexagon/FixedReturn/ConeClearance.lean",
+    "Intrexagon/FixedReturn/Restoration.lean"
+  ]
+}

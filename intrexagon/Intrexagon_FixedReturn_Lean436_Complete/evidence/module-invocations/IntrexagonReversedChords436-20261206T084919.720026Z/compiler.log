@@ -1,0 +1,33 @@
+IntrexagonReversedChords436.lean:223:14: warning: This simp argument is unused:
+  finrank_euclideanSpace_fin
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+IntrexagonReversedChords436.lean:324:10: error: Type mismatch: After simplification, term
+  eq
+ has type
+  @Eq Space ((L 0) (deriv K.curve cp) • X + (L 1) (deriv K.curve cp) • U + -1 • deriv K.curve cp) 0
+but is expected to have type
+  @Eq Space
+    (![(L 0) (deriv K.curve cp), (L 1) (deriv K.curve cp), -1] 0 •
+          ![K.curve dₛ - K.curve a, K.curve cp - K.curve cm, deriv K.curve cp] 0 +
+        ![(L 0) (deriv K.curve cp), (L 1) (deriv K.curve cp), -1] 1 •
+          ![K.curve dₛ - K.curve a, K.curve cp - K.curve cm, deriv K.curve cp] 1 +
+      ![(L 0) (deriv K.curve cp), (L 1) (deriv K.curve cp), -1] 2 •
+        ![K.curve dₛ - K.curve a, K.curve cp - K.curve cm, deriv K.curve cp] 2)
+    0
+IntrexagonReversedChords436.lean:335:10: error: Type mismatch: After simplification, term
+  eq
+ has type
+  @Eq Space ((L 0) (deriv K.curve bm) • X + (L 2) (deriv K.curve bm) • W + -1 • deriv K.curve bm) 0
+but is expected to have type
+  @Eq Space
+    (![(L 0) (deriv K.curve bm), (L 2) (deriv K.curve bm), -1] 0 •
+          ![K.curve dₛ - K.curve a, K.curve bp - K.curve bm, deriv K.curve bm] 0 +
+        ![(L 0) (deriv K.curve bm), (L 2) (deriv K.curve bm), -1] 1 •
+          ![K.curve dₛ - K.curve a, K.curve bp - K.curve bm, deriv K.curve bm] 1 +
+      ![(L 0) (deriv K.curve bm), (L 2) (deriv K.curve bm), -1] 2 •
+        ![K.curve dₛ - K.curve a, K.curve bp - K.curve bm, deriv K.curve bm] 2)
+    0

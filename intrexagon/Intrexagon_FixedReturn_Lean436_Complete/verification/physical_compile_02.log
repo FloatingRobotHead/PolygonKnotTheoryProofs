@@ -1,0 +1,18 @@
+COMMAND: ['/workspace/scratch/2b95c89360f4/work/fixed_return/environment/runtime/lean-4.36.0-linux/bin/lake', 'env', 'lean', '-s', '65536', '-Dbackward.isDefEq.respectTransparency=false', '-Dbackward.isDefEq.respectTransparency.types=false', '-Dbackward.isDefEq.respectTransparency.instanceSearchTypes=false', '-Dbackward.defeqAttrib.useBackward=true', '-Dbackward.whnf.reducibleClassField=true', '-DmaxHeartbeats=800000', 'Intrexagon/FixedReturn/PhysicalResolution.lean']
+Intrexagon/FixedReturn/PhysicalResolution.lean:39:26: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ⟪n, U⟫_ℝ
+in the target expression
+  (H n)⁻¹ * ⟪U, n⟫_ℝ = 0
+
+case refine_2
+H : Space →L[ℝ] ℝ
+nonzero : H ≠ 0
+n : Space := (InnerProductSpace.toDual ℝ Space).symm H
+dual : ∀ (x : Space), ⟪n, x⟫_ℝ = H x
+nz : n ≠ 0
+positive : 0 < H n
+U : Space
+hU : H U = 0
+⊢ (H n)⁻¹ * ⟪U, n⟫_ℝ = 0
+
+EXIT: 1

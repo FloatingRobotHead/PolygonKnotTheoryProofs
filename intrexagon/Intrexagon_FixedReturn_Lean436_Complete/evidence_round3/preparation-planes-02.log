@@ -1,0 +1,38 @@
+Intrexagon/FixedReturn/PreparationPlanes.lean:69:30: warning: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [e, PiLp.single_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Intrexagon/FixedReturn/PreparationPlanes.lean:110:32: error: Invalid `⟨...⟩` notation: The expected type `?m.124.1 s` is not an inductive type
+
+Note: This notation can only be used when the expected type is an inductive type with a single constructor
+Intrexagon/FixedReturn/PreparationPlanes.lean:163:18: error: Type mismatch: After simplification, term
+  eq
+ has type
+  @Eq Space (k 0 • ![B - A, C - A] 0 + k 1 • ![B - A, C - A] 1) 0
+but is expected to have type
+  @Eq Space (k 0 • (B - A) + k 1 • (C - A)) 0
+Intrexagon/FixedReturn/PreparationPlanes.lean:177:18: error: Type mismatch: After simplification, term
+  eq
+ has type
+  @Eq Space (k 0 • ![B - A, C - A] 0 + k 1 • ![B - A, C - A] 1) 0
+but is expected to have type
+  @Eq Space (k 0 • (B - A) + k 1 • (C - A)) 0
+Intrexagon/FixedReturn/PreparationPlanes.lean:213:34: error: Application type mismatch: The argument
+  hs
+has type
+  s ∈ {s | g s = 0}
+but is expected to have type
+  Q (K.curve s) - Q (K.curve a) = 0
+in the application
+  sub_eq_zero.mp hs
+Intrexagon/FixedReturn/PreparationPlanes.lean:344:35: error: Application type mismatch: The argument
+  good
+has type
+  ∀ c ∉ bad, ∃ G, G.normal (K.curve c) = G.level
+but is expected to have type
+  ?m.48 ⊆ {c | ∃ G, G.normal (K.curve c) = G.level}
+in the application
+  Dense.mono good

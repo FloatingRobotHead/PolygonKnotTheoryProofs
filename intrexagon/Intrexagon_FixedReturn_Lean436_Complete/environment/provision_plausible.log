@@ -1,0 +1,6 @@
+["git", "init", "-q"]
+["git", "remote", "add", "origin", "https://github.com/leanprover-community/plausible"]
+["git", "fetch", "--depth", "1", "origin", "054b228ce0ac61d767c6e71ba73a24728f191b72"]
+From https://github.com/leanprover-community/plausible
+ * branch            054b228ce0ac61d767c6e71ba73a24728f191b72 -> FETCH_HEAD
+["git", "checkout", "--detach", "-q", "FETCH_HEAD"]

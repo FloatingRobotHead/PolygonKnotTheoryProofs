@@ -1,0 +1,28 @@
+{
+  "command": [
+    "/workspace/scratch/4bf4d54cda61/lean_pass436/environment/toolchain/lean-4.36.0-linux/bin/lake",
+    "env",
+    "lean",
+    "-s",
+    "65536",
+    "-Dbackward.isDefEq.respectTransparency=false",
+    "-Dbackward.isDefEq.respectTransparency.types=false",
+    "-Dbackward.isDefEq.respectTransparency.instanceSearchTypes=false",
+    "-Dbackward.defeqAttrib.useBackward=true",
+    "-Dbackward.whnf.reducibleClassField=true",
+    "-DmaxHeartbeats=800000",
+    "-o",
+    "/workspace/scratch/4bf4d54cda61/lean_pass436/Trexagon/.lake/build/lib/lean/IntrexagonUnavailableRestoration436.olean",
+    "-i",
+    "/workspace/scratch/4bf4d54cda61/lean_pass436/Trexagon/.lake/build/lib/lean/IntrexagonUnavailableRestoration436.ilean",
+    "IntrexagonUnavailableRestoration436.lean"
+  ],
+  "cwd": "/workspace/scratch/4bf4d54cda61/lean_pass436/Trexagon",
+  "source": "IntrexagonUnavailableRestoration436.lean",
+  "source_sha256": "268069bc0cc1370e5c7b7c4fc99ac3918f22cc0bc790d1503ce20cf64ddab383",
+  "started_utc": "20261206T091051.947701Z",
+  "status": "passed",
+  "exit_code": 0,
+  "elapsed_seconds": 3.121,
+  "output_sha256": "5ec7a67b663c10020ee6fcb41f96c56a28fb20933b79b320e0c165751141be00"
+}

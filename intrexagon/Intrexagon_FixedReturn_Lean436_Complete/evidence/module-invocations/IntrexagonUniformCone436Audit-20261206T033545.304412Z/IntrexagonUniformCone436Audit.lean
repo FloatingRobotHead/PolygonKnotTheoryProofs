@@ -1,0 +1,12 @@
+import IntrexagonUniformCone436
+
+#check Trefoil.OneHole.Extraction.extraction_of_single_displaced_hit
+#print axioms Trefoil.OneHole.Extraction.extraction_of_single_displaced_hit
+#check Trefoil.OneHole.Extraction.curved_geometry_at_all_small_scales
+#print axioms Trefoil.OneHole.Extraction.curved_geometry_at_all_small_scales
+#check Trefoil.OneHole.Extraction.trexagon_of_small_curved_hit
+#print axioms Trefoil.OneHole.Extraction.trexagon_of_small_curved_hit
+#check Trefoil.OneHole.Extraction.private_radial_clear_at_all_small_scales
+#print axioms Trefoil.OneHole.Extraction.private_radial_clear_at_all_small_scales
+#check Trefoil.OneHole.Extraction.protected_radial_clear_at_all_small_scales
+#print axioms Trefoil.OneHole.Extraction.protected_radial_clear_at_all_small_scales

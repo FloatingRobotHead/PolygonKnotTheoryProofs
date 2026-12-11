@@ -1,0 +1,34 @@
+IntrexagonContactWindows436.lean:65:6: error: Tactic `apply` failed: could not unify the conclusion of `inside`
+  ?a ∈ {x | (fun p => f p.1 < f p.2) x}
+with the goal
+  f u < f v
+
+Note: The full type of `inside` is
+  ball (i, j) η ⊆ {x | (fun p => f p.1 < f p.2) x}
+
+S : Set ℝ
+finite : S.Finite
+f : ℝ → ℝ
+continuous : Continuous f
+a t : ℝ
+source : ∀ i ∈ S, i ∈ Ioo a t
+values : ∀ i ∈ S, f i ∈ Ioo 0 1
+each : ∀ i ∈ S, ∀ᶠ (d : ℝ) in 𝓝[>] 0, a < i - d ∧ i + d < t ∧ ∀ s ∈ Icc (i - d) (i + d), f s ∈ Ioo 0 1
+order : ∀ i ∈ S, ∀ j ∈ S, ∀ᶠ (d : ℝ) in 𝓝[>] 0, i < j → i + d < j - d
+i : ℝ
+_hi : i ∈ S
+j : ℝ
+_hj : j ∈ S
+ij : f i < f j
+near : ∀ᶠ (p : ℝ × ℝ) in 𝓝 (i, j), f p.1 < f p.2
+η : ℝ
+positive : η > 0
+inside : ball (i, j) η ⊆ {x | (fun p => f p.1 < f p.2) x}
+d : ℝ
+small : d < η
+a✝ : f i < f j
+u : ℝ
+hu : u ∈ Icc (i - d) (i + d)
+v : ℝ
+hv : v ∈ Icc (j - d) (j + d)
+⊢ f u < f v

@@ -1,0 +1,536 @@
+name = "four_d_lean_proof"
+version = "0.1.0"
+defaultTargets = ["Main"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "ActualDeletionFormula"
+
+[[lean_lib]]
+name = "ActualPullShadow"
+
+[[lean_lib]]
+name = "ActualPullSigns"
+
+[[lean_lib]]
+name = "ActualStrip"
+
+[[lean_lib]]
+name = "ActualTerminalTree"
+
+[[lean_lib]]
+name = "AnnularChart"
+
+[[lean_lib]]
+name = "ArrowShapeInversion"
+
+[[lean_lib]]
+name = "BackwardResolutionValue"
+
+[[lean_lib]]
+name = "BareChordVisits"
+
+[[lean_lib]]
+name = "BridgeClock"
+
+[[lean_lib]]
+name = "CanonicalStripPull"
+
+[[lean_lib]]
+name = "CappedArc"
+
+[[lean_lib]]
+name = "CenteredWeights"
+
+[[lean_lib]]
+name = "ChosenArc"
+
+[[lean_lib]]
+name = "ChosenPull"
+
+[[lean_lib]]
+name = "Chunk8Endpoint"
+
+[[lean_lib]]
+name = "ChunkSeven"
+
+[[lean_lib]]
+name = "ClassicalTameEndpoint"
+
+[[lean_lib]]
+name = "ClosedDeletionModels"
+
+[[lean_lib]]
+name = "ClosedDiagramFaces"
+
+[[lean_lib]]
+name = "ClosedDrawingAdapter"
+
+[[lean_lib]]
+name = "ClosedVisitModel"
+
+[[lean_lib]]
+name = "ClosureComparison"
+
+[[lean_lib]]
+name = "CollaredHalfPlane"
+
+[[lean_lib]]
+name = "CompactChartMotion"
+
+[[lean_lib]]
+name = "CompleteStrandPulls"
+
+[[lean_lib]]
+name = "ConvexChartExtension"
+
+[[lean_lib]]
+name = "CornerAudit"
+
+[[lean_lib]]
+name = "CornerRelabeling"
+
+[[lean_lib]]
+name = "CrossingInput"
+
+[[lean_lib]]
+name = "DeletionClocks"
+
+[[lean_lib]]
+name = "DeletionPolygonRounding"
+
+[[lean_lib]]
+name = "DetectionEndpoints"
+
+[[lean_lib]]
+name = "DiffeomorphicLeafComparison"
+
+[[lean_lib]]
+name = "DiskAlignedAfter"
+
+[[lean_lib]]
+name = "DiskExteriorChart"
+
+[[lean_lib]]
+name = "DoublePoints"
+
+[[lean_lib]]
+name = "DrawingCrossingGerms"
+
+[[lean_lib]]
+name = "EndpointStrip"
+
+[[lean_lib]]
+name = "ExactCutTime"
+
+[[lean_lib]]
+name = "ExactSmoothRepresentative"
+
+[[lean_lib]]
+name = "ExteriorClosedCurves"
+
+[[lean_lib]]
+name = "ExteriorDiskComparison"
+
+[[lean_lib]]
+name = "FinalActualTrees"
+
+[[lean_lib]]
+name = "FiniteBatch"
+
+[[lean_lib]]
+name = "FinitePlaneGerms"
+
+[[lean_lib]]
+name = "FixedShadowBackward"
+
+[[lean_lib]]
+name = "FreeTipRepair"
+
+[[lean_lib]]
+name = "FreshPullPackets"
+
+[[lean_lib]]
+name = "GPVPullMarks"
+
+[[lean_lib]]
+name = "GPVPullVisitOrder"
+
+[[lean_lib]]
+name = "GeometricPullValue"
+
+[[lean_lib]]
+name = "GlobalCrossingNeighborhoods"
+
+[[lean_lib]]
+name = "GlobalDrawingValue"
+
+[[lean_lib]]
+name = "GlobalPullShadow"
+
+[[lean_lib]]
+name = "IntrinsicChildren"
+
+[[lean_lib]]
+name = "IntrinsicEndpoint"
+
+[[lean_lib]]
+name = "IsolatedStrip"
+
+[[lean_lib]]
+name = "KnotRemanence"
+
+[[lean_lib]]
+name = "LabelTransport"
+
+[[lean_lib]]
+name = "LeafStripShrink"
+
+[[lean_lib]]
+name = "LeafTipDeterminant"
+
+[[lean_lib]]
+name = "LiftPlanarMotion"
+
+[[lean_lib]]
+name = "LocalCrossingFamily"
+
+[[lean_lib]]
+name = "LocalValueLaws"
+
+[[lean_lib]]
+name = "LocalizationChecks"
+
+[[lean_lib]]
+name = "LocalizedPlaneGerms"
+
+[[lean_lib]]
+name = "LongResolutionClosure"
+
+[[lean_lib]]
+name = "Main"
+
+[[lean_lib]]
+name = "ManuscriptFromDrawings"
+
+[[lean_lib]]
+name = "MarkedPlaneAlignment"
+
+[[lean_lib]]
+name = "MatchedSmoothTreeClock"
+
+[[lean_lib]]
+name = "MatchedTerminalIntervals"
+
+[[lean_lib]]
+name = "NamedPullCorners"
+
+[[lean_lib]]
+name = "NamedResolutionValue"
+
+[[lean_lib]]
+name = "OneHoleDefinitions"
+
+[[lean_lib]]
+name = "OrderControls"
+
+[[lean_lib]]
+name = "OrientedBackwardValue"
+
+[[lean_lib]]
+name = "OrientedCut"
+
+[[lean_lib]]
+name = "OrientedPolygonFormula"
+
+[[lean_lib]]
+name = "OrientedRemanence"
+
+[[lean_lib]]
+name = "OrientedRemanenceCore"
+
+[[lean_lib]]
+name = "OutsideMarkedPoint"
+
+[[lean_lib]]
+name = "PartialTreeAlignment"
+
+[[lean_lib]]
+name = "PeriodicPull"
+
+[[lean_lib]]
+name = "PeriodicRoundedShadow"
+
+[[lean_lib]]
+name = "PeriodicSmoothClock"
+
+[[lean_lib]]
+name = "PhysicalReduction"
+
+[[lean_lib]]
+name = "PlacedStripMotion"
+
+[[lean_lib]]
+name = "PolygonCornerChart"
+
+[[lean_lib]]
+name = "PositionedMoveSelection"
+
+[[lean_lib]]
+name = "PositiveEnds"
+
+[[lean_lib]]
+name = "PositivePlaneFactors"
+
+[[lean_lib]]
+name = "ProtectedEdgeRepair"
+
+[[lean_lib]]
+name = "ProtectedForestGerms"
+
+[[lean_lib]]
+name = "PullChildLabels"
+
+[[lean_lib]]
+name = "PullCornerHeights"
+
+[[lean_lib]]
+name = "PullDoublePoints"
+
+[[lean_lib]]
+name = "PullProfile"
+
+[[lean_lib]]
+name = "PullSignRule"
+
+[[lean_lib]]
+name = "PullSites"
+
+[[lean_lib]]
+name = "PullTangent"
+
+[[lean_lib]]
+name = "PullTransport"
+
+[[lean_lib]]
+name = "PullVisitOrder"
+
+[[lean_lib]]
+name = "PulledChildDisplay"
+
+[[lean_lib]]
+name = "PulledCrossings"
+
+[[lean_lib]]
+name = "PuncturedIsotopy"
+
+[[lean_lib]]
+name = "RealizedEncoding"
+
+[[lean_lib]]
+name = "RealizedLongCurve"
+
+[[lean_lib]]
+name = "RealizedSignedShadow"
+
+[[lean_lib]]
+name = "ReclockedExteriorCorners"
+
+[[lean_lib]]
+name = "RegularArcDisk"
+
+[[lean_lib]]
+name = "RelativePlaneGerms"
+
+[[lean_lib]]
+name = "RephaseDrawing"
+
+[[lean_lib]]
+name = "ResolveRegular"
+
+[[lean_lib]]
+name = "ResolvedExteriorHeights"
+
+[[lean_lib]]
+name = "RoundedClosedVisits"
+
+[[lean_lib]]
+name = "RoundedDeletionType"
+
+[[lean_lib]]
+name = "RoundedFlatCut"
+
+[[lean_lib]]
+name = "SeamDiskPole"
+
+[[lean_lib]]
+name = "SignedBackwardArrow"
+
+[[lean_lib]]
+name = "SignedChordSplit"
+
+[[lean_lib]]
+name = "SignedMoveSplit"
+
+[[lean_lib]]
+name = "SimultaneousPolygonRounding"
+
+[[lean_lib]]
+name = "SingularPullChart"
+
+[[lean_lib]]
+name = "SmoothAxisMotion"
+
+[[lean_lib]]
+name = "SmoothBranchNormalization"
+
+[[lean_lib]]
+name = "SmoothChartTransplant"
+
+[[lean_lib]]
+name = "SmoothChordPull"
+
+[[lean_lib]]
+name = "SmoothCutClock"
+
+[[lean_lib]]
+name = "SmoothDeletionDiagram"
+
+[[lean_lib]]
+name = "SmoothDiagramCorner"
+
+[[lean_lib]]
+name = "SmoothLeafComparison"
+
+[[lean_lib]]
+name = "SmoothLongOpening"
+
+[[lean_lib]]
+name = "SmoothPlaneGermExtension"
+
+[[lean_lib]]
+name = "SmoothPlaneOrientation"
+
+[[lean_lib]]
+name = "SmoothPolygonEndpoint"
+
+[[lean_lib]]
+name = "SmoothPolygonIntegration"
+
+[[lean_lib]]
+name = "SmoothRelativeCutoff"
+
+[[lean_lib]]
+name = "SmoothSeam"
+
+[[lean_lib]]
+name = "SmoothSmallDisplacement"
+
+[[lean_lib]]
+name = "SmoothTransverseGerms"
+
+[[lean_lib]]
+name = "SmoothTreeStages"
+
+[[lean_lib]]
+name = "SmoothVisitClock"
+
+[[lean_lib]]
+name = "SortedStripPull"
+
+[[lean_lib]]
+name = "SpatialOrderAudit"
+
+[[lean_lib]]
+name = "SpatialRoundedPolygon"
+
+[[lean_lib]]
+name = "SpherePole"
+
+[[lean_lib]]
+name = "StripNeighborhood"
+
+[[lean_lib]]
+name = "StripResolutionTransport"
+
+[[lean_lib]]
+name = "StripResolvedKnots"
+
+[[lean_lib]]
+name = "TailClockMotion"
+
+[[lean_lib]]
+name = "TameCore"
+
+[[lean_lib]]
+name = "TameCurveGeometry"
+
+[[lean_lib]]
+name = "TameDiagramCorners"
+
+[[lean_lib]]
+name = "TameOrderBridge"
+
+[[lean_lib]]
+name = "TerminalConnectorIntervals"
+
+[[lean_lib]]
+name = "TerminalDiskCorners"
+
+[[lean_lib]]
+name = "TerminalDiskLocalization"
+
+[[lean_lib]]
+name = "TerminalForestAssembly"
+
+[[lean_lib]]
+name = "TerminalForestEndpoint"
+
+[[lean_lib]]
+name = "TerminalGermDisk"
+
+[[lean_lib]]
+name = "TerminalIntervalLocalization"
+
+[[lean_lib]]
+name = "TerminalSuccessor"
+
+[[lean_lib]]
+name = "TerminalSuccessorStage"
+
+[[lean_lib]]
+name = "TerminalTreeDisk"
+
+[[lean_lib]]
+name = "TerminalTreePruning"
+
+[[lean_lib]]
+name = "TerminalVisitIntervals"
+
+[[lean_lib]]
+name = "TranslationClocks"
+
+[[lean_lib]]
+name = "TreeExteriorSeparation"
+
+[[lean_lib]]
+name = "UniformWeights"
+
+[[lean_lib]]
+name = "UnusedDiskPole"
+
+[[lean_lib]]
+name = "WeightAssembly"
+
+[[lean_lib]]
+name = "WeightNaturality"
+
+[[lean_lib]]
+name = "WeightPatterns"
+
+[[lean_lib]]
+name = "WeightRecursion"

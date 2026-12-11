@@ -1,0 +1,11 @@
+{
+  "command": [
+    "/workspace/scratch/2b95c89360f4/work/fixed_return/environment/runtime/lean-4.36.0-linux/bin/lake",
+    "build",
+    "+Intrexagon.FixedReturn.StageAttachments:olean"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 5.6590676569994685,
+  "log": "/workspace/scratch/2b95c89360f4/work/fixed_return/evidence_round2/attachments-02.log",
+  "source_sha256": "f92d5f4ba909ffe82a71e4956a12781e0a734331e00c10d3ac5ef6a6e92c8397"
+}

@@ -1,0 +1,356 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=0.91in,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage{needspace,etoolbox}
+\usepackage{fancyhdr}
+\usepackage[unicode,hidelinks]{hyperref}
+\hypersetup{pdftitle={Finite-Type Knot Remanence: The Analytic 4d Theorem},pdfsubject={Crossing-sign polynomials and a proof of bounded inscribed knot polygons},pdfauthor={}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small Finite-Type Knot Remanence}
+\fancyhead[R]{\small The analytic $4d$ theorem}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.25pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5.5pt plus 1pt minus 1pt}
+\setlength{\abovedisplayskip}{8pt plus 2pt minus 2pt}
+\setlength{\belowdisplayskip}{8pt plus 2pt minus 2pt}
+\setlength{\textfloatsep}{12pt}
+\setlist{nosep,leftmargin=*}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{proposition}{Proposition}
+\newtheorem*{gpv}{Gauss-diagram representation}
+\newtheorem*{definition}{Definition}
+\BeforeBeginEnvironment{lemma}{\Needspace{7\baselineskip}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\aff}{\operatorname{aff}}
+\newcommand{\Vertices}{\operatorname{Vert}}
+\newcommand{\dimn}{\operatorname{dim}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\wt}{\omega}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\crossdiff}{\Delta}
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\LARGE\bfseries Finite-Type Knot Remanence}\par\vspace{5pt}
+{\large Inscribed polygons in $4d$ vertices}\par\vspace{6pt}
+{\small 17 November 2026}
+\end{center}
+\vspace{-4pt}
+\section{Crossing signs and Vassiliev invariants}
+A \emph{knot invariant} assigns the same value to any two diagrams representing the same oriented knot. A \emph{Vassiliev invariant} is one whose dependence on independently switched crossings has bounded polynomial degree.
+
+To make this precise, fix an oriented knot projection with $c$ crossings. Keep its underlying immersed curve fixed and assign a variable $x_i\in\{-1,+1\}$ to the \emph{sign} of crossing $i$. Choosing these signs chooses which strand passes over at every crossing, producing a knot $K_x$. For a rational-valued invariant, order at most $d$ means that, on \emph{every} such projection,
+\begin{equation}
+ v(K_x)=\sum_{\substack{S\subseteq\{1,\ldots,c\}\\ |S|\le d}}
+ c_S\prod_{i\in S}x_i.
+ \label{eq:signpoly}
+\end{equation}
+This is a \emph{multilinear polynomial}: each variable occurs at most once in a monomial. The coefficients depend on the projection, not on its subsequently chosen signs. The uniform degree bound is the property of the invariant.
+
+\textbf{Switching a crossing is exactly a sign substitution.} Write the polynomial as $A+x_iB$, where $A$ and $B$ do not involve $x_i$. Switching crossing $i$ gives $A-x_iB$. Thus precisely the terms containing $x_i$ reverse sign, and
+\begin{equation}
+ v(K_x)-v(K_{x^{(i)}})=2x_iB,
+ \qquad \deg B\le d-1.
+ \label{eq:signflip}
+\end{equation}
+Here $x^{(i)}$ differs from $x$ only at crossing $i$. No crossing is added or removed from the drawing. Taking the difference between the $+$ and $-$ resolutions removes one variable and lowers the degree bound by one.
+
+\textbf{Example: the quadratic Conway coefficient.} Write
+$\nabla_K(z)=1+a_2(K)z^2+a_4(K)z^4+\cdots$. The coefficient $a_2$ has order two~\cite{CKR}. On the standard three-crossing trefoil projection,
+\begin{equation}
+ \boxed{\displaystyle a_2(K_x)=\frac{1+x_1x_2+x_1x_3+x_2x_3}{4}.}
+ \label{eq:trefoil}
+\end{equation}
+All three signs equal give either trefoil and value $1$; any mixed assignment gives an unknot and value $0$. On an arbitrary projection, $a_2$ is still a polynomial of degree at most two, regardless of the number of crossings.
+
+Redrawing the knot can change both the variables and the coefficients. The degree on a particular projection can drop; the \emph{exact order} is the largest degree attained over all projections. Crossing sign is also called \emph{writhe sign}, not parity. The two signs require an orientation convention, but switching an overpass and underpass always reverses the sign.
+\newpage
+\section{The theorem}
+A \emph{regular real-analytic embedded knot} is an injective real-analytic map
+$\gamma:S^1\to\R^3$ with $\gamma'(t)\ne0$, where $S^1$ is the parameter circle. Real analyticity concerns the geometric parametrization: locally its coordinate functions have convergent power series.
+
+An \emph{inscribed cyclic polygon} has distinct vertices $\gamma(t_1),\ldots,\gamma(t_n)$ in their cyclic order on $S^1$. Consecutive vertices, including the last and first, are joined by straight segments. The polygon must be embedded: its edges meet only at their prescribed common endpoints. The source curve is fixed throughout.
+
+For coefficients in any abelian group $G$, the definition of order uses alternating sums rather than division. At a designated double point put
+\[
+ v(K_\times)=v(K_+)-v(K_-),
+\]
+and iterate at several designated double points. Order at most $d$ means that the resulting value is zero whenever there are $d+1$ designated double points. For rational values this is equivalent to~\eqref{eq:signpoly}; the verification is given in Section~\ref{sec:polyequivalence}.
+
+\begin{theorem}[Finite-type knot remanence]\label{thm:main}
+Let $\gamma:S^1\to\R^3$ be a regular real-analytic embedded knot. Let $v$ be a Vassiliev invariant of oriented knots of order at most $d\ge1$, with values in an abelian group. Write $U$ for the unknot. If
+\[
+ v(\gamma)\ne v(U),
+\]
+then $\gamma$ contains an embedded cyclic polygon $P$ satisfying
+\begin{equation}
+ \boxed{\qquad |\Vertices(P)|\le4d,\qquad v(P)\ne v(U).\qquad}
+ \label{eq:theorem}
+\end{equation}
+In particular, $P$ is knotted. Its vertices can be chosen so that new original-curve vertices may then be inserted one at a time, preserving its knot type and every earlier vertex. Consequently the same knot type occurs with exactly $N$ vertices for every $N\ge4d$.
+\end{theorem}
+
+The polygon need not have the source knot's type or invariant value. What it retains is the same invariant's ability to distinguish it from the unknot. For example, $a_2(\gamma)\ne0$ gives an inscribed polygon on at most eight vertices with nonzero $a_2$.
+
+\subsection*{The proof in ordinary language}
+Choose a knotted polygon on the curve that is distinguished from the unknot by $v$, using as few vertices as possible. Suppose it has more than $4d$ vertices. Slide its vertices along the fixed curve toward an unknotted polygon with the same number of vertices.
+
+Whenever two edges pass through one another, the possible change in $v$ uses the changing crossing and at most $d-1$ other crossings. Each of those other crossings involves at most two independently replaceable pieces of the polygon. Thus a contribution can depend on at most $2d-2$ independent vertex deletions.
+
+But there are $2d-1$ independent vertices available to delete without touching the crossing edges. An alternating sum over their deletion choices cancels every contribution. All proper deletion polygons have the unknot's invariant value by minimality, so the original polygon's invariant cannot jump either. It therefore cannot arrive at the unknot's value, a contradiction. The proof below verifies both the cancellation and the required vertex motion.
+
+\section{The locality needed when vertices are deleted}\label{sec:locality}
+The sign polynomial describes crossing switches on a fixed projection. Deleting a vertex also changes the projection's crossing arrangement. To handle that change, we use the following stronger published representation.
+
+A \emph{based Gauss diagram} records the order in which the crossings are encountered while following the knot from a marked point. Each crossing gives an arrow from its overpassing occurrence to its underpassing occurrence, labelled by its crossing sign. A subdiagram retains some arrows and the relative order of their endpoints; everything else is discarded.
+
+\begin{gpv}[Goussarov--Polyak--Viro~\cite{GPV}]
+For an abelian-group-valued invariant $v$ of order at most $d$, there are fixed weights $\wt(A)\in G$ on signed, directed, based arrow diagrams such that
+\begin{equation}
+ v(K)=\sum_{A\subseteq D(K)}\wt(A),
+ \qquad \wt(A)=0\quad\text{if }|A|>d.
+ \label{eq:gpv}
+\end{equation}
+The weight uses only the selected arrows, their signs and directions, and the order of their endpoints.
+\end{gpv}
+
+Theorem 3.A of~\cite{GPV} is stated for long knots; its subdiagram expansion is explicit in Section 4.4. For a closed-knot invariant, pull back along closure. A based closed diagram can be opened without new crossings: on the oriented projection sphere, choose a face adjacent to the marker as the unbounded face, cut at the marker, and extend the two ends through that face. Its based signed Gauss data and its closed knot type are unchanged. Thus~\eqref{eq:gpv} applies to the polygons considered here.
+
+\begin{lemma}[Crossing-jump cancellation]\label{lem:jump}
+Suppose an $n$-gon passes through an isolated transverse intersection of the interiors of two nonadjacent edges $AB$ and $CD$. Retain those four endpoints and choose $r$ pairwise nonadjacent other vertices. For $S\subseteq\{1,\ldots,r\}$, delete precisely the vertices in $S$, replacing each two-edge path by its straight chord.
+
+Assume each deletion polygon has, at the event, only the designated double point. Let $P_S^-$ and $P_S^+$ be its embedded polygons at sufficiently close times before and after the event. If $r>2d-2$, then
+\begin{equation}
+ \sum_{S\subseteq\{1,\ldots,r\}}(-1)^{|S|}
+ \bigl(v(P_S^+)-v(P_S^-)\bigr)=0.
+ \label{eq:jump}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Nonadjacency makes the replacement intervals have disjoint interiors on the abstract source circle. In each interval, one independently chooses either the old two-edge path or the chord between its endpoints. Intervals may share a retained endpoint. The edges $AB$ and $CD$ belong to the fixed part.
+
+Choose a projection that is regular for all the finitely many deletion configurations at the event, except that the designated spatial double point projects to an ordinary transverse crossing. Such directions are generic for each configuration, hence simultaneously available. On a sufficiently short common time interval, each state's projected crossing data is unchanged except for the sign and arrow direction of the designated crossing. Put a common basepoint at a retained vertex, away from all projected crossings.
+
+In the difference of the two expansions~\eqref{eq:gpv}, terms omitting the designated crossing cancel. A surviving term therefore uses that crossing and at most $d-1$ others.
+
+For completeness, label a potential additional crossing by the two candidate segments that produce it, including their local replacement choices. Its existence, sign, direction, and preimage positions are determined by at most two deletion choices. A term with $q\le d$ selected crossings has $q-1$ additional crossings and therefore involves at most $2q-2$ choices. If those local choices are incompatible, give that candidate contribution value zero. Otherwise the relative order of its selected preimages is determined by those same choices, because the replacement intervals have a fixed order on the based circle. Crossings not selected in the term contribute no data.
+
+Thus the jump is a finite sum of $G$-valued functions, each depending on at most $2d-2$ of the $r$ deletion choices. Each function has an unused choice. Pairing subsets that differ only in that choice cancels its alternating sum. Summing these cancellations proves~\eqref{eq:jump}. No division or multiplication of elements of $G$ is used.
+\end{proof}
+
+\section{Proof of the theorem}\label{sec:mainproof}
+We use the following geometric fact, proved in full in Appendix~\ref{app:geometry}.
+
+\begin{lemma}[Motion on one analytic curve]\label{lem:motion}
+Let $\gamma$ be a nonplanar regular real-analytic embedded circle.
+
+It has an inscribed polygon of its own knot type, and an inscribed unknot with every number of vertices $n\ge3$. These polygons may be chosen in affine general position: no three vertices collinear and no four coplanar.
+
+For $n\ge5$, any two such $n$-gons can be joined by moving their vertices along $\gamma$, preserving cyclic order and distinctness, so that there are only finitely many exceptional times. At each exceptional time exactly one four-point determinant vanishes, its derivative along the motion is nonzero, and no three vertices are collinear. Every actual self-intersection is consequently one ordinary crossing change of two nonadjacent edges.
+\end{lemma}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Set $w(K)=v(K)-v(U)$. It has order at most $d$, and
+\[
+ w(U)=0,\qquad w(\gamma)\ne0.
+\]
+The source is therefore nontrivial and hence nonplanar. By Lemma~\ref{lem:motion}, at least one inscribed polygon has nonzero $w$. Choose one with the smallest possible number $n$ of vertices \emph{among all embedded polygons inscribed on this curve}. Small source-parameter perturbations preserve its knot type and put it in affine general position.
+
+Suppose $n\ge4d+1$. By Lemma~\ref{lem:motion}, move this polygon to an inscribed unknotted $n$-gon along a path with the stated exceptional events. Consider an event at which the full polygon actually crosses itself, along edges $AB$ and $CD$.
+
+Protect $A,B,C,D$. The remaining vertices form two paths in the abstract cyclic graph, of sizes $\ell_1$ and $\ell_2$, where $\ell_1+\ell_2=n-4$. Choosing alternate vertices along each path gives at least
+\begin{equation}
+ \left\lceil\frac{\ell_1}{2}\right\rceil+
+ \left\lceil\frac{\ell_2}{2}\right\rceil
+ \ \ge\ \left\lceil\frac{n-4}{2}\right\rceil
+ \ \ge\ 2d-1
+ \label{eq:count}
+\end{equation}
+pairwise nonadjacent vertices. Select $r=2d-1$ of them for independent deletion.
+
+Every deletion state retains $AB$ and $CD$. An additional intersection at the event would force either another coplanar quadruple or a collinear triple. Both are excluded. A different pairing of $A,B,C,D$ cannot create a second intersection: two segments crossing in their interiors are the diagonals of their convex planar quadrilateral, while the other pairings are its sides. Thus every deletion state has exactly the designated double point. There are finitely many states, so one sufficiently short two-sided time interval works for them all. In particular, all $P_S^\pm$ in Lemma~\ref{lem:jump} are embedded polygons on the original curve.
+
+Apply~\eqref{eq:jump} to $w$. For every nonempty $S$, each polygon $P_S^\pm$ has fewer than $n$ vertices; it retains at least $n-r\ge2d+2\ge4$. Minimality therefore gives
+\[
+ w(P_S^+)=w(P_S^-)=0\qquad(S\ne\varnothing).
+\]
+Only the undeleted term remains in~\eqref{eq:jump}, yielding
+\[
+ w(P_\varnothing^+)=w(P_\varnothing^-).
+\]
+So $w$ cannot change at any actual crossing event. At other times, including harmless coplanarity events, the polygon remains embedded and its knot type is locally constant. The initial nonzero value must therefore equal the final value $w(U)=0$, a contradiction.
+
+Hence $n\le4d$, and $w(P)\ne0$ is precisely $v(P)\ne v(U)$. The vertex-insertion construction in Lemma~\ref{lem:padding} preserves the selected knot type and all earlier vertices, and proves the final assertion.
+\end{proof}
+
+\appendix
+\section{Geometry of points on the fixed analytic curve}\label{app:geometry}
+Throughout this appendix, $\gamma$ is a nonplanar regular real-analytic embedded circle. All choices and motions concern points on this one curve.
+
+\subsection{Initial polygons, general position, and insertion}
+\begin{lemma}[Finite sections and general position]\label{lem:sections}
+Each affine plane, and therefore each line, meets $\gamma$ in finitely many points. Every open box of distinct source parameters contains a tuple with no collinear triple and no coplanar quadruple. Every cyclic vertex subpolygon of such a tuple with at least three vertices is embedded.
+\end{lemma}
+\begin{proof}
+For any plane, its defining affine function composed with $\gamma$ is analytic on the compact parameter circle. It is not identically zero, because the curve is nonplanar. Its zeros are isolated and finite. A line is contained in a plane.
+
+For any selected triple of parameter intervals, choose two points and then a third outside their line. For any selected quadruple, first choose three noncollinear points and then a fourth outside their plane. These choices are possible in every smaller product box by the finite-section property. Hence each collinearity or coplanarity condition is closed with empty interior. Avoiding the finitely many such conditions gives the required tuple. Intersecting nonadjacent polygon edges force four coplanar endpoints; an edge containing another vertex, or overlapping adjacent edges, forces a collinear triple. These possibilities have all been excluded.
+\end{proof}
+
+\begin{lemma}[An initial witness]\label{lem:initial}
+A sufficiently fine cyclic inscribed polygon of $\gamma$ is embedded and ambient isotopic to $\gamma$. Its knot type persists under sufficiently small changes of its source parameters.
+\end{lemma}
+\begin{proof}
+A smooth compact embedded curve has an embedded normal tube. As the parameter mesh tends to zero, its chord interpolation converges uniformly to the curve, and each chord direction converges uniformly to the corresponding tangent directions. For a sufficiently fine mesh the chords lie in the normal tube and are positively transverse to its normal disks. Uniform closeness confines the normal projection of each chord to the corresponding short parameter neighborhood. Positive transversality makes it run monotonically from its first endpoint to its second, exactly along that source arc. Thus the whole polygon meets each normal disk exactly once. It is embedded and is a section of the normal disk bundle. In every disk, move its section point to the center by an isotopy fixing the disk boundary. These disk isotopies together extend to an ambient isotopy, fixed outside the tube. This is the normal-tube construction used, for example, in~\cite[Proposition 3.1]{DS}.
+
+For a fixed embedded polygon, nonincident edges have positive separation, and each pair of incident edges has stable local nonoverlap. Small vertex motions, and their straight interpolation, preserve these properties. They give a polygonal isotopy, which extends to an ambient isotopy in a regular neighborhood. This proves stability, including under small changes of source parameters.
+\end{proof}
+
+\begin{lemma}[Insertion without changing knot type]\label{lem:padding}
+An inscribed polygon in affine general position can be augmented by one source point, preserving its knot type, general position, and all existing vertices. Consequently $\gamma$ has a general-position inscribed unknot with every vertex count $n\ge3$.
+\end{lemma}
+\begin{proof}
+Let $p,q$ be consecutive vertices, with predecessor $r$ and successor $s$; for a triangle, $r=s$. Choose $w$ on the source immediately after $p$, arbitrarily close to it, outside every plane through any existing triple. Only finitely many source points are forbidden, by Lemma~\ref{lem:sections}. This also excludes lines through old pairs and therefore preserves affine general position.
+
+The triangular disk $[p,w,q]$ approaches the edge $[p,q]$ as $w\to p$. It consequently misses every old edge not incident to $p$ or $q$ when $w$ is sufficiently close. Since
+\[
+ w\notin\aff(r,p,q),\qquad w\notin\aff(p,q,s),
+\]
+the remaining incident edges meet the triangle's plane only at $p$ or $q$. The disk therefore meets the old polygon exactly in $[p,q]$. Sliding that edge across this empty triangular disk replaces it by $[p,w]\cup[w,q]$ through an ambient isotopy. Repeat as needed. Starting with three noncollinear source points gives an unknotted triangle and hence all larger unknotted polygons.
+\end{proof}
+
+\subsection{The exceptional configurations have codimension two}
+Let $\mathcal D_n$ be the manifold of distinct, cyclically ordered, labelled $n$-tuples on $S^1$. It is connected and has dimension $n$: a tuple is specified by its first point and its positive successive parameter gaps, whose sum is one full turn. For $I=\{i,j,k,l\}$ with $i<j<k<l$, put
+\[
+ F_I(t)=\det\bigl(\gamma(t_j)-\gamma(t_i),\,
+                    \gamma(t_k)-\gamma(t_i),\,
+                    \gamma(t_l)-\gamma(t_i)\bigr).
+\]
+All quadruples are included, not just endpoints of edges in the full polygon. This is what controls polygons obtained by deletion.
+
+We use one standard fact about real-analytic sets. Sets given locally by finitely many analytic equalities and inequalities (\emph{semianalytic sets}) admit locally finite stratifications into smooth analytic submanifolds~\cite[Corollary 2.11]{BM}. Their dimension is the largest stratum dimension.
+
+The following elementary consequence will be used repeatedly: if a map is smooth on these strata, has finite fibers, and takes values in an $m$-dimensional manifold, then its domain has dimension at most $m$. Indeed, on an $a$-dimensional stratum choose an open set where the map has its maximal rank $b$. The constant-rank theorem would give fibers of dimension $a-b$ there. Finite fibers force $a=b\le m$.
+
+\begin{lemma}[Trisecants]\label{lem:trisecants}
+The set of ordered triples of distinct source parameters whose image points are collinear has dimension at most one.
+\end{lemma}
+\begin{proof}
+This is a semianalytic set. Projection to the first two parameters has finite fibers, because a line meets the source finitely. Its dimension is therefore at most two. If a two-dimensional stratum existed, that projection would have rank two on an open part of the stratum. The inverse-function theorem would produce a differentiable local branch, over a product of disjoint source intervals, of the form
+\begin{equation}
+ \gamma(u(s,t))=(1-\lambda(s,t))\gamma(s)+\lambda(s,t)\gamma(t),
+ \qquad \lambda\notin\{0,1\}.
+ \label{eq:trisecantbranch}
+\end{equation}
+The value of $\lambda$ is differentiable, for example by taking the dot product with $\gamma(t)-\gamma(s)$ and dividing by its squared length.
+
+Differentiate~\eqref{eq:trisecantbranch} in $s$ and $t$, and take the quotient of $\R^3$ by the chord direction $\gamma(t)-\gamma(s)$. The equations become
+\[
+ u_s\,\overline{\gamma'(u)}=(1-\lambda)\overline{\gamma'(s)},\qquad
+ u_t\,\overline{\gamma'(u)}=\lambda\overline{\gamma'(t)}.
+\]
+Thus the two projected endpoint tangents are linearly dependent, including when the projected tangent at $u$ is zero. Consequently
+\begin{equation}
+ \det\bigl(\gamma(t)-\gamma(s),\gamma'(s),\gamma'(t)\bigr)=0.
+ \label{eq:tangentdet}
+\end{equation}
+Fix $s=s_0$, write $a=\gamma(s_0)$ and $e=\gamma'(s_0)\ne0$, and let $z(t)$ be the orthogonal projection of $\gamma(t)-a$ onto $e^\perp$. By finite line sections, $z\ne0$ on a smaller nonempty interval. Equation~\eqref{eq:tangentdet} says that $z'$ is parallel to $z$, so $(z/\|z\|)'=0$. The corresponding source arc lies in the fixed plane through $a$ spanned by $e$ and that constant direction. Analytic continuation would put the whole curve in that plane, a contradiction.
+\end{proof}
+
+\begin{lemma}[Bad set]\label{lem:badset}
+For $n\ge5$, let $B\subset\mathcal D_n$ consist of configurations satisfying at least one of the following conditions: a collinear triple; $F_I=F_J=0$ for distinct quadruples $I,J$; or $F_I=0$ and $dF_I=0$ for some $I$. Then $B$ is relatively closed and semianalytic, and $\dim B\le n-2$.
+\end{lemma}
+\begin{proof}
+There are finitely many analytic equations involved, so relative closedness and semianalyticity follow directly. We check the dimension of each part.
+
+\emph{Collinear triples.} Lemma~\ref{lem:trisecants} gives dimension at most one in three parameters. Adding the other $n-3$ parameters gives at most $n-2$.
+
+\emph{Two coplanar quadruples.} Work outside the collinear-triple set. Choose $i\in I\setminus J$ and $j\in J\setminus I$, and fix all other parameters. The three fixed points of $I\setminus\{i\}$ determine a plane, independent of $t_j$; likewise $J\setminus\{j\}$ determines a plane independent of $t_i$. Each plane has finitely many source intersections. Thus projection of this locus to the other $n-2$ parameters has finite fibers, giving dimension at most $n-2$. The excluded collinear part already has that bound.
+
+\emph{A critical coplanar quadruple.} Outside collinear triples, each partial derivative of $F_I$ is a nonzero scalar multiple of the normal component of the corresponding source tangent: its cofactor is the nonzero area vector of the opposite triangle. Hence $F_I=0$ and $dF_I=0$ imply that all four tangent lines lie in the common plane $H$.
+
+In particular, $H$ contains the tangent line at the first point of the quadruple. Pairs $(t,H)$ with this property form a two-dimensional analytic manifold: one parameter for $t$ and one for the pencil of planes through its tangent line. Sending a critical quadruple to its first parameter and its common plane has finite fibers, since $H$ meets the source finitely. Its dimension is at most two. Adding the other $n-4$ free parameters gives at most $n-2$. Again the collinear part is already covered.
+\end{proof}
+
+\subsection{A path with isolated ordinary crossings}
+\begin{proof}[Proof of Lemma~\ref{lem:motion}]
+The existence and general-position assertions follow from Lemmas~\ref{lem:sections}--\ref{lem:padding}.
+
+For the path assertion, begin with any smooth path in the connected manifold $\mathcal D_n$ between the prescribed general-position tuples, constant near its endpoints. On a relatively compact neighborhood of its image, stratify $B$ into finitely many smooth submanifolds. Relative transversality allows an arbitrarily small perturbation of the path, fixed near the endpoints, transverse to every stratum~\cite[Chapter 3]{Hirsch}. Each stratum has codimension at least two by Lemma~\ref{lem:badset}. A one-dimensional path transverse to it cannot meet it, since
+\[
+ 1+\dim(\text{stratum})-n\le-1.
+\]
+The perturbed path therefore avoids $B$.
+
+Off $B$, each zero set $F_I^{-1}(0)$ is a regular analytic hypersurface, and these hypersurfaces are pairwise disjoint. The path has a relatively compact neighborhood in $\mathcal D_n\setminus B$. Perturb it there once more, keeping endpoints fixed, to be transverse to all the hypersurfaces. Their union is closed relative to this neighborhood. Its preimage along the path is therefore a closed discrete subset of a compact interval, hence finite. At each such time exactly one $F_I$ vanishes and its derivative along the path is nonzero. The source parameters never collide or change cyclic order.
+
+With no collinear triple, any polygonal self-intersection is between the interiors of two nonadjacent edges. Their endpoints give a vanishing $F_I$, so no second spatial intersection can occur at the same time: a different quadruple is excluded, and a single quadruple without collinear triples has at most one crossing pairing. At an actual intersection the two edge directions are independent. Their affine determinant is, up to a nonzero factor, their signed normal separation; its nonzero time derivative makes the event a transverse passage through one another. Nearby configurations on opposite sides are its two crossing resolutions. A determinant-zero event with no segment intersection leaves the polygon embedded and changes no knot type. This proves all the assertions.
+\end{proof}
+
+\section{Why the polynomial definition is equivalent}\label{sec:polyequivalence}
+For a fixed projection with $c$ crossings, every rational-valued function $f$ of its crossing signs has a unique multilinear expansion
+\[
+ f(x)=\sum_{S\subseteq[c]}c_S\prod_{i\in S}x_i,
+ \qquad
+ c_S=2^{-c}\sum_{x\in\{-1,1\}^c} f(x)\prod_{i\in S}x_i.
+\]
+The coefficient formula follows by multiplying by $\prod_{i\in S}x_i$ and averaging: each nonconstant sign monomial averages to zero.
+
+For $T\subseteq[c]$, the alternating difference over the crossings in $T$, with the other signs held fixed, is
+\[
+ \Delta_T f
+ =2^{|T|}\sum_{S\supseteq T}c_S\prod_{i\in S\setminus T}x_i.
+\]
+Thus degree at most $d$ implies that every $(d+1)$-fold difference vanishes. Conversely, if all these differences vanish, uniqueness of the expansion shows that $c_S=0$ for every $|S|>d$: choose a $(d+1)$-element subset $T\subseteq S$. Every singular knot with designated double points has a projection in which those points are designated crossings, so imposing this condition on every projection is exactly the Vassiliev definition.
+
+For arbitrary abelian $G$, one may instead use variables $y_i\in\{0,1\}$. The corresponding expansion has coefficients
+\[
+ a_S=\sum_{T\subseteq S}(-1)^{|S|-|T|}f(1_T),
+ \qquad f(y)=\sum_S a_S\prod_{i\in S}y_i,
+\]
+where $1_T$ is the bit vector supported on $T$. It involves only integer multiples of elements of $G$. The same finite-difference argument removes all terms with $|S|>d$. This is why the main proof works for any abelian coefficient group, although the introductory $\{-1,+1\}$ expansion was stated for rational values.
+
+\begin{thebibliography}{9}\small
+\bibitem{GPV}
+M.~Goussarov, M.~Polyak, and O.~Viro,
+\emph{Finite type invariants of classical and virtual knots},
+Topology \textbf{39} (2000), 1045--1068.
+Theorem~3.A and Section~4.4.
+\href{https://arxiv.org/abs/math/9810073}{arXiv:math/9810073}.
+
+\bibitem{CKR}
+S.~Chmutov, M.~C.~Khoury, and A.~Rossi,
+\emph{Polyak--Viro formulas for coefficients of the Conway polynomial},
+J.~Knot Theory Ramifications \textbf{18} (2009), 773--783.
+\href{https://arxiv.org/abs/0810.3146}{arXiv:0810.3146}.
+
+\bibitem{BM}
+E.~Bierstone and P.~D.~Milman,
+\emph{Semianalytic and subanalytic sets},
+Publications Math\'ematiques de l'IH\'ES \textbf{67} (1988), 5--42.
+Corollary~2.11 and Remark~2.12.
+\href{https://doi.org/10.1007/BF02699126}{doi:10.1007/BF02699126}.
+
+\bibitem{Hirsch}
+M.~W.~Hirsch, \emph{Differential Topology},
+Graduate Texts in Mathematics~33, Springer, 1976. Chapter~3.
+\href{https://doi.org/10.1007/978-1-4684-9449-5}{doi:10.1007/978-1-4684-9449-5}.
+
+\bibitem{DS}
+E.~Denne and J.~M.~Sullivan,
+\emph{Convergence and isotopy type for graphs of finite total curvature},
+in \emph{Discrete Differential Geometry}, Oberwolfach Seminars~38,
+Birkh\"auser, 2008, 163--174. Proposition~3.1.
+\href{https://arxiv.org/abs/math/0606008}{arXiv:math/0606008}.
+\end{thebibliography}
+\end{document}

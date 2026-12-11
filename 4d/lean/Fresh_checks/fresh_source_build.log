@@ -1,0 +1,1933 @@
+✔ [1591/1667] Built KnotRemanence.Cancellation (2.0s)
+✔ [1823/2027] Built KnotRemanence.Counting (2.2s)
+✔ [2743/2765] Built KnotRemanence.Compression (932ms)
+✔ [2745/2765] Built KnotRemanence.ArrowSupport (731ms)
+✔ [2747/2765] Built KnotRemanence.Geometry (1.3s)
+✔ [2749/2765] Built KnotRemanence.Reconstruction (967ms)
+✔ [2751/2765] Built KnotRemanence.GaussLocality (1.0s)
+✔ [2753/2799] Built KnotRemanence.FiniteType (1.1s)
+✔ [2775/2939] Built KnotRemanence.CandidateSegments (900ms)
+✔ [4178/4197] Built KnotRemanence.CyclicDeletion (866ms)
+✔ [4183/4197] Built KnotRemanence.PolygonDeletion (1.2s)
+✔ [4189/4365] Built KnotRemanence.AnalyticEvents (1.7s)
+✔ [4355/4375] Built KnotRemanence.PolygonSimplicity (1.0s)
+✔ [4359/4375] Built KnotRemanence.LocalCrossings (1.2s)
+✔ [4360/4379] Built KnotRemanence.ProtectedSelection (1.2s)
+✔ [4371/4579] Built KnotRemanence.AnalyticPathGeometry (1.2s)
+✔ [5246/5387] Built KnotRemanence.AnchorSelection (1.3s)
+✔ [5507/5585] Built KnotRemanence.CoordinatePaths (1.1s)
+✔ [5509/5619] Built KnotRemanence.PolygonEmbedding (1.2s)
+✔ [5525/5619] Built KnotRemanence.AnalyticDensity (1.3s)
+✔ [5531/5625] Built KnotRemanence.EmbeddingIsotopy (1.2s)
+✔ [5532/5655] Built KnotRemanence.AnalyticWronskian (1.1s)
+⚠ [5549/5657] Built KnotRemanence.SubdiagramInversion (709ms)
+warning: KnotRemanence/SubdiagramInversion.lean:15:0: automatically included section variable(s) unused in theorem `KnotRemanence.subdiagramCoefficient_empty`:
+  [DecidableEq A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: KnotRemanence/SubdiagramInversion.lean:36:0: automatically included section variable(s) unused in theorem `KnotRemanence.subdiagramCoefficient_sub`:
+  [DecidableEq A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: KnotRemanence/SubdiagramInversion.lean:94:0: automatically included section variable(s) unused in theorem `KnotRemanence.subdiagramCoefficient_congr`:
+  [DecidableEq A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: KnotRemanence/SubdiagramInversion.lean:110:0: automatically included section variable(s) unused in theorem `KnotRemanence.subdiagramCoefficient_image`:
+  [DecidableEq A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [5551/5661] Built KnotRemanence.SpatialWitness (2.3s)
+✔ [5553/5661] Built KnotRemanence.GPVReduction (984ms)
+✔ [5554/5661] Built KnotRemanence.DimensionProjection (1.4s)
+✔ [5555/5665] Built KnotRemanence.PlaneSections (1.4s)
+⚠ [5559/5665] Built KnotRemanence.GPVLocalMoves (872ms)
+warning: KnotRemanence/GPVLocalMoves.lean:21:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: KnotRemanence/GPVLocalMoves.lean:31:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+✔ [5560/5665] Built KnotRemanence.GenericPolygons (1.4s)
+⚠ [5561/5665] Built KnotRemanence.GPVExtension (711ms)
+warning: KnotRemanence/GPVExtension.lean:36:18: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: KnotRemanence/GPVExtension.lean:43:40: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: KnotRemanence/GPVExtension.lean:59:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✔ [5562/5667] Built KnotRemanence.FiniteContact (1.2s)
+✔ [5563/5667] Built KnotRemanence.RegularLevelDimension (1.6s)
+✔ [5565/5669] Built KnotRemanence.DoubleEvents (1.2s)
+✔ [5571/5671] Built KnotRemanence.ResolutionCutoff (771ms)
+✔ [5572/5671] Built KnotRemanence.TangentPlanes (2.7s)
+⚠ [5573/5671] Built KnotRemanence.MixedGaussDiagrams (1.3s)
+warning: KnotRemanence/MixedGaussDiagrams.lean:33:0: automatically included section variable(s) unused in theorem `KnotRemanence.MixedGauss.mem_arrows`:
+  [DecidableEq A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: KnotRemanence/MixedGaussDiagrams.lean:40:0: automatically included section variable(s) unused in theorem `KnotRemanence.MixedGauss.mem_chords`:
+  [DecidableEq A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: KnotRemanence/MixedGaussDiagrams.lean:54:6: `ext` did not consume the patterns `a`
+
+Note: This linter can be disabled with `set_option linter.unusedRCasesPattern false`
+warning: KnotRemanence/MixedGaussDiagrams.lean:56:4: Unused tactic linter: `change (D.restrict D.arrows).mark i = D.mark i` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: KnotRemanence/MixedGaussDiagrams.lean:85:6: `ext` did not consume the patterns `a`
+
+Note: This linter can be disabled with `set_option linter.unusedRCasesPattern false`
+warning: KnotRemanence/MixedGaussDiagrams.lean:83:0: automatically included section variable(s) unused in theorem `KnotRemanence.MixedGauss.restrict_restrict`:
+  [Fintype A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: KnotRemanence/MixedGaussDiagrams.lean:87:4: Unused tactic linter: `change ((D.restrict s).restrict t).mark i = (D.restrict t).mark i` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: KnotRemanence/MixedGaussDiagrams.lean:166:74: This simp argument is unused:
+  Function.update_of_ne hi
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [MixedGauss.mem_arrows, MixedGauss.singularize, MixedGauss.setMark, hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: KnotRemanence/MixedGaussDiagrams.lean:170:6: `ext` did not consume the patterns `i`
+
+Note: This linter can be disabled with `set_option linter.unusedRCasesPattern false`
+warning: KnotRemanence/MixedGaussDiagrams.lean:168:0: automatically included section variable(s) unused in theorem `KnotRemanence.MixedGauss.restrict_flip_inactive`:
+  [Fintype A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: KnotRemanence/MixedGaussDiagrams.lean:183:6: `ext` did not consume the patterns `i`
+
+Note: This linter can be disabled with `set_option linter.unusedRCasesPattern false`
+warning: KnotRemanence/MixedGaussDiagrams.lean:181:0: automatically included section variable(s) unused in theorem `KnotRemanence.MixedGauss.resolve_singularize_same`:
+  [Fintype A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: KnotRemanence/MixedGaussDiagrams.lean:194:6: `ext` did not consume the patterns `i`
+
+Note: This linter can be disabled with `set_option linter.unusedRCasesPattern false`
+warning: KnotRemanence/MixedGaussDiagrams.lean:192:0: automatically included section variable(s) unused in theorem `KnotRemanence.MixedGauss.resolve_singularize_opposite`:
+  [Fintype A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: KnotRemanence/MixedGaussDiagrams.lean:204:0: automatically included section variable(s) unused in theorem `KnotRemanence.MixedGauss.restrict_flip_active`:
+  [Fintype A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: KnotRemanence/MixedGaussDiagrams.lean:217:0: automatically included section variable(s) unused in theorem `KnotRemanence.MixedGauss.restrict_singularize_active`:
+  [Fintype A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: KnotRemanence/MixedGaussDiagrams.lean:227:74: This simp argument is unused:
+  Function.update_of_ne hj
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [MixedGauss.restrict, MixedGauss.singularize, MixedGauss.setMark, hj]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: KnotRemanence/MixedGaussDiagrams.lean:247:74: This simp argument is unused:
+  Function.update_of_ne hi
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [MixedGauss.mem_chords, MixedGauss.singularize, MixedGauss.setMark, hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [5574/5671] Built KnotRemanence.GPVTermination (692ms)
+✔ [5575/5671] Built KnotRemanence.BadConfigurations (1.4s)
+✔ [5578/5677] Built KnotRemanence.ScalarRegularLevels (1.5s)
+✔ [5580/5677] Built KnotRemanence.VectorFiberDimension (1.7s)
+⚠ [5585/5677] Built KnotRemanence.DescendingGauss (837ms)
+warning: KnotRemanence/DescendingGauss.lean:48:0: automatically included section variable(s) unused in theorem `KnotRemanence.MixedGauss.chord_table_constant_on_restrictions`:
+  [AddCommGroup G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [AddCommGroup G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: KnotRemanence/DescendingGauss.lean:86:0: automatically included section variable(s) unused in theorem `KnotRemanence.MixedGauss.badChord_has_immediate_predecessor`:
+  [DecidableEq A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [5586/5677] Built KnotRemanence.GPVWeights (1.0s)
+warning: KnotRemanence/GPVWeights.lean:137:0: automatically included section variable(s) unused in theorem `KnotRemanence.DiagramData.subset_activeArrows`:
+  [DecidableEq A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [5587/5679] Built KnotRemanence.EventsOutsideBad (1.2s)
+✔ [5591/5679] Built KnotRemanence.AnalyticFiberDimension (1.5s)
+⚠ [5592/5679] Built KnotRemanence.GPVFirstBad (1.0s)
+warning: KnotRemanence/GPVFirstBad.lean:21:0: automatically included section variable(s) unused in theorem `KnotRemanence.MixedGauss.descending_iff_no_bad`:
+  [DecidableEq A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: KnotRemanence/GPVFirstBad.lean:50:0: automatically included section variable(s) unused in theorem `KnotRemanence.MixedGauss.firstBad_unique`:
+  [DecidableEq A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: KnotRemanence/GPVFirstBad.lean:55:0: automatically included section variable(s) unused in theorem `KnotRemanence.MixedGauss.backwardArrow_restrict`:
+  [Fintype A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [5594/5681] Built KnotRemanence.GPVCompression (893ms)
+warning: KnotRemanence/GPVCompression.lean:16:0: automatically included section variable(s) unused in theorem `KnotRemanence.shapeValue_map`:
+  [DecidableEq A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [5597/5683] Built KnotRemanence.StaircaseEvents (1.5s)
+✔ [5599/5683] Built KnotRemanence.ChordGraphGeometry (1.6s)
+✔ [5600/5685] Built KnotRemanence.ChainedFiberDimension (1.0s)
+✔ [5601/5685] Built KnotRemanence.IndependentFiberDimension (1.9s)
+⚠ [5605/5687] Built KnotRemanence.ActiveGauss (888ms)
+warning: KnotRemanence/ActiveGauss.lean:19:0: automatically included section variable(s) unused in theorem `KnotRemanence.MixedGauss.mask_idempotent`:
+  [DecidableEq A]
+  [Fintype A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq A] [Fintype A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: KnotRemanence/ActiveGauss.lean:25:0: automatically included section variable(s) unused in theorem `KnotRemanence.MixedGauss.mask_eq_of_agrees`:
+  [DecidableEq A]
+  [Fintype A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq A] [Fintype A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: KnotRemanence/ActiveGauss.lean:37:62: This simp argument is unused:
+  h₁
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h₂]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: KnotRemanence/ActiveGauss.lean:37:65: This simp argument is unused:
+  h₂
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h₁]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: KnotRemanence/ActiveGauss.lean:40:0: automatically included section variable(s) unused in theorem `KnotRemanence.MixedGauss.restrict_mark_none_of_none`:
+  [Fintype A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: KnotRemanence/ActiveGauss.lean:74:0: automatically included section variable(s) unused in theorem `KnotRemanence.MixedGauss.arrows_mask`:
+  [DecidableEq A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: KnotRemanence/ActiveGauss.lean:76:0: automatically included section variable(s) unused in theorem `KnotRemanence.MixedGauss.chords_mask`:
+  [DecidableEq A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [5607/5689] Built KnotRemanence.GPVArrowDescent (754ms)
+warning: KnotRemanence/GPVArrowDescent.lean:17:0: automatically included section variable(s) unused in theorem `KnotRemanence.MixedGauss.mem_backwardSet`:
+  [DecidableEq A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: KnotRemanence/GPVArrowDescent.lean:30:70: This simp argument is unused:
+  Function.update_of_ne hi
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [MixedGauss.BackwardArrow, MixedGauss.flip, MixedGauss.setMark, hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: KnotRemanence/GPVArrowDescent.lean:45:0: automatically included section variable(s) unused in theorem `KnotRemanence.arrowReductionEarlier_wf`:
+  [DecidableEq A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [5609/5689] Built KnotRemanence.PrescribedEndpoints (1.5s)
+✔ [5610/5691] Built KnotRemanence.PlaneIncidenceDimension (1.3s)
+⚠ [5613/5693] Built KnotRemanence.GPVActivePackets (842ms)
+warning: KnotRemanence/GPVActivePackets.lean:14:0: automatically included section variable(s) unused in theorem `KnotRemanence.pullPacket_card`:
+  [Fintype A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [5614/5693] Built KnotRemanence.DescendingChordTree (683ms)
+✔ [5616/5693] Built KnotRemanence.LocalToGlobalConnections (1.4s)
+✔ [5617/5693] Built KnotRemanence.GenericIncidenceDimension (1.6s)
+✔ [5618/5699] Built KnotRemanence.CoplanarityFiberDimension (1.3s)
+✔ [5623/5703] Built KnotRemanence.TangentIncidenceDimension (1.6s)
+✔ [5625/5703] Built KnotRemanence.GPVPacketDescent (815ms)
+✔ [5626/5703] Built KnotRemanence.PassiveTangentDimension (1.6s)
+✔ [5628/5707] Built KnotRemanence.QuadrupleReordering (1.5s)
+⚠ [5631/5719] Built KnotRemanence.DeletionLinearOrder (1.0s)
+warning: KnotRemanence/DeletionLinearOrder.lean:24:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: KnotRemanence/DeletionLinearOrder.lean:30:47: This simp argument is unused:
+  Fin.val_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.mod_eq_of_lt (show 1 < n by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: KnotRemanence/DeletionLinearOrder.lean:40:24: This simp argument is unused:
+  Fin.val_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Fin.val_add, Fin.val_natCast, Nat.mod_eq_of_lt (show 1 < n by omega),
+    Nat.mod_eq_of_lt (show 2 < n by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: KnotRemanence/DeletionLinearOrder.lean:40:36: This simp argument is unused:
+  Fin.val_natCast
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Fin.val_add, Fin.val_one, Nat.mod_eq_of_lt (show 1 < n by omega),
+    Nat.mod_eq_of_lt (show 2 < n by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: KnotRemanence/DeletionLinearOrder.lean:44:47: This simp argument is unused:
+  Fin.val_natCast
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.mod_eq_of_lt (show 2 < n by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [5633/5719] Built KnotRemanence.GPVFreshLabels (1.3s)
+warning: KnotRemanence/GPVFreshLabels.lean:56:0: automatically included section variable(s) unused in theorem `KnotRemanence.MixedGauss.withFresh_restrict`:
+  [Fintype A]
+  [Fintype B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] [Fintype B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [5635/5721] Built KnotRemanence.SecantTangents (2.7s)
+✔ [5637/5759] Built KnotRemanence.GPVPlacedPacket (870ms)
+✔ [5671/5787] Built KnotRemanence.CriticalCollinearDimension (1.8s)
+⚠ [5673/5791] Built KnotRemanence.GPVGapReduction (1.1s)
+warning: KnotRemanence/GPVGapReduction.lean:265:32: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: KnotRemanence/GPVGapReduction.lean:265:32: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [5675/5795] Built KnotRemanence.GPVGapPlacement (1.4s)
+✔ [5677/5799] Built KnotRemanence.RegularCollinearDimension (1.8s)
+✔ [5679/5805] Built KnotRemanence.CollinearDimension (1.4s)
+⚠ [5681/5809] Built KnotRemanence.GPVPullOrder (1.9s)
+warning: KnotRemanence/GPVPullOrder.lean:68:25: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Prod.snd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: KnotRemanence/GPVPullOrder.lean:68:34: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Prod.fst]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: KnotRemanence/GPVPullOrder.lean:70:20: Unused tactic linter: `rfl` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [5683/5813] Built KnotRemanence.GPVPositionedReduction (839ms)
+✔ [5687/5813] Built KnotRemanence.GPVTerminalTable (732ms)
+✔ [5688/5835] Built KnotRemanence.PassiveCollinearDimension (2.6s)
+✔ [5690/5835] Built KnotRemanence.GPVPositionedGauss (810ms)
+✔ [5695/5873] Built KnotRemanence.GPVActiveArrow (839ms)
+✔ [5697/5873] Built KnotRemanence.ResolutionTransport (705ms)
+✔ [5699/5875] Built KnotRemanence.CoordinateSplitting (1.8s)
+⚠ [5701/5917] Built KnotRemanence.SingularResolutionValue (815ms)
+warning: KnotRemanence/SingularResolutionValue.lean:10:0: automatically included section variable(s) unused in theorem `KnotRemanence.MixedGauss.resolve_comm`:
+  [Fintype A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: KnotRemanence/SingularResolutionValue.lean:75:0: automatically included section variable(s) unused in theorem `KnotRemanence.MixedGauss.resolutionValue_eq_altSum`:
+  [Fintype A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [5965/6201] Built KnotRemanence.IndexedCriticalDimension (1.6s)
+✔ [5967/6201] Built FreshPullPackets (880ms)
+✔ [5969/6205] Built PositionedMoveSelection (757ms)
+✔ [5971/6205] Built KnotRemanence.IndexedDoubleDimension (1.6s)
+✔ [5973/6205] Built SignedBackwardArrow (842ms)
+✔ [5975/6217] Built BackwardResolutionValue (868ms)
+✔ [5977/6227] Built KnotRemanence.SourceMotion (1.6s)
+✔ [5979/6227] Built SignedChordSplit (979ms)
+✔ [5980/6227] Built KnotRemanence.WallFreeIsotopy (1.3s)
+✔ [5983/6227] Built KnotRemanence.FixedSourceGenericPath (1.4s)
+✔ [5985/6227] Built SignedMoveSplit (722ms)
+✔ [5987/6239] Built KnotRemanence.CollisionSupport (1.2s)
+✔ [5989/6243] Built KnotRemanence.OrderedSourcePaths (1.3s)
+✔ [5991/6243] Built ArrowShapeInversion (972ms)
+✔ [5993/6249] Built KnotRemanence.ClosedSourceEmbedding (1.4s)
+⚠ [5995/6249] Built WeightRecursion (2.6s)
+warning: WeightRecursion.lean:76:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: WeightRecursion.lean:94:43: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: WeightRecursion.lean:105:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+info: WeightRecursion.lean:117:0: 'KnotRemanence.GPVPositionedWord.Weight.raw_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [5996/6249] Built KnotRemanence.ClosedSourceParameters (1.7s)
+⚠ [5999/6263] Built LabelTransport (1.3s)
+warning: LabelTransport.lean: imports `Mathlib.Logic.Equiv.Fintype` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6000/6263] Ran LabelTransport:irArts
+warning: LabelTransport.lean: imports `Mathlib.Logic.Equiv.Fintype` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [6001/6263] Built KnotRemanence.AmbientIsotopy (1.4s)
+⚠ [6003/6263] Built WeightPatterns (1.2s)
+warning: WeightPatterns.lean:72:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+✔ [6005/6263] Built PullTransport (1.3s)
+⚠ [6006/6263] Built KnotRemanence.PolygonCircle (1.6s)
+warning: KnotRemanence/PolygonCircle.lean:30:53: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: KnotRemanence/PolygonCircle.lean:31:10: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: KnotRemanence/PolygonCircle.lean:74:0: automatically included section variable(s) unused in theorem `KnotRemanence.CyclicPolygon.edgeClock_normalize`:
+  [TopologicalSpace I]
+  [DiscreteTopology I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace I] [DiscreteTopology I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: KnotRemanence/PolygonCircle.lean:96:0: automatically included section variable(s) unused in theorem `KnotRemanence.CyclicPolygon.edgeClock_eq_of_normalized`:
+  [TopologicalSpace I]
+  [DiscreteTopology I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace I] [DiscreteTopology I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [6009/6263] Built KnotRemanence.SmallAmbientMotion (1.6s)
+⚠ [6011/6263] Built WeightNaturality (1.4s)
+warning: WeightNaturality.lean:62:58: This simp argument is unused:
+  chart
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [total, children, Rel.move, FirstMove.branches, outputSigns, cap, rel.sign a (.inl ha)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: WeightNaturality.lean:76:42: This simp argument is unused:
+  chartEq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Rel.move, chart, outputSigns]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [6013/6263] Built KnotRemanence.PolygonPeriodic (1.9s)
+warning: KnotRemanence/PolygonPeriodic.lean:23:0: automatically included section variable(s) unused in theorem `KnotRemanence.CyclicPolygon.card_pos_real`:
+  [TopologicalSpace I]
+  [DiscreteTopology I]
+  [NormedAddCommGroup E]
+  [NormedSpace ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace I] [DiscreteTopology I] [NormedAddCommGroup E] [NormedSpace ℝ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: KnotRemanence/PolygonPeriodic.lean:108:0: automatically included section variable(s) unused in theorem `KnotRemanence.CyclicPolygon.edgeTime_start`:
+  [TopologicalSpace I]
+  [DiscreteTopology I]
+  [NormedAddCommGroup E]
+  [NormedSpace ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace I] [DiscreteTopology I] [NormedAddCommGroup E] [NormedSpace ℝ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6014/6263] Built KnotRemanence.GPVChordPullGeometry (2.1s)
+warning: KnotRemanence/GPVChordPullGeometry.lean:91:29: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: KnotRemanence/GPVChordPullGeometry.lean:91:29: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [6015/6263] Built KnotRemanence.PolygonDisplacement (2.1s)
+warning: KnotRemanence/PolygonDisplacement.lean:27:0: automatically included section variable(s) unused in theorem `KnotRemanence.continuous_norm_lower_bound`:
+  [NormedSpace ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: KnotRemanence/PolygonDisplacement.lean:33:0: automatically included section variable(s) unused in theorem `KnotRemanence.CyclicPolygon.edgeEval_sub_vertex`:
+  [TopologicalSpace I]
+  [DiscreteTopology I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace I] [DiscreteTopology I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: KnotRemanence/PolygonDisplacement.lean:38:0: automatically included section variable(s) unused in theorem `KnotRemanence.CyclicPolygon.edgeEval_sub_next`:
+  [TopologicalSpace I]
+  [DiscreteTopology I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace I] [DiscreteTopology I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: KnotRemanence/PolygonDisplacement.lean:54:0: automatically included section variable(s) unused in theorem `KnotRemanence.CyclicPolygon.edgeEval_displacement`:
+  [TopologicalSpace I]
+  [DiscreteTopology I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace I] [DiscreteTopology I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: KnotRemanence/PolygonDisplacement.lean:61:0: automatically included section variable(s) unused in theorem `KnotRemanence.CyclicPolygon.norm_edgeEval_le`:
+  [TopologicalSpace I]
+  [DiscreteTopology I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace I] [DiscreteTopology I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [6019/6263] Built WeightAssembly (1.4s)
+✔ [6020/6263] Built PullSignRule (3.3s)
+⚠ [6021/6263] Built SmoothChordPull (3.8s)
+warning: SmoothChordPull.lean: imports `Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [6022/6263] Built KnotRemanence.DescendingHeightLift (1.5s)
+✔ [6023/6263] Built KnotRemanence.CrossingCoordinates (2.0s)
+⚠ [6026/6263] Built KnotRemanence.ChordApproximationBounds (3.2s)
+warning: KnotRemanence/ChordApproximationBounds.lean:28:0: automatically included section variable(s) unused in theorem `KnotRemanence.exists_uniform_chord_velocity`:
+  [NormedSpace ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: KnotRemanence/ChordApproximationBounds.lean:52:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: KnotRemanence/ChordApproximationBounds.lean:53:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [6029/6263] Ran SmoothChordPull:irArts
+warning: SmoothChordPull.lean: imports `Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6031/6263] Built KnotRemanence.AmbientPolygonMotion (1.9s)
+warning: KnotRemanence/AmbientPolygonMotion.lean:17:0: automatically included section variable(s) unused in theorem `KnotRemanence.CyclicPolygon.realization_vertex_weights`:
+  [TopologicalSpace I]
+  [DiscreteTopology I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace I] [DiscreteTopology I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6032/6263] Built KnotRemanence.DescendingLiftIsotopy (1.7s)
+warning: KnotRemanence/DescendingLiftIsotopy.lean:128:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [6033/6263] Built KnotRemanence.AxialGauss (1.4s)
+⚠ [6035/6279] Built KnotRemanence.PolygonCrossing (2.4s)
+warning: KnotRemanence/PolygonCrossing.lean:116:5: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: KnotRemanence/PolygonCrossing.lean:152:0: automatically included section variable(s) unused in theorem `KnotRemanence.range_edge_indices`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6039/6279] Built KnotRemanence.UniformChordInterpolation (1.8s)
+warning: KnotRemanence/UniformChordInterpolation.lean:53:0: automatically included section variable(s) unused in theorem `KnotRemanence.grid_norm_sub_bound`:
+  [NormedSpace ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: KnotRemanence/UniformChordInterpolation.lean:166:0: automatically included section variable(s) unused in theorem `KnotRemanence.periodic_error_bound`:
+  [NormedSpace ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [6040/6279] Built KnotRemanence.AmbientMotionGluing (1.6s)
+✔ [6041/6279] Built KnotRemanence.SmoothCrossingResolution (1.6s)
+⚠ [6042/6279] Built KnotRemanence.DescendingNoChords (1.4s)
+warning: KnotRemanence/DescendingNoChords.lean:107:11: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: KnotRemanence/DescendingNoChords.lean:107:13: Variable name `y` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _y
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6043/6279] Built KnotRemanence.LongCutInversion (1.9s)
+✔ [6044/6279] Built KnotRemanence.DescendingPlanarCore (1.4s)
+✔ [6045/6279] Built KnotRemanence.DescendingLayerIsotopy (1.5s)
+⚠ [6047/6279] Built KnotRemanence.AxialStability (1.3s)
+warning: KnotRemanence/AxialStability.lean:60:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [6049/6279] Built KnotRemanence.AxialTripleAvoidance (1.8s)
+warning: KnotRemanence/AxialTripleAvoidance.lean:120:28: This simp argument is unused:
+  Pi.add_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [scalarTriple, Pi.sub_apply, Pi.smul_apply, smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [6057/6279] Built KnotRemanence.NumberedPolygons (1.3s)
+warning: KnotRemanence/NumberedPolygons.lean:68:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [6058/6279] Built KnotRemanence.PolygonEvent (1.9s)
+✔ [6059/6279] Built KnotRemanence.SignedHeightIsotopy (1.4s)
+✔ [6060/6279] Built KnotRemanence.LongCutClock (1.6s)
+✔ [6061/6279] Built KnotRemanence.LongCutSigns (1.5s)
+✔ [6062/6279] Built KnotRemanence.LongCutSphere (1.0s)
+⚠ [6063/6279] Built KnotRemanence.DescendingParameters (1.3s)
+warning: KnotRemanence/DescendingParameters.lean:120:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [6064/6279] Built KnotRemanence.DescendingLayeredForms (1.4s)
+✔ [6066/6281] Built KnotRemanence.AxialCandidateDiagrams (1.5s)
+⚠ [6075/6281] Built KnotRemanence.GenericGaussAxis (1.5s)
+warning: KnotRemanence/GenericGaussAxis.lean:37:24: This simp argument is unused:
+  cross_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: KnotRemanence/GenericGaussAxis.lean:37:37: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: KnotRemanence/GenericGaussAxis.lean:37:41: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: KnotRemanence/GenericGaussAxis.lean:37:41: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [6076/6281] Built KnotRemanence.InscribedApproximation (2.6s)
+warning: KnotRemanence/InscribedApproximation.lean:28:21: This simp argument is unused:
+  Fin.val_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Fin.val_add, Nat.add_mod_mod]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: KnotRemanence/InscribedApproximation.lean:205:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: KnotRemanence/InscribedApproximation.lean:212:4: Unused tactic linter: `change IsOpen {u : Fin n → ℝ | ∀ i, ‖γ (u i) - γ (mesh i)‖ < ε}` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [6077/6281] Built KnotRemanence.PolygonEdgeSubdivision (1.4s)
+warning: KnotRemanence/PolygonEdgeSubdivision.lean:27:8: This simp argument is unused:
+  finRotate_last
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [6078/6281] Built KnotRemanence.OrderedDeletionWitnesses (1.4s)
+warning: KnotRemanence/OrderedDeletionWitnesses.lean:17:77: This simp argument is unused:
+  IndependentDeletion.Retained
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [IndependentDeletion.vertices]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: KnotRemanence/OrderedDeletionWitnesses.lean:74:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: KnotRemanence/OrderedDeletionWitnesses.lean:79:15: This simp argument is unused:
+  Fin.val_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.mod_eq_of_lt (show 1 < (D.vertices x).card by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [6079/6281] Built KnotRemanence.CrossingIsolation (1.6s)
+warning: KnotRemanence/CrossingIsolation.lean:13:0: automatically included section variable(s) unused in theorem `KnotRemanence.CyclicPolygon.adjacent_intersection_of_independent_triples`:
+  [TopologicalSpace I]
+  [DiscreteTopology I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace I] [DiscreteTopology I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [6080/6281] Built KnotRemanence.DeletionCrossing (1.5s)
+⚠ [6082/6281] Built KnotRemanence.SmoothResolutionFamily (1.5s)
+warning: KnotRemanence/SmoothResolutionFamily.lean:66:0: automatically included section variable(s) unused in theorem `KnotRemanence.resolutionFaceAmplitude_selected`:
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: KnotRemanence/SmoothResolutionFamily.lean:70:0: automatically included section variable(s) unused in theorem `KnotRemanence.resolutionFaceAmplitude_fixed`:
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: KnotRemanence/SmoothResolutionFamily.lean:98:0: automatically included section variable(s) unused in theorem `KnotRemanence.resolutionFaceAmplitude_nested`:
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [6089/6289] Built KnotRemanence.DescendingCoreComparison (1.3s)
+✔ [6091/6289] Built KnotRemanence.LongCutSphereRotation (1.6s)
+⚠ [6095/6289] Built KnotRemanence.GaussAxisPairGeometry (1.3s)
+warning: KnotRemanence/GaussAxisPairGeometry.lean:94:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [6096/6289] Built KnotRemanence.DescendingAlignedShadows (1.4s)
+warning: KnotRemanence/DescendingAlignedShadows.lean:41:40: `continuousOn_iff_continuous_restrict` has been deprecated: Use `continuousOn_iff_continuous_domRestrict` instead
+
+Hint: Replace the deprecated name:
+  continuousOn_iff_continuous_r̵d̲o̲m̲R̲estrict
+warning: KnotRemanence/DescendingAlignedShadows.lean:180:15: This simp argument is unused:
+  hj
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Bool.false_eq_true, ite_false, hm _ (hO j hj false), hm _ (hO j hj true)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: KnotRemanence/DescendingAlignedShadows.lean:182:15: This simp argument is unused:
+  hj
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ite_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [6097/6289] Built KnotRemanence.ArbitraryProtectedSelection (1.6s)
+warning: KnotRemanence/ArbitraryProtectedSelection.lean:19:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: KnotRemanence/ArbitraryProtectedSelection.lean:29:46: This simp argument is unused:
+  Fin.val_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.mod_eq_of_lt (show 1 < n by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: KnotRemanence/ArbitraryProtectedSelection.lean:37:48: This simp argument is unused:
+  Fin.val_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.mod_eq_of_lt (show 1 < n by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: KnotRemanence/ArbitraryProtectedSelection.lean:53:24: This simp argument is unused:
+  Fin.val_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Fin.val_add, hab]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [6098/6289] Built KnotRemanence.ClosingEdgePadding (2.7s)
+⚠ [6099/6323] Built KnotRemanence.CircleCrossing (1.5s)
+warning: KnotRemanence/CircleCrossing.lean:93:0: automatically included section variable(s) unused in theorem `KnotRemanence.PolygonCrossingEvent.oriented_resolution_sign`:
+  [TopologicalSpace I]
+  [DiscreteTopology I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace I] [DiscreteTopology I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [6108/6323] Built KnotRemanence.LongCutAmbient (1.7s)
+⚠ [6109/6323] Built KnotRemanence.PolygonProjectionVisits (1.5s)
+warning: KnotRemanence/PolygonProjectionVisits.lean:40:0: automatically included section variable(s) unused in theorem `KnotRemanence.CyclicPolygon.regularProjection_of_gaussAxis`:
+  [TopologicalSpace I]
+  [DiscreteTopology I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace I] [DiscreteTopology I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: KnotRemanence/PolygonProjectionVisits.lean:49:0: automatically included section variable(s) unused in theorem `KnotRemanence.CyclicPolygon.RegularAxialProjection.vertex_off_other_line`:
+  [TopologicalSpace I]
+  [DiscreteTopology I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace I] [DiscreteTopology I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: KnotRemanence/PolygonProjectionVisits.lean:76:0: automatically included section variable(s) unused in theorem `KnotRemanence.CyclicPolygon.projected_adjacent_parameters`:
+  [TopologicalSpace I]
+  [DiscreteTopology I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace I] [DiscreteTopology I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6112/6327] Built KnotRemanence.DescendingStripAlignment (1.8s)
+warning: KnotRemanence/DescendingStripAlignment.lean:43:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [6119/6331] Built TranslationClocks (2.1s)
+warning: TranslationClocks.lean:73:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+info: TranslationClocks.lean:94:0: 'KnotRemanence.finite_translation_clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6120/6331] Built KnotRemanence.LongCutCurve (1.7s)
+✔ [6121/6331] Built KnotRemanence.LongCutCompactIsotopy (1.4s)
+⚠ [6122/6331] Built KnotRemanence.GaussAxisTripleGeometry (8.7s)
+warning: KnotRemanence/GaussAxisTripleGeometry.lean:37:24: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6126/6331] Built SmoothDiagramCorner (2.3s)
+warning: SmoothDiagramCorner.lean: imports `Mathlib.Analysis.SpecialFunctions.SmoothTransition` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6127/6331] Ran SmoothDiagramCorner:irArts
+warning: SmoothDiagramCorner.lean: imports `Mathlib.Analysis.SpecialFunctions.SmoothTransition` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6131/6337] Built KnotRemanence.DescendingGraphAlignment (1.4s)
+warning: KnotRemanence/DescendingGraphAlignment.lean:56:19: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+✔ [6132/6337] Built KnotRemanence.LongCutGauss (1.5s)
+✔ [6135/6337] Built KnotRemanence.ResolutionClosure (1.4s)
+⚠ [6139/6337] Built KnotRemanence.NumberedDeletionGauss (1.4s)
+warning: KnotRemanence/NumberedDeletionGauss.lean:75:19: Variable name `e` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _e
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: KnotRemanence/NumberedDeletionGauss.lean:76:20: Variable name `e` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _e
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: KnotRemanence/NumberedDeletionGauss.lean:116:56: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: KnotRemanence/NumberedDeletionGauss.lean:116:65: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: KnotRemanence/NumberedDeletionGauss.lean:116:56: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: KnotRemanence/NumberedDeletionGauss.lean:116:65: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: KnotRemanence/NumberedDeletionGauss.lean:116:56: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: KnotRemanence/NumberedDeletionGauss.lean:116:65: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: KnotRemanence/NumberedDeletionGauss.lean:116:56: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: KnotRemanence/NumberedDeletionGauss.lean:116:65: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+⚠ [6141/6337] Built KnotRemanence.DescendingGraphOrder (1.4s)
+warning: KnotRemanence/DescendingGraphOrder.lean:22:19: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+✔ [6145/6337] Built KnotRemanence.PolygonGaussEvent (1.5s)
+✔ [6146/6337] Built KnotRemanence.LongCutChoice (2.8s)
+✔ [6147/6337] Built KnotRemanence.DescendingGraphComparison (1.3s)
+✔ [6151/6341] Built KnotRemanence.DescendingCrossingChart (1.4s)
+✔ [6153/6343] Built KnotRemanence.PolygonGaussSigns (1.6s)
+⚠ [6154/6343] Built SmoothCutClock (2.5s)
+warning: SmoothCutClock.lean: imports `Mathlib.Analysis.SpecialFunctions.SmoothTransition` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SmoothCutClock.lean: imports `Mathlib.Analysis.Calculus.Deriv.MeanValue` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6155/6343] Built KnotRemanence.LongCutClosure (1.4s)
+info: KnotRemanence/LongCutClosure.lean:26:6: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: KnotRemanence/LongCutClosure.lean:25:6: Unused tactic linter: `congr 1` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [6156/6343] Built KnotRemanence.DeletionGaussCompleteness (1.5s)
+⚠ [6160/6343] Ran SmoothCutClock:irArts
+warning: SmoothCutClock.lean: imports `Mathlib.Analysis.SpecialFunctions.SmoothTransition` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SmoothCutClock.lean: imports `Mathlib.Analysis.Calculus.Deriv.MeanValue` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [6161/6343] Built LiftPlanarMotion (1.7s)
+✔ [6162/6343] Built KnotRemanence.DescendingTransverseGerms (2.1s)
+✔ [6165/6349] Built KnotRemanence.LongCutFrame (1.6s)
+⚠ [6167/6357] Built CompactChartMotion (3.2s)
+warning: CompactChartMotion.lean: imports `Mathlib.Topology.OpenPartialHomeomorph.Constructions` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6168/6357] Ran CompactChartMotion:irArts
+warning: CompactChartMotion.lean: imports `Mathlib.Topology.OpenPartialHomeomorph.Constructions` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6169/6357] Built KnotRemanence.GeometricGaussCancellation (1.5s)
+warning: KnotRemanence/GeometricGaussCancellation.lean:30:9: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6171/6369] Built KnotRemanence.DescendingCrossingNeighborhoods (1.6s)
+warning: KnotRemanence/DescendingCrossingNeighborhoods.lean:39:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [6175/6369] Built KnotRemanence.AxialLongFrame (1.6s)
+warning: KnotRemanence/AxialLongFrame.lean:20:26: This simp argument is unused:
+  hij
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [coordinateShear, hij.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: KnotRemanence/AxialLongFrame.lean:66:82: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: KnotRemanence/AxialLongFrame.lean:66:86: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: KnotRemanence/AxialLongFrame.lean:66:86: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [6177/6369] Built KnotRemanence.OrderedGaussCompression (1.6s)
+warning: KnotRemanence/OrderedGaussCompression.lean:143:64: `Set.diff_subset` has been deprecated: Use `Set.sdiff_subset` instead
+
+Hint: Replace the deprecated name:
+  s̲diff_subset
+ℹ [6179/6369] Built MarkedPlaneAlignment (2.2s)
+info: MarkedPlaneAlignment.lean:170:0: 'KnotRemanence.MarkedPlane.align_marked_germs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MarkedPlaneAlignment.lean:171:0: 'KnotRemanence.MarkedPlane.align_paired_crossing_centers' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6181/6369] Built KnotRemanence.OrderedMotionValues (1.5s)
+✔ [6183/6369] Built KnotRemanence.AxialLongFrameGeometry (3.4s)
+ℹ [6185/6369] Built LocalizedPlaneGerms (2.1s)
+info: LocalizedPlaneGerms.lean:86:0: 'KnotRemanence.MarkedPlane.extend_small_germ' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6187/6371] Built KnotRemanence.OrderedSourceCompression (1.4s)
+✔ [6189/6371] Built KnotRemanence.PolygonLongCut (1.5s)
+✔ [6191/6371] Built KnotRemanence.AnalyticPolygonPadding (1.6s)
+✔ [6193/6373] Built KnotRemanence.RegularSliceLongCut (1.3s)
+✔ [6195/6373] Built KnotRemanence.AnalyticKnotRemanence (1.8s)
+⚠ [6197/6401] Built KnotRemanence.PolygonTraversalOrder (1.5s)
+warning: KnotRemanence/PolygonTraversalOrder.lean:16:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [6202/6401] Built KnotRemanence.PolygonLongCutData (1.5s)
+warning: KnotRemanence/PolygonLongCutData.lean:58:33: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6206/6401] Built KnotRemanence.OrderZeroBoundary (1.4s)
+⚠ [6207/6461] Built KnotRemanence.CutCollisionExhaustion (1.4s)
+warning: KnotRemanence/CutCollisionExhaustion.lean:34:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✔ [6219/6463] Built KnotRemanence.PolygonLongCutSigns (1.6s)
+✔ [6221/6463] Built KnotRemanence.DeletionCutOrder (1.3s)
+⚠ [6223/6471] Built SmoothSmallDisplacement (2.2s)
+warning: SmoothSmallDisplacement.lean: imports `Mathlib.Analysis.Normed.Ring.Units` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SmoothSmallDisplacement.lean: imports `Mathlib.Analysis.Calculus.ContDiff.Operations` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: SmoothSmallDisplacement.lean:53:0: 'KnotRemanence.MarkedPlane.smooth_ambient_displacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [6224/6471] Ran SmoothSmallDisplacement:irArts
+warning: SmoothSmallDisplacement.lean: imports `Mathlib.Analysis.Normed.Ring.Units` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SmoothSmallDisplacement.lean: imports `Mathlib.Analysis.Calculus.ContDiff.Operations` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [6225/6471] Built KnotRemanence.DeletionCutVisits (1.8s)
+✔ [6226/6471] Built PolygonCornerChart (2.2s)
+ℹ [6229/6479] Built SmoothPlaneOrientation (1.9s)
+info: SmoothPlaneOrientation.lean:66:0: 'KnotRemanence.MarkedPlane.smooth_supported_orientation' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [6231/6479] Built SmoothRelativeCutoff (2.3s)
+warning: SmoothRelativeCutoff.lean: imports `Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SmoothRelativeCutoff.lean: imports `Mathlib.Analysis.Calculus.ContDiff.RCLike` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: SmoothRelativeCutoff.lean:122:0: 'KnotRemanence.MarkedPlane.exists_smooth_cutoff_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6232/6479] Built KnotRemanence.PolygonResolutionRealization (1.7s)
+⚠ [6233/6479] Built SmoothAxisMotion (1.0s)
+warning: SmoothAxisMotion.lean: imports `Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SmoothAxisMotion.lean:51:75: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SmoothAxisMotion.lean:51:75: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: SmoothAxisMotion.lean:109:0: 'KnotRemanence.MarkedPlane.smooth_axis_motion' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6234/6479] Built PositiveEnds (1.8s)
+⚠ [6235/6479] Ran SmoothRelativeCutoff:irArts
+warning: SmoothRelativeCutoff.lean: imports `Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SmoothRelativeCutoff.lean: imports `Mathlib.Analysis.Calculus.ContDiff.RCLike` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6237/6479] Built SimultaneousPolygonRounding (2.6s)
+warning: SimultaneousPolygonRounding.lean:49:0: automatically included section variable(s) unused in theorem `KnotRemanence.PolygonRounding.edge_project`:
+  [TopologicalSpace I]
+  [DiscreteTopology I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace I] [DiscreteTopology I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SimultaneousPolygonRounding.lean:55:0: automatically included section variable(s) unused in theorem `KnotRemanence.PolygonRounding.corner_det`:
+  [TopologicalSpace I]
+  [DiscreteTopology I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace I] [DiscreteTopology I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SimultaneousPolygonRounding.lean:96:0: automatically included section variable(s) unused in theorem `KnotRemanence.PolygonRounding.foreign_closed`:
+  [TopologicalSpace I]
+  [DiscreteTopology I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace I] [DiscreteTopology I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SimultaneousPolygonRounding.lean:116:0: automatically included section variable(s) unused in theorem `KnotRemanence.PolygonRounding.cell_open`:
+  [TopologicalSpace I]
+  [DiscreteTopology I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace I] [DiscreteTopology I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SimultaneousPolygonRounding.lean:140:0: automatically included section variable(s) unused in theorem `KnotRemanence.PolygonRounding.bend_start`:
+  [TopologicalSpace I]
+  [DiscreteTopology I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace I] [DiscreteTopology I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SimultaneousPolygonRounding.lean:146:0: automatically included section variable(s) unused in theorem `KnotRemanence.PolygonRounding.bend_end`:
+  [TopologicalSpace I]
+  [DiscreteTopology I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace I] [DiscreteTopology I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6240/6479] Ran SmoothAxisMotion:irArts
+warning: SmoothAxisMotion.lean: imports `Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [6241/6479] Built SmoothChartTransplant (1.6s)
+info: SmoothChartTransplant.lean:43:0: 'KnotRemanence.MarkedPlane.smooth_transplant' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6242/6489] Built KnotRemanence.LongDiagramRemanence (1.4s)
+ℹ [6245/6489] Built FinitePlaneGerms (1.8s)
+info: FinitePlaneGerms.lean:108:0: 'KnotRemanence.MarkedPlane.simultaneous_fixed_germs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FinitePlaneGerms.lean:109:0: 'KnotRemanence.MarkedPlane.extend_from_linear_germ' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6246/6491] Built KnotRemanence (1.2s)
+✔ [6248/6501] Built PeriodicRoundedShadow (4.1s)
+✔ [6251/6501] Built OneHoleDefinitions (1.4s)
+⚠ [6252/6501] Built OrientedRemanenceCore (6.4s)
+warning: OrientedRemanenceCore.lean: imports `Mathlib.Analysis.Analytic.Order` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OrientedRemanenceCore.lean: imports `Mathlib.Analysis.SpecialFunctions.Complex.Log` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OrientedRemanenceCore.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Angle` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OrientedRemanenceCore.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OrientedRemanenceCore.lean:103:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: OrientedRemanenceCore.lean:110:4: Unused tactic linter: `change IsOpen {u : Fin n → ℝ | ∀ i, ‖γ (u i) - γ (mesh i)‖ < ε}` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: OrientedRemanenceCore.lean:189:5: Variable name `hrot` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hrot
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: OrientedRemanenceCore.lean:210:41: Variable name `hrot` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hrot
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: OrientedRemanenceCore.lean:281:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: OrientedRemanenceCore.lean:581:6: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [zsmul_eq_mul, AddCircle.coe_period]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: OrientedRemanenceCore.lean:582:15: This simp argument is unused:
+  AddCircle.coe_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [lift, hz]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: OrientedRemanenceCore.lean:575:4: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: OrientedRemanenceCore.lean:575:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: OrientedRemanenceCore.lean:596:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: OrientedRemanenceCore.lean:608:4: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: OrientedRemanenceCore.lean:608:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: OrientedRemanenceCore.lean:661:40: This simp argument is unused:
+  Fin.val_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [finRotate_apply, Fin.val_add, Fin.ext_iff, i, Nat.mod_eq_of_lt (by omega : j + 1 < k + 1),
+    Nat.mod_eq_of_lt (by omega : j + 1 < k + 2), Nat.mod_eq_of_lt (by omega : 1 < k + 1),
+    Nat.mod_eq_of_lt (by omega : 1 < k + 2)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: OrientedRemanenceCore.lean:661:53: This simp argument is unused:
+  Fin.ext_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [finRotate_apply, Fin.val_add, Fin.val_one, i, Nat.mod_eq_of_lt (by omega : j + 1 < k + 1),
+    Nat.mod_eq_of_lt (by omega : j + 1 < k + 2), Nat.mod_eq_of_lt (by omega : 1 < k + 1),
+    Nat.mod_eq_of_lt (by omega : 1 < k + 2)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: OrientedRemanenceCore.lean:675:30: This simp argument is unused:
+  Fin.val_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [finRotate_apply, Fin.val_one, Nat.mod_eq_of_lt (by omega : k + 1 < k + 2),
+    Nat.mod_eq_of_lt (by omega : 1 < k + 2)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: OrientedRemanenceCore.lean:675:42: This simp argument is unused:
+  Fin.val_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [finRotate_apply, Fin.val_add, Nat.mod_eq_of_lt (by omega : k + 1 < k + 2),
+    Nat.mod_eq_of_lt (by omega : 1 < k + 2)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: OrientedRemanenceCore.lean:675:54: This simp argument is unused:
+  Nat.mod_eq_of_lt (by omega : k + 1 < k + 2)
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [finRotate_apply, Fin.val_add, Fin.val_one, Nat.mod_eq_of_lt (by omega : 1 < k + 2)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: OrientedRemanenceCore.lean:676:10: This simp argument is unused:
+  Nat.mod_eq_of_lt (by omega : 1 < k + 2)
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [finRotate_apply, Fin.val_add, Fin.val_one, Nat.mod_eq_of_lt (by omega : k + 1 < k + 2)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: OrientedRemanenceCore.lean:1051:48: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: OrientedRemanenceCore.lean:1055:28: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: OrientedRemanenceCore.lean:1090:72: This simp argument is unused:
+  Complex.real_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [side, Complex.mul_im]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: OrientedRemanenceCore.lean:1090:90: This simp argument is unused:
+  Complex.mul_im
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [side, Complex.real_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: OrientedRemanenceCore.lean:1117:40: This simp argument is unused:
+  ← mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [f, inv, nonzero]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: OrientedRemanenceCore.lean:1118:41: This simp argument is unused:
+  ← mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [f, inv, nonzero]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: OrientedRemanenceCore.lean:1127:78: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [f, g, Complex.exp_log (nz 0), nz, div_eq_mul_inv, mul_comm, mul_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: OrientedRemanenceCore.lean:1152:23: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: OrientedRemanenceCore.lean:1187:2: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp at hh
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: OrientedRemanenceCore.lean:1212:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: OrientedRemanenceCore.lean:1270:80: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: OrientedRemanenceCore.lean:1270:80: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [6253/6501] Ran OrientedRemanenceCore:irArts
+warning: OrientedRemanenceCore.lean: imports `Mathlib.Analysis.Analytic.Order` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OrientedRemanenceCore.lean: imports `Mathlib.Analysis.SpecialFunctions.Complex.Log` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OrientedRemanenceCore.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Angle` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OrientedRemanenceCore.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [6255/6501] Built RealizedEncoding (9.2s)
+info: RealizedEncoding.lean:79:0: 'KnotRemanence.GPVPositionedWord.Weight.encodes_realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [6257/6501] Built SpatialRoundedPolygon (3.0s)
+warning: SpatialRoundedPolygon.lean:20:0: automatically included section variable(s) unused in theorem `KnotRemanence.PolygonRounding.affineZ_smooth`:
+  [TopologicalSpace I]
+  [DiscreteTopology I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace I] [DiscreteTopology I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [6258/6515] Built ClosedDiagramFaces (2.5s)
+ℹ [6259/6515] Built DetectionEndpoints (2.1s)
+info: DetectionEndpoints.lean:81:0: 'KnotRemanence.Oriented.EndpointAudit.polygon_eq_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetectionEndpoints.lean:82:0: 'KnotRemanence.Oriented.EndpointAudit.polygon_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetectionEndpoints.lean:83:0: 'KnotRemanence.Oriented.EndpointAudit.exact_count_of_detection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [6262/6515] Built BridgeClock (2.4s)
+warning: BridgeClock.lean:11:72: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: BridgeClock.lean:15:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+info: BridgeClock.lean:125:0: 'KnotRemanence.Oriented.DegreeOne.positive_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BridgeClock.lean:126:0: 'KnotRemanence.Oriented.DegreeOne.bridge_clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6265/6515] Built CrossingInput (1.8s)
+info: CrossingInput.lean:105:0: 'KnotRemanence.Oriented.EndpointAudit.altSum_flip_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CrossingInput.lean:106:0: 'KnotRemanence.Oriented.EndpointAudit.resolution_same_as_diagram' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CrossingInput.lean:107:0: 'KnotRemanence.Oriented.EndpointAudit.order_iff_diagram_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [6267/6515] Built DeletionPolygonRounding (1.0s)
+info: DeletionPolygonRounding.lean:87:0: 'KnotRemanence.PolygonRounding.round_space' depends on axioms: [propext, choice, Quot.sound]
+info: DeletionPolygonRounding.lean:88:0: 'KnotRemanence.PolygonRounding.round_at_cut' depends on axioms: [propext, choice, Quot.sound]
+info: DeletionPolygonRounding.lean:89:0: 'KnotRemanence.PolygonRounding.regular_deletion_rounding' depends on axioms: [propext, choice, Quot.sound]
+✔ [6268/6521] Built OrientedBackwardValue (1.5s)
+ℹ [6271/6521] Built OrientedCut (2.1s)
+info: OrientedCut.lean:58:0: 'KnotRemanence.Oriented.Progress.polygon_cut_closes' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6274/6534] Built FixedShadowBackward (1.8s)
+✔ [6276/6534] Built RoundedFlatCut (2.7s)
+✔ [6277/6534] Built ClosedVisitModel (1.9s)
+✔ [6278/6534] Built AnnularChart (2.1s)
+ℹ [6279/6534] Built DeletionClocks (1.8s)
+info: DeletionClocks.lean:79:0: 'KnotRemanence.Oriented.Progress.periodic_rebase' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [6280/6534] Built ClosureComparison (2.0s)
+warning: ClosureComparison.lean: imports `Mathlib.Topology.Order.MonotoneContinuity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ClosureComparison.lean:9:42: Variable name `s` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _s
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ClosureComparison.lean:15:13: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ClosureComparison.lean:22:15: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ClosureComparison.lean:22:33: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ClosureComparison.lean:24:15: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ClosureComparison.lean:24:33: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ClosureComparison.lean:27:15: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ClosureComparison.lean:27:33: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ClosureComparison.lean:30:15: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ClosureComparison.lean:30:33: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ClosureComparison.lean:37:27: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+info: ClosureComparison.lean:94:0: 'KnotRemanence.Oriented.Progress.ClosureComparison.matching_clock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ClosureComparison.lean:95:0: 'KnotRemanence.Oriented.Progress.ClosureComparison.compatible_compactified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [6281/6534] Ran ClosureComparison:irArts
+warning: ClosureComparison.lean: imports `Mathlib.Topology.Order.MonotoneContinuity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [6286/6534] Built NamedResolutionValue (1.7s)
+✔ [6287/6534] Built SmoothLongOpening (3.5s)
+ℹ [6288/6534] Built OrientedPolygonFormula (1.8s)
+info: OrientedPolygonFormula.lean:82:0: 'KnotRemanence.Oriented.Progress.deletion_cut_closes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OrientedPolygonFormula.lean:83:0: 'KnotRemanence.Oriented.Progress.on_deletion_polygons' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6291/6534] Built LongResolutionClosure (4.6s)
+info: LongResolutionClosure.lean:284:0: 'KnotRemanence.Oriented.Annular.LongCube.closed_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongResolutionClosure.lean:285:0: 'KnotRemanence.Oriented.Annular.LongCube.close_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongResolutionClosure.lean:286:0: 'KnotRemanence.Oriented.Annular.long_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6294/6534] Built PuncturedIsotopy (1.7s)
+info: PuncturedIsotopy.lean:54:0: 'KnotRemanence.Oriented.Progress.ClosureComparison.restrictFinite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [6295/6534] Built PullCornerHeights (1.0s)
+⚠ [6296/6534] Built FiniteBatch (1.8s)
+warning: FiniteBatch.lean: imports `Mathlib.RingTheory.Noetherian.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FiniteBatch.lean: imports `Mathlib.LinearAlgebra.StdBasis` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FiniteBatch.lean: imports `Mathlib.Algebra.Module.Submodule.EqLocus` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: FiniteBatch.lean:140:0: 'KnotRemanence.Oriented.Progress.finite_batch_iff_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FiniteBatch.lean:141:0: 'KnotRemanence.Oriented.Progress.manuscript_of_finite_batches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [6299/6534] Ran FiniteBatch:irArts
+warning: FiniteBatch.lean: imports `Mathlib.RingTheory.Noetherian.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FiniteBatch.lean: imports `Mathlib.LinearAlgebra.StdBasis` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FiniteBatch.lean: imports `Mathlib.Algebra.Module.Submodule.EqLocus` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [6300/6534] Built SmoothDeletionDiagram (2.5s)
+info: SmoothDeletionDiagram.lean:121:0: 'KnotRemanence.PolygonRounding.smooth_deletion_diagram' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SmoothDeletionDiagram.lean:122:0: 'KnotRemanence.PolygonRounding.smooth_opening_of_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SmoothDeletionDiagram.lean:123:0: 'KnotRemanence.PolygonRounding.smoothClock_speed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SmoothDeletionDiagram.lean:124:0: 'KnotRemanence.PolygonRounding.smoothClock_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6302/6534] Built LocalCrossingFamily (2.5s)
+info: LocalCrossingFamily.lean:107:0: 'KnotRemanence.Oriented.Annular.LongCube.local_resolutions' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [6303/6534] Built SpherePole (2.5s)
+warning: SpherePole.lean:61:29: This simp argument is unused:
+  mulQ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [coords, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val_two, Matrix.cons_val_three]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SpherePole.lean:61:42: This simp argument is unused:
+  Matrix.cons_val_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mulQ, coords, Matrix.cons_val_one, Matrix.cons_val_two, Matrix.cons_val_three]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SpherePole.lean:61:63: This simp argument is unused:
+  Matrix.cons_val_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mulQ, coords, Matrix.cons_val_zero, Matrix.cons_val_two, Matrix.cons_val_three]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SpherePole.lean:61:83: This simp argument is unused:
+  Matrix.cons_val_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mulQ, coords, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val_three]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SpherePole.lean:61:103: This simp argument is unused:
+  Matrix.cons_val_three
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mulQ, coords, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: SpherePole.lean:120:0: 'KnotRemanence.Oriented.Progress.ClosureComparison.euclidean_of_endpoint_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [6304/6534] Built GeometricPullValue (2.1s)
+✔ [6305/6534] Built RoundedClosedVisits (1.0s)
+ℹ [6309/6534] Built SmoothPolygonIntegration (1.0s)
+info: SmoothPolygonIntegration.lean:132:0: 'KnotRemanence.Oriented.Progress.SmoothClosesTo.original_clock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: SmoothPolygonIntegration.lean:133:0: 'KnotRemanence.Oriented.Progress.rounded_representative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SmoothPolygonIntegration.lean:134:0: 'KnotRemanence.Oriented.Progress.manuscript_with_rounded_deletions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [6312/6534] Built ExactCutTime (2.6s)
+warning: ExactCutTime.lean: imports `Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [6313/6534] Built RealizedLongCurve (1.8s)
+info: RealizedLongCurve.lean:114:0: 'KnotRemanence.Oriented.Annular.finite_type_on_realized_switches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: RealizedLongCurve.lean:115:0: 'KnotRemanence.Oriented.Annular.unmarked_of_realization' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6314/6534] Built OutsideMarkedPoint (1.7s)
+info: OutsideMarkedPoint.lean:84:0: 'KnotRemanence.Oriented.Progress.ExteriorLayers.aligned_with_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [6315/6534] Built SingularPullChart (2.3s)
+✔ [6317/6534] Built ChosenPull (1.0s)
+⚠ [6321/6534] Ran ExactCutTime:irArts
+warning: ExactCutTime.lean: imports `Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [6322/6534] Built SmoothPolygonEndpoint (1.8s)
+info: SmoothPolygonEndpoint.lean:52:0: 'KnotRemanence.Oriented.Progress.representative_of_cut_rounding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: SmoothPolygonEndpoint.lean:53:0: 'KnotRemanence.Oriented.Progress.manuscript_of_smooth_polygon_batches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [6323/6534] Built RoundedDeletionType (2.1s)
+info: RoundedDeletionType.lean:91:0: 'KnotRemanence.Oriented.Progress.rounded_deletion_type' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6324/6534] Built CollaredHalfPlane (1.8s)
+info: CollaredHalfPlane.lean:70:0: 'KnotRemanence.Oriented.Progress.ExteriorLayers.collared_with_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [6325/6534] Built DiskExteriorChart (1.0s)
+warning: DiskExteriorChart.lean:71:15: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DiskExteriorChart.lean:71:15: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: DiskExteriorChart.lean:98:0: 'KnotRemanence.Oriented.Progress.ExteriorLayers.diskMotion_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: DiskExteriorChart.lean:99:0: 'KnotRemanence.Oriented.Progress.ExteriorLayers.diskMotion_infty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [6330/6534] Built RealizedSignedShadow (2.1s)
+✔ [6331/6534] Built TailClockMotion (2.0s)
+ℹ [6332/6534] Built UniformWeights (1.8s)
+info: UniformWeights.lean:107:0: 'KnotRemanence.Oriented.Progress.manuscript_of_local_geometry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: UniformWeights.lean:108:0: 'KnotRemanence.GPVPositionedWord.Weight.smooth_uniform_weights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [6336/6534] Built ClosedDeletionModels (1.7s)
+info: ClosedDeletionModels.lean:18:0: 'KnotRemanence.Oriented.PullValue.closed_deletion_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6338/6534] Built ExteriorDiskComparison (1.8s)
+info: ExteriorDiskComparison.lean:92:0: 'KnotRemanence.Oriented.Progress.ExteriorLayers.compare_on_compact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [6339/6534] Built ChunkSeven (1.7s)
+✔ [6340/6534] Built ChosenArc (3.0s)
+⚠ [6341/6534] Built SmoothVisitClock (2.0s)
+warning: SmoothVisitClock.lean: imports `Mathlib.Analysis.SpecialFunctions.SmoothTransition` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: SmoothVisitClock.lean:164:0: 'KnotRemanence.Oriented.PullValue.SmoothVisitClock.finite_smooth_visit_clock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [6344/6534] Built ExactSmoothRepresentative (1.9s)
+info: ExactSmoothRepresentative.lean:136:0: 'KnotRemanence.Oriented.Progress.smooth_representative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExactSmoothRepresentative.lean:137:0: 'KnotRemanence.Oriented.Progress.manuscript_after_c2' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [6347/6534] Ran SmoothVisitClock:irArts
+warning: SmoothVisitClock.lean: imports `Mathlib.Analysis.SpecialFunctions.SmoothTransition` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [6348/6534] Built LocalValueLaws (2.0s)
+info: LocalValueLaws.lean:91:0: 'KnotRemanence.GPVPositionedWord.Weight.geometry_of_local_laws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [6349/6534] Built ExteriorClosedCurves (1.9s)
+info: ExteriorClosedCurves.lean:82:0: 'KnotRemanence.Oriented.Progress.ExteriorLayers.compare_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [6350/6534] Built IntrinsicChildren (2.1s)
+⚠ [6354/6534] Built EndpointStrip (2.6s)
+warning: EndpointStrip.lean: imports `Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: EndpointStrip.lean: imports `Mathlib.Topology.IsLocalHomeomorph` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: EndpointStrip.lean: imports `Mathlib.Analysis.Calculus.ContDiff.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6355/6534] Ran EndpointStrip:irArts
+warning: EndpointStrip.lean: imports `Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: EndpointStrip.lean: imports `Mathlib.Topology.IsLocalHomeomorph` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: EndpointStrip.lean: imports `Mathlib.Analysis.Calculus.ContDiff.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [6356/6534] Built Chunk8Endpoint (1.8s)
+info: Chunk8Endpoint.lean:48:0: 'KnotRemanence.Oriented.Progress.polygon_formula_of_local_laws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Chunk8Endpoint.lean:49:0: 'KnotRemanence.Oriented.Progress.manuscript_after_chunk8' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6357/6534] Built PeriodicSmoothClock (4.2s)
+info: PeriodicSmoothClock.lean:59:0: 'KnotRemanence.Oriented.PullValue.SmoothVisitClock.periodize' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6358/6534] Built DiskAlignedAfter (1.7s)
+info: DiskAlignedAfter.lean:29:0: 'KnotRemanence.Oriented.Progress.ExteriorLayers.compare_after_motion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [6359/6534] Built ResolvedExteriorHeights (1.5s)
+warning: ResolvedExteriorHeights.lean:37:37: `continuousOn_iff_continuous_restrict` has been deprecated: Use `continuousOn_iff_continuous_domRestrict` instead
+
+Hint: Replace the deprecated name:
+  continuousOn_iff_continuous_r̵d̲o̲m̲R̲estrict
+info: ResolvedExteriorHeights.lean:88:0: 'KnotRemanence.Oriented.Progress.ExteriorLayers.periodic_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ResolvedExteriorHeights.lean:89:0: 'KnotRemanence.Oriented.Progress.ExteriorLayers.compare_corners' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [6362/6534] Built PhysicalReduction (1.7s)
+✔ [6366/6534] Built StripNeighborhood (1.9s)
+ℹ [6367/6534] Built CenteredWeights (1.6s)
+info: CenteredWeights.lean:65:0: 'KnotRemanence.Oriented.Progress.centered_smooth_diagrams' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CenteredWeights.lean:66:0: 'KnotRemanence.Oriented.Progress.centered_deletion_diagrams' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CenteredWeights.lean:67:0: 'KnotRemanence.Oriented.Progress.manuscript_of_centered_moves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [6370/6534] Built ReclockedExteriorCorners (1.9s)
+info: ReclockedExteriorCorners.lean:80:0: 'KnotRemanence.Oriented.Progress.ExteriorLayers.compare_reclocked_after_motion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ReclockedExteriorCorners.lean:81:0: 'KnotRemanence.Oriented.Progress.ExteriorLayers.compare_reclocked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [6371/6534] Built ConvexChartExtension (2.2s)
+warning: ConvexChartExtension.lean: imports `Mathlib.Analysis.Convex.GaugeRescale` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ConvexChartExtension.lean: imports `Mathlib.Topology.MetricSpace.Thickening` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ConvexChartExtension.lean:12:68: Variable name `hp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6373/6534] Ran ConvexChartExtension:irArts
+warning: ConvexChartExtension.lean: imports `Mathlib.Analysis.Convex.GaugeRescale` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ConvexChartExtension.lean: imports `Mathlib.Topology.MetricSpace.Thickening` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [6374/6534] Built ActualStrip (1.9s)
+✔ [6376/6534] Built GlobalDrawingValue (1.7s)
+⚠ [6377/6534] Built CappedArc (2.5s)
+warning: CappedArc.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CappedArc.lean:65:34: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6378/6534] Built PositivePlaneFactors (3.0s)
+warning: PositivePlaneFactors.lean:16:21: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PositivePlaneFactors.lean:16:25: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PositivePlaneFactors.lean:16:25: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: PositivePlaneFactors.lean:87:24: `ext` did not consume the patterns `x` and `k`
+
+Note: This linter can be disabled with `set_option linter.unusedRCasesPattern false`
+warning: PositivePlaneFactors.lean:87:24: `ext` did not consume the patterns `x` and `k`
+
+Note: This linter can be disabled with `set_option linter.unusedRCasesPattern false`
+warning: PositivePlaneFactors.lean:89:35: `ext` did not consume the patterns `v`
+
+Note: This linter can be disabled with `set_option linter.unusedRCasesPattern false`
+warning: PositivePlaneFactors.lean:88:25: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PositivePlaneFactors.lean:88:43: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PositivePlaneFactors.lean:88:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: PositivePlaneFactors.lean:88:43: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: PositivePlaneFactors.lean:123:8: `ext` did not consume the patterns `v`
+
+Note: This linter can be disabled with `set_option linter.unusedRCasesPattern false`
+info: PositivePlaneFactors.lean:128:0: 'KnotRemanence.MarkedPlane.positive_plane_induction' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [6380/6534] Ran CappedArc:irArts
+warning: CappedArc.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [6381/6534] Built LeafStripShrink (2.7s)
+info: LeafStripShrink.lean:132:0: 'KnotRemanence.MarkedPlane.shrink_in_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [6384/6534] Built IsolatedStrip (4.6s)
+warning: IsolatedStrip.lean: imports `Mathlib.Topology.MetricSpace.Thickening` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [6385/6534] Built ClosedDrawingAdapter (2.5s)
+info: ClosedDrawingAdapter.lean:150:0: 'KnotRemanence.Oriented.PullValue.closed_model_drawing' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6386/6534] Built ManuscriptFromDrawings (1.6s)
+info: ManuscriptFromDrawings.lean:41:0: 'KnotRemanence.Oriented.PullValue.drawingValue_backward' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ManuscriptFromDrawings.lean:42:0: 'KnotRemanence.Oriented.PullValue.drawingValue_pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ManuscriptFromDrawings.lean:43:0: 'KnotRemanence.Oriented.PullValue.polygon_weights_of_drawings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ManuscriptFromDrawings.lean:44:0: 'KnotRemanence.Oriented.PullValue.manuscript_of_drawings' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6387/6534] Built CornerRelabeling (1.7s)
+ℹ [6388/6534] Built BareChordVisits (1.7s)
+info: BareChordVisits.lean:29:0: 'KnotRemanence.Oriented.PullValue.bare_chord_visits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6389/6534] Built GlobalCrossingNeighborhoods (1.9s)
+info: GlobalCrossingNeighborhoods.lean:80:0: 'KnotRemanence.MarkedPlane.extend_finite_positive_germs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GlobalCrossingNeighborhoods.lean:81:0: 'KnotRemanence.MarkedPlane.match_crossing_branches_globally' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6392/6534] Built RegularArcDisk (4.8s)
+info: RegularArcDisk.lean:85:0: 'KnotRemanence.MarkedPlane.regular_arc_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [6394/6534] Ran IsolatedStrip:irArts
+warning: IsolatedStrip.lean: imports `Mathlib.Topology.MetricSpace.Thickening` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [6397/6534] Built RelativePlaneGerms (2.6s)
+info: RelativePlaneGerms.lean:197:0: 'KnotRemanence.MarkedPlane.relative_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RelativePlaneGerms.lean:198:0: 'KnotRemanence.MarkedPlane.repair_transverse_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6400/6534] Built SmoothLeafComparison (1.9s)
+info: SmoothLeafComparison.lean:77:0: 'KnotRemanence.MarkedPlane.align_smooth_leaf_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [6401/6534] Built PullProfile (3.5s)
+warning: PullProfile.lean: imports `Mathlib.Analysis.SpecialFunctions.Sigmoid` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [6402/6534] Built ActualDeletionFormula (1.6s)
+info: ActualDeletionFormula.lean:85:0: 'KnotRemanence.Oriented.PullValue.deletion_drawings' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ActualDeletionFormula.lean:86:0: 'KnotRemanence.Oriented.PullValue.actual_polygon_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ActualDeletionFormula.lean:87:0: 'KnotRemanence.Oriented.PullValue.manuscript_of_resolution_geometry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [6403/6534] Built TerminalVisitIntervals (1.9s)
+ℹ [6404/6534] Built DrawingCrossingGerms (2.0s)
+info: DrawingCrossingGerms.lean:95:0: 'KnotRemanence.Oriented.PullValue.Drawing.align_chord_germs' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [6407/6534] Ran PullProfile:irArts
+warning: PullProfile.lean: imports `Mathlib.Analysis.SpecialFunctions.Sigmoid` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [6409/6534] Built SmoothPlaneGermExtension (1.9s)
+info: SmoothPlaneGermExtension.lean:105:0: 'KnotRemanence.MarkedPlane.smooth_positive_germ' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SmoothPlaneGermExtension.lean:106:0: 'KnotRemanence.MarkedPlane.smooth_axis_germ' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6412/6534] Built ProtectedEdgeRepair (2.2s)
+info: ProtectedEdgeRepair.lean:59:0: 'KnotRemanence.MarkedPlane.repair_in_edge_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6413/6534] Built PulledCrossings (1.6s)
+ℹ [6414/6534] Built DiffeomorphicLeafComparison (2.2s)
+info: DiffeomorphicLeafComparison.lean:122:0: 'KnotRemanence.MarkedPlane.align_leaf_with_tip' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DiffeomorphicLeafComparison.lean:123:0: 'KnotRemanence.MarkedPlane.align_leaf_by_diffeomorphism' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6415/6534] Built ActualTerminalTree (1.8s)
+✔ [6420/6534] Built PlacedStripMotion (1.8s)
+ℹ [6421/6534] Built SmoothTransverseGerms (4.2s)
+info: SmoothTransverseGerms.lean:165:0: 'KnotRemanence.MarkedPlane.smooth_root_branches' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SmoothTransverseGerms.lean:166:0: 'KnotRemanence.MarkedPlane.smooth_transverse_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SmoothTransverseGerms.lean:167:0: 'KnotRemanence.MarkedPlane.smooth_repair_transverse_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6422/6534] Built PeriodicPull (1.7s)
+✔ [6426/6534] Built TerminalConnectorIntervals (1.9s)
+ℹ [6427/6534] Built SmoothBranchNormalization (2.1s)
+info: SmoothBranchNormalization.lean:63:0: 'KnotRemanence.MarkedPlane.normalize_transverse_branches' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6429/6534] Built StripResolutionTransport (2.1s)
+✔ [6432/6534] Built MatchedTerminalIntervals (1.8s)
+✔ [6434/6534] Built GlobalPullShadow (4.7s)
+ℹ [6436/6534] Built FreeTipRepair (1.8s)
+info: FreeTipRepair.lean:63:0: 'KnotRemanence.MarkedPlane.repair_free_tip' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6438/6534] Built StripResolvedKnots (2.1s)
+ℹ [6439/6534] Built SmoothSeam (2.4s)
+info: SmoothSeam.lean:92:0: 'KnotRemanence.Oriented.PullValue.Drawing.TreeClock.seam_motion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [6440/6534] Built LeafTipDeterminant (2.1s)
+ℹ [6441/6534] Built TerminalDiskCorners (1.0s)
+info: TerminalDiskCorners.lean:173:0: 'KnotRemanence.Oriented.PullValue.Drawing.compare_terminal_after_motion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: TerminalDiskCorners.lean:174:0: 'KnotRemanence.Oriented.PullValue.Drawing.compare_terminal_in_disk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [6442/6534] Built MatchedSmoothTreeClock (1.9s)
+✔ [6444/6534] Built TerminalTreePruning (2.6s)
+✔ [6450/6534] Built PullDoublePoints (2.1s)
+ℹ [6451/6534] Built TerminalTreeDisk (2.3s)
+info: TerminalTreeDisk.lean:121:0: 'KnotRemanence.Oriented.PullValue.Drawing.terminal_tree_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6454/6534] Built PartialTreeAlignment (2.0s)
+ℹ [6456/6534] Built TreeExteriorSeparation (1.6s)
+info: TreeExteriorSeparation.lean:74:0: 'KnotRemanence.Oriented.PullValue.Drawing.shared_tree_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6458/6534] Built PullTangent (3.0s)
+ℹ [6459/6534] Built SmoothTreeStages (2.3s)
+info: SmoothTreeStages.lean:102:0: 'KnotRemanence.Oriented.PullValue.Drawing.TreeClock.Stage.attach_incoming' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [6460/6534] Built ProtectedForestGerms (1.8s)
+info: ProtectedForestGerms.lean:45:0: 'KnotRemanence.Oriented.PullValue.Drawing.TreeClock.Partial.preserve_arms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [6461/6534] Built TerminalIntervalLocalization (1.9s)
+✔ [6466/6534] Built UnusedDiskPole (2.2s)
+✔ [6467/6534] Built PullSites (1.0s)
+ℹ [6470/6534] Built TerminalSuccessor (2.2s)
+info: TerminalSuccessor.lean:74:0: 'KnotRemanence.Oriented.PullValue.Drawing.TreeClock.Stage.attach_edge_and_branches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [6472/6534] Built TerminalDiskLocalization (1.9s)
+⚠ [6473/6534] Built SeamDiskPole (1.0s)
+warning: SeamDiskPole.lean: imports `Mathlib.Analysis.Calculus.Deriv.Inverse` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6475/6534] Built ActualPullShadow (1.0s)
+warning: ActualPullShadow.lean: imports `Mathlib.Analysis.Calculus.Deriv.Shift` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6476/6534] Ran ActualPullShadow:irArts
+warning: ActualPullShadow.lean: imports `Mathlib.Analysis.Calculus.Deriv.Shift` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6477/6534] Ran SeamDiskPole:irArts
+warning: SeamDiskPole.lean: imports `Mathlib.Analysis.Calculus.Deriv.Inverse` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [6478/6534] Built TerminalSuccessorStage (1.7s)
+info: TerminalSuccessorStage.lean:31:0: 'KnotRemanence.Oriented.PullValue.Drawing.TreeClock.Stage.successor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [6479/6534] Built TerminalGermDisk (1.7s)
+✔ [6480/6534] Built CanonicalStripPull (2.1s)
+✔ [6481/6534] Built PullChildLabels (2.3s)
+⚠ [6482/6534] Built RephaseDrawing (2.2s)
+warning: RephaseDrawing.lean:35:4: Unused tactic linter: `change S.curve _ = S.curve _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: RephaseDrawing.lean:132:0: 'KnotRemanence.Oriented.PullValue.shifted_lift_type' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RephaseDrawing.lean:133:0: 'KnotRemanence.Oriented.PullValue.interior_drawing' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6488/6534] Built ActualPullSigns (3.2s)
+✔ [6490/6534] Built SortedStripPull (1.0s)
+⚠ [6492/6534] Built PullVisitOrder (2.3s)
+warning: PullVisitOrder.lean: imports `Mathlib.Algebra.Order.Field.Pi` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6493/6534] Ran PullVisitOrder:irArts
+warning: PullVisitOrder.lean: imports `Mathlib.Algebra.Order.Field.Pi` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [6494/6534] Built NamedPullCorners (1.9s)
+⚠ [6496/6534] Built GPVPullVisitOrder (2.6s)
+warning: GPVPullVisitOrder.lean:24:29: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [6498/6534] Built GPVPullMarks (2.4s)
+✔ [6500/6534] Built PulledChildDisplay (1.8s)
+ℹ [6502/6534] Built CompleteStrandPulls (2.0s)
+info: CompleteStrandPulls.lean:44:0: 'KnotRemanence.Oriented.PullValue.proved_resolution_pulls' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CompleteStrandPulls.lean:45:0: 'KnotRemanence.Oriented.PullValue.manuscript_of_terminal_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [6504/6534] Built TerminalForestEndpoint (1.6s)
+info: TerminalForestEndpoint.lean:39:0: 'KnotRemanence.Oriented.PullValue.matches_from_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6506/6534] Built TerminalForestAssembly (1.5s)
+info: TerminalForestAssembly.lean:24:0: 'KnotRemanence.Oriented.PullValue.terminal_matches_of_aligned_forests' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: TerminalForestAssembly.lean:25:0: 'KnotRemanence.Oriented.PullValue.manuscript_of_terminal_forests' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [6508/6534] Built FinalActualTrees (1.7s)
+info: FinalActualTrees.lean:29:0: 'KnotRemanence.Oriented.PullValue.proved_terminal_tree_matches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: FinalActualTrees.lean:30:0: 'KnotRemanence.Oriented.PullValue.proved_terminal_resolutions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: FinalActualTrees.lean:31:0: 'KnotRemanence.Oriented.PullValue.manuscript_four_d' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [6510/6534] Built OrientedRemanence (1.7s)
+warning: OrientedRemanence.lean:18:13: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: OrientedRemanence.lean:38:0: 'KnotRemanence.Oriented.Flat.planar_unknot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OrientedRemanence.lean:39:0: 'KnotRemanence.Oriented.manuscript_of_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OrientedRemanence.lean:40:0: 'KnotRemanence.Oriented.finiteType_to_oriented_polygon_weights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OrientedRemanence.lean:41:0: 'KnotRemanence.Oriented.finite_type_knot_remanence' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6512/6534] Built SpatialOrderAudit (2.5s)
+info: SpatialOrderAudit.lean:163:0: 'KnotRemanence.Oriented.SpatialOrderAudit.order_of_spatial' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6514/6534] Built LocalizationChecks (1.9s)
+info: LocalizationChecks.lean:45:0: 'KnotRemanence.Oriented.SpatialOrderAudit.bump_localizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6516/6534] Built IntrinsicEndpoint (2.1s)
+info: IntrinsicEndpoint.lean:160:0: 'KnotRemanence.Oriented.SpatialOrderAudit.order_from_immersions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: IntrinsicEndpoint.lean:161:0: 'KnotRemanence.Oriented.SpatialOrderAudit.manuscript_from_immersions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [6518/6534] Built ResolveRegular (1.9s)
+warning: ResolveRegular.lean: imports `Mathlib.Analysis.Calculus.Deriv.Shift` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ResolveRegular.lean:69:28: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: ResolveRegular.lean:100:0: 'KnotRemanence.Oriented.SpatialOrderAudit.resolve_regular_eventually' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [6519/6534] Ran ResolveRegular:irArts
+warning: ResolveRegular.lean: imports `Mathlib.Analysis.Calculus.Deriv.Shift` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [6520/6534] Built CornerAudit (1.9s)
+info: CornerAudit.lean:84:0: 'KnotRemanence.Oriented.CornerAudit.genuine_corner_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6522/6534] Built TameCore (1.7s)
+info: TameCore.lean:75:0: 'KnotRemanence.Oriented.ClassicalTame.value_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6524/6534] Built TameCurveGeometry (2.2s)
+info: TameCurveGeometry.lean:83:0: 'KnotRemanence.Oriented.ClassicalTame.unknot_tame' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TameCurveGeometry.lean:84:0: 'KnotRemanence.Oriented.ClassicalTame.regular_curve_tame' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TameCurveGeometry.lean:85:0: 'KnotRemanence.Oriented.ClassicalTame.analytic_curve_tame' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6526/6534] Built TameDiagramCorners (1.8s)
+info: TameDiagramCorners.lean:43:0: 'KnotRemanence.Oriented.ClassicalTame.resolved_tame' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6528/6534] Built TameOrderBridge (1.8s)
+info: TameOrderBridge.lean:30:0: 'KnotRemanence.Oriented.ClassicalTame.positive_from_tame' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TameOrderBridge.lean:31:0: 'KnotRemanence.Oriented.ClassicalTame.order_from_tame' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6530/6534] Built ClassicalTameEndpoint (1.6s)
+info: ClassicalTameEndpoint.lean:49:0: 'KnotRemanence.Oriented.ClassicalTame.finite_type_knot_remanence_on_tame_types' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [6532/6534] Built Main (1.6s)
+info: Main.lean:5:0: 'KnotRemanence.Oriented.SpatialOrderAudit.manuscript_from_immersions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Main.lean:6:0: 'KnotRemanence.Oriented.ClassicalTame.finite_type_knot_remanence_on_tame_types' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Build completed successfully (6534 jobs).

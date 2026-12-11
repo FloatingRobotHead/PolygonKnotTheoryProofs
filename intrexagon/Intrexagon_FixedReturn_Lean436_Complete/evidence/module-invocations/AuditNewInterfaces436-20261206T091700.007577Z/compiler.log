@@ -1,0 +1,16 @@
+'Trefoil.Intrexagon.Availability.interior_hull_iff_transverse_chord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Trefoil.Intrexagon.Availability.projected_knot_hull_interior_nonempty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Trefoil.OneHole.Extraction.restore_selected_unavailable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trefoil.OneHole.Extraction.uniform_scale_for_restored_trace_hexagon' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Intrexagon.ContactOrder.available_contacts_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Intrexagon.ContactOrder.available_iff_hull_at_regular_return' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Intrexagon.ReversedChords.hexagon_of_two_reversed_chords' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trefoil.Intrexagon.prepared_loss_at_all_scales' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,12 @@
+TrexagonPreparedTransition.lean:186:26: error: Type mismatch: After simplification, term
+  E.times.left
+ has type
+  E.a < E.L
+but is expected to have type
+  a < E.L
+TrexagonPreparedTransition.lean:188:4: error: Type mismatch: After simplification, term
+  E.times.right.right.right.right.right
+ has type
+  E.R < E.a + 1
+but is expected to have type
+  E.R < a + 1

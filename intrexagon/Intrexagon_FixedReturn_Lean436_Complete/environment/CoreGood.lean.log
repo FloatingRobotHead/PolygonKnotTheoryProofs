@@ -1,0 +1,1 @@
+'environment_core_control' depends on axioms: [propext]

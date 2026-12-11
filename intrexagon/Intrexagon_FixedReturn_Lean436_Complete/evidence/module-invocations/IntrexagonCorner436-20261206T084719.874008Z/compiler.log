@@ -1,0 +1,52 @@
+IntrexagonCorner436.lean:101:23: warning: `Set.Finite.diff` has been deprecated: Use `Set.Finite.sdiff` instead
+IntrexagonCorner436.lean:33:14: warning: This simp argument is unused:
+  finrank_euclideanSpace_fin
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+IntrexagonCorner436.lean:38:68: warning: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [N, Module.Basis.coord_apply, Finsupp.single_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+IntrexagonCorner436.lean:58:38: warning: This simp argument is unused:
+  smul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [map_add, map_smul, bp, rp, add_zero, mul_zero, zero_add, smul_eq_mul] at e
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+IntrexagonCorner436.lean:146:6: error: ring failed, ring expressions not equal
+K : AnalyticKnot
+a l r b s v w : ℝ
+G : GoodCut K
+P : Space
+cut : OriginalArcCut K a l r b G
+hs : s ∈ Ioo a l
+hv : v ∈ Ioo 0 1
+hw : w ∈ Ioo 0 1
+pl : P = edge (K.curve l) (K.curve r) v
+pa : P = edge (K.curve a) (K.curve b) w
+al : a < l
+lr : l < r
+rb : r < b
+short : b < a + 1
+ga : G.normal (K.curve a) = G.level
+gl : G.normal (K.curve l) = G.level
+gr : G.normal (K.curve r) = G.level
+gb : G.normal (K.curve b) = G.level
+k : ℝ
+hk : k ∈ Ioo 0 1
+α β γ : ℝ
+ap : 0 < α
+bp : 0 < β
+gp : 0 < γ
+total : α + β + γ = 1
+bary : edge (K.curve a) (K.curve s) k = α • P + β • K.curve b + γ • K.curve r
+onP : G.normal P = G.level
+eq : (1 - k) * G.level + k * G.normal (K.curve s) = α * G.level + β * G.level + γ * G.level
+⊢ -(G.level * 2) + G.level * α * 2 + G.level * β * 2 + G.level * γ * 2 = 0

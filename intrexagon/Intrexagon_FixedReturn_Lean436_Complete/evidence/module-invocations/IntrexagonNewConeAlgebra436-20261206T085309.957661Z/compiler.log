@@ -1,0 +1,43 @@
+IntrexagonNewConeAlgebra436.lean:120:6: error: Tactic `apply` failed: could not unify the conclusion of `Tendsto.eventually
+  (Continuous.continuousAt
+    (have this := ?m.1092;
+    this))`
+  ∀ᶠ (x : ℝ) in 𝓝 ?m.1098, ?m.1104 (x * t)
+with the goal
+  ∀ᶠ (q : ℝ) in 𝓝 1, q * t < 1
+
+Note: The full type of `Tendsto.eventually
+  (Continuous.continuousAt
+    (have this := ?m.1092;
+    this))` is
+  (∀ᶠ (y : ℝ) in 𝓝 ((fun q => q * t) ?m.1098), ?m.1104 y) → ∀ᶠ (x : ℝ) in 𝓝 ?m.1098, ?m.1104 (x * t)
+
+V : Type u_1
+inst✝¹ : AddCommGroup V
+inst✝ : Module ℝ V
+A E P B R : V
+w t α β γ : ℝ
+hw : w ∈ Ioo 0 1
+ht : t ∈ Ioc 0 1
+atP : P = (1 - w) • A + w • B
+ap : 0 ≤ α
+bp : 0 ≤ β
+gp : 0 < γ
+ab : 0 < α + β
+total : α + β + γ = 1
+interiorTime : β = 0 → t < 1
+hit : (1 - t) • A + t • E = α • P + β • B + γ • R
+wp : 0 < 1 - w
+arepr : A = (1 / (1 - w)) • P - (w / (1 - w)) • B
+ca : ℝ → ℝ := fun q => (1 - q) / (1 - w) + q * α
+cb : ℝ → ℝ := fun q => -w * (1 - q) / (1 - w) + q * β
+cg : ℝ → ℝ := fun q => q * γ
+continuousA : Continuous ca
+continuousB : Continuous cb
+totalAt : ∀ (q : ℝ), ca q + cb q + cg q = 1
+hitAt : ∀ (q : ℝ), (1 - q * t) • A + (q * t) • E = ca q • P + cb q • B + cg q • R
+bz✝ : 0 = β
+bz : β = 0
+apos : 0 < α
+na : ∀ᶠ (q : ℝ) in 𝓝 1, 0 < ca q
+⊢ ∀ᶠ (q : ℝ) in 𝓝 1, q * t < 1

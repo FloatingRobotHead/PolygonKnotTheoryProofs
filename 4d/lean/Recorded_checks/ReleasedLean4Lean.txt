@@ -1,0 +1,2 @@
+[anonymous]:thmDecl KnotRemanence.Oriented.oriented_padding_radius: lean4lean took 1520
+checked 54570 declarations

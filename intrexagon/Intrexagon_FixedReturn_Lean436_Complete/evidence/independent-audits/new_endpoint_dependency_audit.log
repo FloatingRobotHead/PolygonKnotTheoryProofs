@@ -1,0 +1,12 @@
+Recursive declaration dependency count: 58331
+Old global endpoint absent: Trefoil.OneHole.Extraction.DirectAligned.direct_main_claim
+Old global endpoint absent: Trefoil.OneHole.Extraction.prepared_main_claim
+Old global endpoint absent: Trefoil.OneHole.main_from_diagram_realization
+Old global endpoint absent: Trefoil.OneHole.Extraction.main_from_smoothing_transfer
+New route component present: Intrexagon.ContactOrder.available_contacts_order
+New route component present: Intrexagon.ReversedChords.hexagon_of_two_reversed_chords
+New route component present: Trefoil.Intrexagon.generic_countable_obstructed_secants
+New route component present: Trefoil.Intrexagon.CutPlanesAvoid.crossing_center_not_mem
+New route component present: Trefoil.OneHole.Extraction.restore_selected_unavailable
+New route component present: Trefoil.OneHole.Extraction.before_late_contacts_of_station_order
+'Trefoil.Intrexagon.mainClaim' depends on axioms: [propext, Classical.choice, Quot.sound]

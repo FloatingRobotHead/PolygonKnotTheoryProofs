@@ -1,0 +1,128 @@
+structure Trefoil.OneHole.Extraction.ShortcutTransition (K : AnalyticKnot) (a t : ℝ) : Type
+number of parameters: 3
+fields:
+  Trefoil.OneHole.Extraction.ShortcutTransition.p : ℝ
+  Trefoil.OneHole.Extraction.ShortcutTransition.q : ℝ
+  Trefoil.OneHole.Extraction.ShortcutTransition.times : a < self.p ∧ self.p < t ∧ t < self.q ∧ self.q < a + 1
+  Trefoil.OneHole.Extraction.ShortcutTransition.before : ∀ s ∈ Set.Ico self.p t,
+      ¬contact K a s ∧ IsUnknot (shortcut K a s)
+  Trefoil.OneHole.Extraction.ShortcutTransition.after : ∀ s ∈ Set.Ioc t self.q,
+      ¬contact K a s ∧ ¬IsUnknot (shortcut K a s)
+constructor:
+  Trefoil.OneHole.Extraction.ShortcutTransition.mk {K : AnalyticKnot} {a t : ℝ} (p q : ℝ)
+    (times : a < p ∧ p < t ∧ t < q ∧ q < a + 1) (before : ∀ s ∈ Set.Ico p t, ¬contact K a s ∧ IsUnknot (shortcut K a s))
+    (after : ∀ s ∈ Set.Ioc t q, ¬contact K a s ∧ ¬IsUnknot (shortcut K a s)) : ShortcutTransition K a t
+structure Trefoil.OneHole.Extraction.PreparedTransition (K : AnalyticKnot) (a t : ℝ) : Type
+number of parameters: 3
+fields:
+  Trefoil.OneHole.Extraction.PreparedTransition.transition : ShortcutTransition K a t
+  Trefoil.OneHole.Extraction.PreparedTransition.anchor : a ∈ Set.Ico 0 1
+  Trefoil.OneHole.Extraction.PreparedTransition.exposed : Exposed K a
+  Trefoil.OneHole.Extraction.PreparedTransition.ruling : ContactRuling K a t
+  Trefoil.OneHole.Extraction.PreparedTransition.goodPlane : GoodPlaneAnchor K a
+  Trefoil.OneHole.Extraction.PreparedTransition.bend : rulingDet K self.ruling.tracking.endpoint a = 0 →
+      rulingBend K self.ruling.tracking.endpoint a ≠ 0
+constructor:
+  Trefoil.OneHole.Extraction.PreparedTransition.mk {K : AnalyticKnot} {a t : ℝ} (transition : ShortcutTransition K a t)
+    (anchor : a ∈ Set.Ico 0 1) (exposed : Exposed K a) (ruling : ContactRuling K a t) (goodPlane : GoodPlaneAnchor K a)
+    (bend : rulingDet K ruling.tracking.endpoint a = 0 → rulingBend K ruling.tracking.endpoint a ≠ 0) :
+    PreparedTransition K a t
+structure Trefoil.OneHole.Extraction.ContactRuling (K : AnalyticKnot) (a t : ℝ) : Type
+number of parameters: 3
+fields:
+  Trefoil.OneHole.Extraction.ContactRuling.tracking : FullLineTracking K a t
+  Trefoil.OneHole.Extraction.ContactRuling.distinct : K.curve t ≠ K.curve a
+  Trefoil.OneHole.Extraction.ContactRuling.anchor : LinearIndependent ℝ ![K.curve t - K.curve a, deriv K.curve a]
+  Trefoil.OneHole.Extraction.ContactRuling.finiteHits : (supportingLineHits K a t a (a + 1)).Finite
+  Trefoil.OneHole.Extraction.ContactRuling.fans : ∀ s ∈ Set.Ioo a (a + 1), Nonempty (Slide.SourceFan K a s)
+  Trefoil.OneHole.Extraction.ContactRuling.torsion : ∀ u ∈ Set.Icc a (a + 1),
+      endpointTangent K a u → torsionNumerator K u ≠ 0
+  Trefoil.OneHole.Extraction.ContactRuling.finiteContacts : {s | s ∈ Set.Ioo a (a + 1) ∧ contact K a s}.Finite
+constructor:
+  Trefoil.OneHole.Extraction.ContactRuling.mk {K : AnalyticKnot} {a t : ℝ} (tracking : FullLineTracking K a t)
+    (distinct : K.curve t ≠ K.curve a) (anchor : LinearIndependent ℝ ![K.curve t - K.curve a, deriv K.curve a])
+    (finiteHits : (supportingLineHits K a t a (a + 1)).Finite)
+    (fans : ∀ s ∈ Set.Ioo a (a + 1), Nonempty (Slide.SourceFan K a s))
+    (torsion : ∀ u ∈ Set.Icc a (a + 1), endpointTangent K a u → torsionNumerator K u ≠ 0)
+    (finiteContacts : {s | s ∈ Set.Ioo a (a + 1) ∧ contact K a s}.Finite) : ContactRuling K a t
+structure Trefoil.OneHole.Extraction.FullLineTracking (K : AnalyticKnot) (a t : ℝ) : Type
+number of parameters: 3
+fields:
+  Trefoil.OneHole.Extraction.FullLineTracking.endpoint : ℝ → ℝ
+  Trefoil.OneHole.Extraction.FullLineTracking.analytic : AnalyticAt ℝ self.endpoint a
+  Trefoil.OneHole.Extraction.FullLineTracking.atAnchor : self.endpoint a = t
+  Trefoil.OneHole.Extraction.FullLineTracking.speed : deriv self.endpoint a ≠ 0 ∨
+      ∀ᶠ (s : ℝ) in nhds a, self.endpoint s = t
+  Trefoil.OneHole.Extraction.FullLineTracking.constantRank : rulingDet K self.endpoint a = 0 →
+      ∀ᶠ (s : ℝ) in nhds a, rulingDet K self.endpoint s = 0
+  Trefoil.OneHole.Extraction.FullLineTracking.branches : ∀ (u z : ℝ),
+      K.curve u = edge (K.curve a) (K.curve t) z →
+        ∃ g h,
+          AnalyticAt ℝ g a ∧
+            AnalyticAt ℝ h a ∧
+              g a = u ∧
+                h a = z ∧
+                  (deriv g a ≠ 0 ∨ ∀ᶠ (s : ℝ) in nhds a, g s = u) ∧
+                    (∀ᶠ (s : ℝ) in nhds a, K.curve (g s) = edge (K.curve s) (K.curve (self.endpoint s)) (h s)) ∧
+                      (∀ᶠ (p : ℝ × ℝ) in nhds (a, u),
+                          (∃ w, K.curve p.2 = edge (K.curve p.1) (K.curve (self.endpoint p.1)) w) ↔ p.2 = g p.1) ∧
+                        ((∃ c, deriv K.curve u = c • (K.curve t - K.curve a)) →
+                            ∀ᶠ (s : ℝ) in nhds a,
+                              ∃ c, deriv K.curve (g s) = c • (K.curve (self.endpoint s) - K.curve s)) ∧
+                          (vertexDet K (a, u) = 0 → ∀ᶠ (s : ℝ) in nhds a, vertexDet K (s, g s) = 0)
+constructor:
+  Trefoil.OneHole.Extraction.FullLineTracking.mk {K : AnalyticKnot} {a t : ℝ} (endpoint : ℝ → ℝ)
+    (analytic : AnalyticAt ℝ endpoint a) (atAnchor : endpoint a = t)
+    (speed : deriv endpoint a ≠ 0 ∨ ∀ᶠ (s : ℝ) in nhds a, endpoint s = t)
+    (constantRank : rulingDet K endpoint a = 0 → ∀ᶠ (s : ℝ) in nhds a, rulingDet K endpoint s = 0)
+    (branches :
+      ∀ (u z : ℝ),
+        K.curve u = edge (K.curve a) (K.curve t) z →
+          ∃ g h,
+            AnalyticAt ℝ g a ∧
+              AnalyticAt ℝ h a ∧
+                g a = u ∧
+                  h a = z ∧
+                    (deriv g a ≠ 0 ∨ ∀ᶠ (s : ℝ) in nhds a, g s = u) ∧
+                      (∀ᶠ (s : ℝ) in nhds a, K.curve (g s) = edge (K.curve s) (K.curve (endpoint s)) (h s)) ∧
+                        (∀ᶠ (p : ℝ × ℝ) in nhds (a, u),
+                            (∃ w, K.curve p.2 = edge (K.curve p.1) (K.curve (endpoint p.1)) w) ↔ p.2 = g p.1) ∧
+                          ((∃ c, deriv K.curve u = c • (K.curve t - K.curve a)) →
+                              ∀ᶠ (s : ℝ) in nhds a, ∃ c, deriv K.curve (g s) = c • (K.curve (endpoint s) - K.curve s)) ∧
+                            (vertexDet K (a, u) = 0 → ∀ᶠ (s : ℝ) in nhds a, vertexDet K (s, g s) = 0)) :
+    FullLineTracking K a t
+Trefoil.OneHole.Extraction.ShortcutTransition.contact {K : AnalyticKnot} {a t : ℝ} (T : ShortcutTransition K a t)
+  (ha : a ∈ Set.Ico 0 1) (fans : ∀ s ∈ Set.Ioo a (a + 1), Nonempty (Slide.SourceFan K a s)) : contact K a t
+Trefoil.OneHole.Extraction.ShortcutTransition.selected {K : AnalyticKnot} {a t : ℝ} (T : ShortcutTransition K a t)
+  (np : ¬LiesInPlane K) (ha : a ∈ Set.Ico 0 1) (ex : Exposed K a)
+  (fans : ∀ s ∈ Set.Ioo a (a + 1), Nonempty (Slide.SourceFan K a s)) : ∃ i, Chunk9.Selected K a t i
+Trefoil.OneHole.Extraction.fixed_ruling_cases {K : AnalyticKnot} {a t : ℝ} (D : ContactRuling K a t) (ex : Exposed K a)
+  (np : ¬LiesInPlane K) (turn : t ∈ Set.Ioo a (a + 1))
+  (bend : rulingDet K D.tracking.endpoint a = 0 → rulingBend K D.tracking.endpoint a ≠ 0) :
+  rulingDet K D.tracking.endpoint a ≠ 0 ∨ ProofBlocks.StationarySiteModels K a t ∨ Nonempty (RegressionHit D.tracking)
+Trefoil.OneHole.Extraction.fixed_ruling_rank_three {K : AnalyticKnot} {a t i : ℝ}
+  (knotted : ¬IsUnknot (Set.range K.curve)) (free : ¬HasTrefoilHexagon K) (D : ContactRuling K a t)
+  (sel : Chunk9.Selected K a t i) (good : GoodPlaneAnchor K a)
+  (bend : rulingDet K D.tracking.endpoint a = 0 → rulingBend K D.tracking.endpoint a ≠ 0) :
+  rulingDet K D.tracking.endpoint a ≠ 0 ∧ ¬Aligned (PhysicalWall.source K a t) (PhysicalWall.axis K a t)
+Trefoil.OneHole.Extraction.hexagon_of_selected_ruling {K : AnalyticKnot} {a t i : ℝ}
+  (knotted : ¬IsUnknot (Set.range K.curve)) (D : ContactRuling K a t) (sel : Chunk9.Selected K a t i)
+  (good : GoodPlaneAnchor K a) (bend : rulingDet K D.tracking.endpoint a = 0 → rulingBend K D.tracking.endpoint a ≠ 0) :
+  HasTrefoilHexagon K
+Trefoil.OneHole.Extraction.PreparedTransition.hexagon {K : AnalyticKnot} {a t : ℝ} (T : PreparedTransition K a t)
+  (knotted : ¬IsUnknot (Set.range K.curve)) : HasTrefoilHexagon K
+Trefoil.OneHole.Extraction.exists_prepared_transition (K : AnalyticKnot) (knotted : ¬IsUnknot (Set.range K.curve)) :
+  ∃ a t, Nonempty (PreparedTransition K a t)
+Trefoil.OneHole.Extraction.prepared_main_claim : MainClaim
+Trefoil.OneHole.Extraction.prepared_circle_claim : Manuscript.CircleClaim
+Trefoil.OneHole.Extraction.prepared_manuscript_claim : Manuscript.ManuscriptClaim
+'Trefoil.OneHole.Extraction.ShortcutTransition.contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trefoil.OneHole.Extraction.ShortcutTransition.selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trefoil.OneHole.Extraction.fixed_ruling_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trefoil.OneHole.Extraction.fixed_ruling_rank_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trefoil.OneHole.Extraction.hexagon_of_selected_ruling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trefoil.OneHole.Extraction.PreparedTransition.hexagon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trefoil.OneHole.Extraction.exists_prepared_transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trefoil.OneHole.Extraction.prepared_main_claim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trefoil.OneHole.Extraction.prepared_circle_claim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trefoil.OneHole.Extraction.prepared_manuscript_claim' depends on axioms: [propext, Classical.choice, Quot.sound]

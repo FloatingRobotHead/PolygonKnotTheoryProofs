@@ -1,0 +1,26 @@
+{
+  "compiler": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "forest_declaration": "KnotRemanence.Oriented.PullValue.proved_terminal_tree_matches",
+  "forest_module": "FinalActualTrees",
+  "manifest_sha256": "4892dfb0bc9ccb55b54bb3d76d9ee69ed1f5544c0fa550f5dc4c7cfc0c4af1ca",
+  "project_modules": 162,
+  "public_axioms": {
+    "KnotRemanence.Oriented.finiteType_to_oriented_polygon_weights": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KnotRemanence.Oriented.finiteType_to_oriented_polygon_weights_with_cutoff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KnotRemanence.Oriented.finite_type_knot_remanence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "public_source_sha256": "9d9982aa1e1c68bbc1dfd3c6340a97aa761ef27cd78e78a1040e9a929d599deb",
+  "status": "PASS"
+}

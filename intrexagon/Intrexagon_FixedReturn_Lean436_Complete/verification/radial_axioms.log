@@ -1,0 +1,82 @@
+COMMAND: ['/workspace/scratch/2b95c89360f4/work/fixed_return/environment/runtime/lean-4.36.0-linux/bin/lake', 'env', 'lean', '-s', '65536', '-Dbackward.isDefEq.respectTransparency=false', '-Dbackward.isDefEq.respectTransparency.types=false', '-Dbackward.isDefEq.respectTransparency.instanceSearchTypes=false', '-Dbackward.defeqAttrib.useBackward=true', '-Dbackward.whnf.reducibleClassField=true', '-DmaxHeartbeats=800000', '/workspace/scratch/2b95c89360f4/work/fixed_return/verification/RadialAudit.lean']
+Trefoil.FixedReturn.radial_graph_isotopy_moving_pole
+  (n f g : ↑Trefoil.EndpointBall.Radius → ↑Trefoil.EndpointBall.UnitDir) (cn : Continuous n) (cf : Continuous f)
+  (cg : Continuous g) (hf : ∀ (r : ↑Trefoil.EndpointBall.Radius), ↑(f r) ≠ ↑(n r))
+  (hg : ∀ (r : ↑Trefoil.EndpointBall.Radius), ↑(g r) ≠ ↑(n r)) :
+  ∃ H,
+    (Continuous fun z => (H z.1) z.2) ∧
+      (Continuous fun z => (H z.1).symm z.2) ∧
+        (∀ (x : Trefoil.Space), (H 0) x = x) ∧
+          (∀ (t : ↑Trefoil.Time), (H t) 0 = 0) ∧
+            (∀ (t : ↑Trefoil.Time) (x : Trefoil.Space), ‖(H t) x‖ = ‖x‖) ∧
+              (∀ (t : ↑Trefoil.Time) (r : ↑Trefoil.EndpointBall.Radius), (H t) (↑r • ↑(n r)) = ↑r • ↑(n r)) ∧
+                (∀ (r : ↑Trefoil.EndpointBall.Radius), (H 1) (↑r • ↑(f r)) = ↑r • ↑(g r)) ∧
+                  ∀ (t : ↑Trefoil.Time) (r : ↑Trefoil.EndpointBall.Radius),
+                    f r = g r → ∀ (x : ↑Trefoil.EndpointBall.UnitDir), (H t) (↑r • ↑x) = ↑r • ↑x
+Trefoil.FixedReturn.radial_graph_isotopy (q : ↑Trefoil.EndpointBall.UnitDir)
+  (f g : ↑Trefoil.EndpointBall.Radius → ↑Trefoil.EndpointBall.UnitDir) (cf : Continuous f) (cg : Continuous g)
+  (hf : ∀ (r : ↑Trefoil.EndpointBall.Radius), ↑(f r) ≠ ↑q) (hg : ∀ (r : ↑Trefoil.EndpointBall.Radius), ↑(g r) ≠ ↑q) :
+  ∃ H,
+    (Continuous fun z => (H z.1) z.2) ∧
+      (Continuous fun z => (H z.1).symm z.2) ∧
+        (∀ (x : Trefoil.Space), (H 0) x = x) ∧
+          (∀ (t : ↑Trefoil.Time), (H t) 0 = 0) ∧
+            (∀ (t : ↑Trefoil.Time) (x : Trefoil.Space), ‖(H t) x‖ = ‖x‖) ∧
+              (∀ (t : ↑Trefoil.Time) (r : ↑Trefoil.EndpointBall.Radius), (H t) (↑r • ↑q) = ↑r • ↑q) ∧
+                (∀ (r : ↑Trefoil.EndpointBall.Radius), (H 1) (↑r • ↑(f r)) = ↑r • ↑(g r)) ∧
+                  ∀ (t : ↑Trefoil.Time) (r : ↑Trefoil.EndpointBall.Radius),
+                    f r = g r → ∀ (x : ↑Trefoil.EndpointBall.UnitDir), (H t) (↑r • ↑x) = ↑r • ↑x
+Trefoil.FixedReturn.radial_graph_isotopy_supported (q : ↑Trefoil.EndpointBall.UnitDir)
+  (f g : ↑Trefoil.EndpointBall.Radius → ↑Trefoil.EndpointBall.UnitDir) (cf : Continuous f) (cg : Continuous g)
+  (hf : ∀ (r : ↑Trefoil.EndpointBall.Radius), ↑(f r) ≠ ↑q) (hg : ∀ (r : ↑Trefoil.EndpointBall.Radius), ↑(g r) ≠ ↑q)
+  (r₀ r₁ : ℝ) (same : ∀ (r : ↑Trefoil.EndpointBall.Radius), ↑r ≤ r₀ ∨ r₁ ≤ ↑r → f r = g r) :
+  ∃ H,
+    (Continuous fun z => (H z.1) z.2) ∧
+      (Continuous fun z => (H z.1).symm z.2) ∧
+        (∀ (x : Trefoil.Space), (H 0) x = x) ∧
+          (∀ (t : ↑Trefoil.Time), (H t) 0 = 0) ∧
+            (∀ (t : ↑Trefoil.Time) (x : Trefoil.Space), ‖(H t) x‖ = ‖x‖) ∧
+              (∀ (t : ↑Trefoil.Time) (r : ↑Trefoil.EndpointBall.Radius), (H t) (↑r • ↑q) = ↑r • ↑q) ∧
+                (∀ (r : ↑Trefoil.EndpointBall.Radius), (H 1) (↑r • ↑(f r)) = ↑r • ↑(g r)) ∧
+                  ∀ (t : ↑Trefoil.Time) (x : Trefoil.Space), ‖x‖ ≤ r₀ ∨ r₁ ≤ ‖x‖ → (H t) x = x
+Trefoil.FixedReturn.radial_graph_isotopy_closed_shell (q : ↑Trefoil.EndpointBall.UnitDir) {r₀ r₁ : ℝ}
+  (positive : 0 < r₀) (order : r₀ ≤ r₁) (f g : ↑(Set.Icc r₀ r₁) → ↑Trefoil.EndpointBall.UnitDir) (cf : Continuous f)
+  (cg : Continuous g) (hf : ∀ (r : ↑(Set.Icc r₀ r₁)), ↑(f r) ≠ ↑q) (hg : ∀ (r : ↑(Set.Icc r₀ r₁)), ↑(g r) ≠ ↑q)
+  (ends : ∀ (r : ↑(Set.Icc r₀ r₁)), ↑r = r₀ ∨ ↑r = r₁ → f r = g r) :
+  ∃ H,
+    (Continuous fun z => (H z.1) z.2) ∧
+      (Continuous fun z => (H z.1).symm z.2) ∧
+        (∀ (x : Trefoil.Space), (H 0) x = x) ∧
+          (∀ (t : ↑Trefoil.Time), (H t) 0 = 0) ∧
+            (∀ (t : ↑Trefoil.Time) (x : Trefoil.Space), ‖(H t) x‖ = ‖x‖) ∧
+              (∀ (t : ↑Trefoil.Time) (r : ↑Trefoil.EndpointBall.Radius), (H t) (↑r • ↑q) = ↑r • ↑q) ∧
+                (∀ (r : ↑(Set.Icc r₀ r₁)), (H 1) (↑r • ↑(f r)) = ↑r • ↑(g r)) ∧
+                  ∀ (t : ↑Trefoil.Time) (x : Trefoil.Space), ‖x‖ ≤ r₀ ∨ r₁ ≤ ‖x‖ → (H t) x = x
+Trefoil.FixedReturn.radial_graph_isotopy_punctured_ball (q : ↑Trefoil.EndpointBall.UnitDir) {R : ℝ} (positive : 0 < R)
+  (f g : ↑(Set.Ioc 0 R) → ↑Trefoil.EndpointBall.UnitDir) (cf : Continuous f) (cg : Continuous g)
+  (hf : ∀ (r : ↑(Set.Ioc 0 R)), ↑(f r) ≠ ↑q) (hg : ∀ (r : ↑(Set.Ioc 0 R)), ↑(g r) ≠ ↑q)
+  (boundary : ∀ (r : ↑(Set.Ioc 0 R)), ↑r = R → f r = g r) :
+  ∃ H,
+    (Continuous fun z => (H z.1) z.2) ∧
+      (Continuous fun z => (H z.1).symm z.2) ∧
+        (∀ (x : Trefoil.Space), (H 0) x = x) ∧
+          (∀ (t : ↑Trefoil.Time), (H t) 0 = 0) ∧
+            (∀ (t : ↑Trefoil.Time) (x : Trefoil.Space), ‖(H t) x‖ = ‖x‖) ∧
+              (∀ (t : ↑Trefoil.Time) (r : ↑Trefoil.EndpointBall.Radius), (H t) (↑r • ↑q) = ↑r • ↑q) ∧
+                (∀ (r : ↑(Set.Ioc 0 R)), (H 1) (↑r • ↑(f r)) = ↑r • ↑(g r)) ∧
+                  ∀ (t : ↑Trefoil.Time) (x : Trefoil.Space), R ≤ ‖x‖ → (H t) x = x
+Trefoil.FixedReturn.radial_traces_ambient_isotopic_fixing (q : ↑Trefoil.EndpointBall.UnitDir)
+  (f g : ↑Trefoil.EndpointBall.Radius → ↑Trefoil.EndpointBall.UnitDir) (cf : Continuous f) (cg : Continuous g)
+  (hf : ∀ (r : ↑Trefoil.EndpointBall.Radius), ↑(f r) ≠ ↑q) (hg : ∀ (r : ↑Trefoil.EndpointBall.Radius), ↑(g r) ≠ ↑q)
+  (r₀ r₁ : ℝ) (same : ∀ (r : ↑Trefoil.EndpointBall.Radius), ↑r ≤ r₀ ∨ r₁ ≤ ↑r → f r = g r)
+  (R : Set ↑Trefoil.EndpointBall.Radius) :
+  Trefoil.AmbientIsotopicFixing ({x | ‖x‖ ≤ r₀ ∨ r₁ ≤ ‖x‖} ∪ Trefoil.FixedReturn.returnRay q)
+    (Trefoil.FixedReturn.radialTrace f R) (Trefoil.FixedReturn.radialTrace g R)
+'Trefoil.FixedReturn.radial_graph_isotopy_moving_pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trefoil.FixedReturn.radial_graph_isotopy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trefoil.FixedReturn.radial_graph_isotopy_supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trefoil.FixedReturn.radial_graph_isotopy_closed_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trefoil.FixedReturn.radial_graph_isotopy_punctured_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trefoil.FixedReturn.radial_traces_ambient_isotopic_fixing' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+EXIT: 0

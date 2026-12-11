@@ -1,0 +1,86 @@
+IntrexagonLocalBuffers436.lean:118:33: error: unsolved goals
+K : AnalyticKnot
+a l r b s t v w α β γ : ℝ
+G : GoodCut K
+P : Space
+cut : OriginalArcCut K a l r b G
+hs : s ∈ Icc a l
+ht : t ∈ Icc 0 1
+hv : v ∈ Ioo 0 1
+hw : w ∈ Ioo 0 1
+pl : P = edge (K.curve l) (K.curve r) v
+pa : P = edge (K.curve a) (K.curve b) w
+ap : 0 ≤ α
+bp : 0 ≤ β
+gp : 0 ≤ γ
+total : α + β + γ = 1
+hit : edge (K.curve a) (K.curve s) t = α • P + β • K.curve b + γ • K.curve r
+al : a < l
+lr : l < r
+rb : r < b
+short : b < a + 1
+ga : G.normal (K.curve a) = G.level
+gl : G.normal (K.curve l) = G.level
+gr : G.normal (K.curve r) = G.level
+gb : G.normal (K.curve b) = G.level
+H : Space →L[ℝ] ℝ
+hB : H (K.curve b - P) = 1
+hR : H (K.curve r - P) = 1
+hA : H (K.curve a - P) < 0
+hL : H (K.curve l - P) < 0
+affineH : ∀ (X Y : Space) (z : ℝ), H (edge X Y z - P) = (1 - z) * H (X - P) + z * H (Y - P)
+value : (1 - t) * H (K.curve a - P) + t * H (K.curve s - P) = β + γ
+tp : 0 < t
+si : s ∈ Ioo a l
+ea : K.curve s ≠ K.curve a
+eb : K.curve s ≠ K.curve b
+er : K.curve s ≠ K.curve r
+el : K.curve s ≠ K.curve l
+gpos : 0 < γ
+abpos : 0 < α + β
+bz : β = 0
+a✝ : t = 1
+⊢ False
+IntrexagonLocalBuffers436.lean:57:27: error: unsolved goals
+K : AnalyticKnot
+a l r b s t v w α β γ : ℝ
+G : GoodCut K
+P : Space
+cut : OriginalArcCut K a l r b G
+hs : s ∈ Icc a l
+ht : t ∈ Icc 0 1
+hv : v ∈ Ioo 0 1
+hw : w ∈ Ioo 0 1
+pl : P = edge (K.curve l) (K.curve r) v
+pa : P = edge (K.curve a) (K.curve b) w
+ap : 0 ≤ α
+bp : 0 ≤ β
+gp : 0 ≤ γ
+total : α + β + γ = 1
+hit : edge (K.curve a) (K.curve s) t = α • P + β • K.curve b + γ • K.curve r
+al : a < l
+lr : l < r
+rb : r < b
+short : b < a + 1
+ga : G.normal (K.curve a) = G.level
+gl : G.normal (K.curve l) = G.level
+gr : G.normal (K.curve r) = G.level
+gb : G.normal (K.curve b) = G.level
+H : Space →L[ℝ] ℝ
+hB : H (K.curve b - P) = 1
+hR : H (K.curve r - P) = 1
+hA : H (K.curve a - P) < 0
+hL : H (K.curve l - P) < 0
+affineH : ∀ (X Y : Space) (z : ℝ), H (edge X Y z - P) = (1 - z) * H (X - P) + z * H (Y - P)
+value : (1 - t) * H (K.curve a - P) + t * H (K.curve s - P) = β + γ
+tp : 0 < t
+si : s ∈ Ioo a l
+ea : K.curve s ≠ K.curve a
+eb : K.curve s ≠ K.curve b
+er : K.curve s ≠ K.curve r
+el : K.curve s ≠ K.curve l
+gpos : 0 < γ
+abpos : 0 < α + β
+insideTime : β = 0 → t < 1
+⊢ HasTrefoilHexagon K
+IntrexagonLocalBuffers436.lean:121:10: error: unexpected token 'to'; expected command

@@ -1,0 +1,12 @@
+IntrexagonConeBudget436.lean:22:38: warning: `mul_le_one₀` has been deprecated: No replacement, use constituent lemmas from proof.
+IntrexagonConeBudget436.lean:56:8: warning: `mul_le_one₀` has been deprecated: No replacement, use constituent lemmas from proof.
+IntrexagonConeBudget436.lean:202:76: error(lean.invalidField): Invalid field `and`: The environment does not contain `Exists.and`, so it is not possible to project the field `and` from an expression
+  self_mem_nhdsWithin
+of type
+  ∃ a ∈ 𝓝 0, ∃ b ∈ 𝓟 (Ioi 0), Ioi 0 = a ∩ b
+IntrexagonConeBudget436.lean:202:9: error: Tactic `rcases` failed: `x✝ : ?m.306` is not an inductive datatype
+IntrexagonConeBudget436.lean:238:76: error(lean.invalidField): Invalid field `and`: The environment does not contain `Exists.and`, so it is not possible to project the field `and` from an expression
+  self_mem_nhdsWithin
+of type
+  ∃ a ∈ 𝓝 0, ∃ b ∈ 𝓟 (Ioi 0), Ioi 0 = a ∩ b
+IntrexagonConeBudget436.lean:238:9: error: Tactic `rcases` failed: `x✝ : ?m.484` is not an inductive datatype

@@ -1,0 +1,8 @@
+IntrexagonAssembleRestoration436.lean:57:18: error: Application type mismatch: The argument
+  E.D.localArc (↑j) (subset j.property)
+has type
+  cutArc K (E.D.cut ↑j) ⊆ E.D.room ↑j
+but is expected to have type
+  x ∈ cutArc K (E.D.cut ↑j) → x ∈ E.D.room ↑j
+in the application
+  Or.elim hx (E.D.localArc (↑j) (subset j.property))

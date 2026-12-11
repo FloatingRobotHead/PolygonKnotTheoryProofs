@@ -1,0 +1,10 @@
+{
+  "command": [
+    "/workspace/scratch/2b95c89360f4/work/fixed_return/environment/runtime/lean-4.36.0-linux/bin/lake",
+    "build",
+    "+Intrexagon.FixedReturn.HeightGraph:olean"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 4.354266919999645,
+  "log": "/workspace/scratch/2b95c89360f4/work/fixed_return/evidence_round2/heightgraph-02.log"
+}

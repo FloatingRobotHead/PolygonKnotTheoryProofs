@@ -1,0 +1,304 @@
+import Mathlib.Analysis.Convex.Topology
+import Mathlib.Analysis.Normed.Operator.Basic
+import Mathlib.Analysis.Calculus.Deriv.Inv
+import Mathlib.Analysis.Calculus.Deriv.Mul
+import Mathlib.LinearAlgebra.LinearIndependent.Lemmas
+import Mathlib.Tactic.Module
+import Mathlib.Tactic.FieldSimp
+import Mathlib.Tactic.Linarith
+
+/-!
+# Changing the return: projective convexity
+
+This module proves the convexity step in the changing-return argument.
+A radial projection from a fixed center, in a half-space of positive depth,
+sends a proper affine combination to a proper convex combination. Consequently,
+if the projected direction of the first endpoint is interior to a convex set,
+then so is the projected direction of every point strictly between the endpoints.
+The conclusion remains valid after a sufficiently small move of that point.
+
+These lemmas concern actual points and convex hulls. They do not assume the
+intrexagon theorem or any implication from a knot obstruction.
+-/
+
+namespace Intrexagon.ContactOrder
+
+open Set Filter
+open scoped Topology
+
+noncomputable section
+
+variable {E F : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E]
+  [NormedAddCommGroup F] [NormedSpace ℝ F]
+
+/-- Projection from `D` in the chart with positive linear depth `ρ`. -/
+def radialProjection (ρ : E →L[ℝ] ℝ) (P : E →L[ℝ] F) (D X : E) : F :=
+  (ρ (X - D))⁻¹ • P (X - D)
+
+/-- The depth of an affine combination is the corresponding affine combination
+of the two endpoint depths. -/
+theorem depth_affineCombination (ρ : E →L[ℝ] ℝ) (D A Q : E) (t : ℝ) :
+    ρ ((1-t) • A + t • Q - D) =
+      (1-t) * ρ (A-D) + t * ρ (Q-D) := by
+  have h : (1-t) • A + t • Q - D = (1-t) • (A-D) + t • (Q-D) := by module
+  rw [h, map_add, map_smul, map_smul]
+  rfl
+
+/-- Every interior point of a segment with positive endpoint depths has
+positive depth. -/
+theorem depth_affineCombination_pos (ρ : E →L[ℝ] ℝ) {D A Q : E} {t : ℝ}
+    (hA : 0 < ρ (A-D)) (hQ : 0 < ρ (Q-D)) (ht : t ∈ Ioo (0:ℝ) 1) :
+    0 < ρ ((1-t) • A + t • Q - D) := by
+  rw [depth_affineCombination]
+  exact add_pos (mul_pos (sub_pos.mpr ht.2) hA) (mul_pos ht.1 hQ)
+
+/-- The exact two positive weights supplied by a change of radial center. -/
+theorem radial_weights (ρ : E →L[ℝ] ℝ) {D A Q : E} {t : ℝ}
+    (hA : 0 < ρ (A-D)) (hQ : 0 < ρ (Q-D)) (ht : t ∈ Ioo (0:ℝ) 1) :
+    let d := ρ ((1-t) • A + t • Q - D)
+    0 < (1-t) * ρ (A-D) / d ∧
+    0 < t * ρ (Q-D) / d ∧
+    (1-t) * ρ (A-D) / d + t * ρ (Q-D) / d = 1 := by
+  dsimp only
+  have hd := depth_affineCombination_pos ρ hA hQ ht
+  refine ⟨div_pos (mul_pos (sub_pos.mpr ht.2) hA) hd,
+    div_pos (mul_pos ht.1 hQ) hd, ?_⟩
+  rw [← add_div, ← depth_affineCombination]
+  exact div_self hd.ne'
+
+/-- Positive radial projection preserves a segment with its exact projective
+weights. The statement holds in any real normed vector spaces. -/
+theorem radialProjection_affineCombination
+    (ρ : E →L[ℝ] ℝ) (P : E →L[ℝ] F) {D A Q : E} {t : ℝ}
+    (hA : 0 < ρ (A-D)) (hQ : 0 < ρ (Q-D)) (ht : t ∈ Ioo (0:ℝ) 1) :
+    radialProjection ρ P D ((1-t) • A + t • Q) =
+      ((1-t) * ρ (A-D) / ρ ((1-t) • A + t • Q-D)) • radialProjection ρ P D A +
+      (t * ρ (Q-D) / ρ ((1-t) • A + t • Q-D)) • radialProjection ρ P D Q := by
+  have hd := depth_affineCombination_pos ρ hA hQ ht
+  have centered : (1-t) • A + t • Q - D = (1-t) • (A-D) + t • (Q-D) := by module
+  have left : ((1-t) * ρ (A-D) / ρ ((1-t) • A + t • Q-D)) * (ρ (A-D))⁻¹ =
+      (ρ ((1-t) • A + t • Q-D))⁻¹ * (1-t) := by
+    field_simp
+  have right : (t * ρ (Q-D) / ρ ((1-t) • A + t • Q-D)) * (ρ (Q-D))⁻¹ =
+      (ρ ((1-t) • A + t • Q-D))⁻¹ * t := by
+    field_simp
+  unfold radialProjection
+  rw [show P ((1-t) • A + t • Q - D) =
+      (1-t) • P (A-D) + t • P (Q-D) by
+    rw [centered, map_add, map_smul, map_smul]]
+  rw [smul_add, smul_smul, smul_smul, smul_smul, smul_smul, left, right]
+
+/-- The direction of a point strictly between `A` and `Q` is interior to any
+convex set that contains the direction of `Q` and contains that of `A` in its
+interior. This is the central geometric step when the return center changes. -/
+theorem change_return_mem_interior
+    (ρ : E →L[ℝ] ℝ) (P : E →L[ℝ] F) {D A Q : E} {t : ℝ} {H : Set F}
+    (hH : Convex ℝ H) (hA : 0 < ρ (A-D)) (hQ : 0 < ρ (Q-D))
+    (ht : t ∈ Ioo (0:ℝ) 1)
+    (inside : radialProjection ρ P D A ∈ interior H)
+    (mem : radialProjection ρ P D Q ∈ H) :
+    radialProjection ρ P D ((1-t) • A + t • Q) ∈ interior H := by
+  rw [radialProjection_affineCombination ρ P hA hQ ht]
+  obtain ⟨ha, hb, hs⟩ := radial_weights ρ hA hQ ht
+  exact hH.combo_interior_self_mem_interior inside mem ha hb.le hs
+
+/-- The preceding statement specialized to the convex hull of projected
+original points. -/
+theorem change_return_mem_hull_interior
+    (ρ : E →L[ℝ] ℝ) (P : E →L[ℝ] F) {D A Q : E} {t : ℝ} {S : Set E}
+    (hA : 0 < ρ (A-D)) (hQ : 0 < ρ (Q-D)) (ht : t ∈ Ioo (0:ℝ) 1)
+    (inside : radialProjection ρ P D A ∈
+      interior (convexHull ℝ (radialProjection ρ P D '' S))) (mem : Q ∈ S) :
+    radialProjection ρ P D ((1-t) • A + t • Q) ∈
+      interior (convexHull ℝ (radialProjection ρ P D '' S)) := by
+  apply change_return_mem_interior ρ P (convex_convexHull ℝ _) hA hQ ht inside
+  exact subset_convexHull ℝ _ (mem_image_of_mem _ mem)
+
+/-- Projection is continuous at every point of positive depth. -/
+theorem continuousAt_radialProjection
+    (ρ : E →L[ℝ] ℝ) (P : E →L[ℝ] F) {D X : E} (hX : 0 < ρ (X-D)) :
+    ContinuousAt (radialProjection ρ P D) X := by
+  unfold radialProjection
+  exact ((ρ.continuous.continuousAt.comp (continuousAt_id.sub continuousAt_const)).inv₀ hX.ne').smul
+    (P.continuous.continuousAt.comp (continuousAt_id.sub continuousAt_const))
+
+/-- Interior hull membership persists while the terminal point moves. -/
+theorem eventually_radialProjection_mem_interior
+    (ρ : E →L[ℝ] ℝ) (P : E →L[ℝ] F) {D X : E} {H : Set F}
+    (hX : 0 < ρ (X-D)) (inside : radialProjection ρ P D X ∈ interior H) :
+    ∀ᶠ Y in 𝓝 X, 0 < ρ (Y-D) ∧ radialProjection ρ P D Y ∈ interior H := by
+  have positive : ∀ᶠ Y in 𝓝 X, 0 < ρ (Y-D) :=
+    (ρ.continuous.continuousAt.comp (continuousAt_id.sub continuousAt_const)).eventually
+      (Ioi_mem_nhds hX)
+  exact positive.and ((continuousAt_radialProjection ρ P hX).eventually
+    (isOpen_interior.mem_nhds inside))
+
+/-- The same perturbation of the return endpoint preserves two hull conditions
+at once. This allows a subsequent finite-center avoidance choice. -/
+theorem change_return_two_hulls_persist
+    (ρ : E →L[ℝ] ℝ) (P : E →L[ℝ] F) {D A Q₁ Q₂ X : E} {t₁ t₂ : ℝ}
+    {S₁ S₂ : Set E}
+    (hA : 0 < ρ (A-D)) (hQ₁ : 0 < ρ (Q₁-D)) (hQ₂ : 0 < ρ (Q₂-D))
+    (ht₁ : t₁ ∈ Ioo (0:ℝ) 1) (ht₂ : t₂ ∈ Ioo (0:ℝ) 1)
+    (eq₁ : X = (1-t₁) • A + t₁ • Q₁) (eq₂ : X = (1-t₂) • A + t₂ • Q₂)
+    (inside₁ : radialProjection ρ P D A ∈ interior (convexHull ℝ (radialProjection ρ P D '' S₁)))
+    (inside₂ : radialProjection ρ P D A ∈ interior (convexHull ℝ (radialProjection ρ P D '' S₂)))
+    (mem₁ : Q₁ ∈ S₁) (mem₂ : Q₂ ∈ S₂) :
+    ∀ᶠ Y in 𝓝 X, 0 < ρ (Y-D) ∧
+      radialProjection ρ P D Y ∈ interior (convexHull ℝ (radialProjection ρ P D '' S₁)) ∧
+      radialProjection ρ P D Y ∈ interior (convexHull ℝ (radialProjection ρ P D '' S₂)) := by
+  have positive : 0 < ρ (X-D) := eq₁ ▸ depth_affineCombination_pos ρ hA hQ₁ ht₁
+  have first : radialProjection ρ P D X ∈ interior (convexHull ℝ (radialProjection ρ P D '' S₁)) := by
+    rw [eq₁]
+    exact change_return_mem_hull_interior ρ P hA hQ₁ ht₁ inside₁ mem₁
+  have second : radialProjection ρ P D X ∈ interior (convexHull ℝ (radialProjection ρ P D '' S₂)) := by
+    rw [eq₂]
+    exact change_return_mem_hull_interior ρ P hA hQ₂ ht₂ inside₂ mem₂
+  filter_upwards [eventually_radialProjection_mem_interior ρ P positive first,
+    eventually_radialProjection_mem_interior ρ P positive second] with Y h₁ h₂
+  exact ⟨h₁.1, h₁.2, h₂.2⟩
+
+
+/-- The differential of radial projection, evaluated along an original arc. -/
+theorem radialProjection_hasDerivAt
+    (ρ : E →L[ℝ] ℝ) (P : E →L[ℝ] F) (D : E)
+    {γ : ℝ → E} {s : ℝ} {v : E} (hγ : HasDerivAt γ v s)
+    (depth : ρ (γ s-D) ≠ 0) :
+    HasDerivAt (fun t => radialProjection ρ P D (γ t))
+      ((ρ (γ s-D))⁻¹ • (P v - ρ v • radialProjection ρ P D (γ s))) s := by
+  have hρ := ρ.hasFDerivAt.comp_hasDerivAt s (hγ.sub_const D)
+  have hP := P.hasFDerivAt.comp_hasDerivAt s (hγ.sub_const D)
+  convert (hρ.inv depth).smul hP using 1
+  · rfl
+  · simp only [radialProjection,Function.comp_apply,Pi.inv_apply,smul_sub,smul_smul,div_eq_mul_inv]
+    module
+
+/-- A projected proper chord lifts to a positive linear combination of its
+original endpoint rays. When both endpoints precede the target in radial
+depth, the coefficient sum exceeds one. -/
+theorem positive_ray_combination
+    (ρ : E →L[ℝ] ℝ) (P : E →L[ℝ] F)
+    (chart : Function.Injective (fun x => (ρ x,P x)))
+    {D A B R : E} {t : ℝ}
+    (ha : 0 < ρ (A-D)) (hb : 0 < ρ (B-D)) (hr : 0 < ρ (R-D))
+    (beforeA : ρ (A-D) < ρ (R-D)) (beforeB : ρ (B-D) < ρ (R-D))
+    (ht : t ∈ Ioo (0:ℝ) 1)
+    (hit : radialProjection ρ P D R =
+      (1-t) • radialProjection ρ P D A + t • radialProjection ρ P D B) :
+    ∃ c d : ℝ, 0 < c ∧ 0 < d ∧ 1 < c+d ∧
+      R-D = c • (A-D)+d • (B-D) := by
+  let c := ρ (R-D)*(1-t)/ρ (A-D)
+  let d := ρ (R-D)*t/ρ (B-D)
+  have cp : 0 < c := div_pos (mul_pos hr (sub_pos.mpr ht.2)) ha
+  have dp : 0 < d := div_pos (mul_pos hr ht.1) hb
+  have cl : 1-t<c := by
+    apply (lt_div_iff₀ ha).mpr
+    nlinarith only [mul_pos (sub_pos.mpr ht.2) (sub_pos.mpr beforeA)]
+  have dl : t<d := by
+    apply (lt_div_iff₀ hb).mpr
+    nlinarith only [mul_pos ht.1 (sub_pos.mpr beforeB)]
+  refine ⟨c,d,cp,dp,by linarith,?_⟩
+  apply chart
+  apply Prod.ext
+  · change ρ (R-D)=ρ (c • (A-D)+d • (B-D))
+    simp only [map_add,map_smul,smul_eq_mul]
+    dsimp [c,d]
+    field_simp
+    ring
+  · change P (R-D)=P (c • (A-D)+d • (B-D))
+    rw [map_add,map_smul,map_smul]
+    have eq := congrArg (fun Z : F => ρ (R-D) • Z) hit
+    simp only [radialProjection,smul_add,smul_smul,mul_inv_cancel₀ hr.ne',one_smul] at eq
+    simpa only [c,d,div_eq_mul_inv,mul_assoc] using eq
+
+/-- Positive ray coefficients whose sum exceeds one give a proper chord
+intersection on the open return, with explicit parameters. -/
+theorem chord_of_positive_ray_combination {D A B R : E} {c d : ℝ}
+    (hc : 0<c) (hd : 0<d) (total : 1<c+d)
+    (hit : R-D=c • (A-D)+d • (B-D)) :
+    ∃ t∈Ioo (0:ℝ) 1, ∃ r∈Ioo (0:ℝ) 1,
+      (1-t) • A+t • B = (1-r) • D+r • R := by
+  have pos := add_pos hc hd
+  let t := d/(c+d)
+  let r := 1/(c+d)
+  have left : 1-t=c/(c+d) := by dsimp [t]; field_simp; ring
+  refine ⟨t,⟨div_pos hd pos,(div_lt_one pos).mpr (by linarith)⟩,
+    r,⟨div_pos one_pos pos,(div_lt_one pos).mpr total⟩,?_⟩
+  apply (sub_left_inj (a:=D)).mp
+  calc
+    (1-t) • A+t • B-D = (1-t) • (A-D)+t • (B-D) := by module
+    _ = r • (c • (A-D)+d • (B-D)) := by
+      rw [left]
+      dsimp [t,r]
+      simp only [smul_add,smul_smul,div_eq_mul_inv,one_mul]
+      module
+    _ = r • (R-D) := by rw [hit]
+    _ = (1-r) • D+r • R-D := by module
+
+/-- The vector before normalization is its positive depth times its radial
+projection. -/
+theorem depth_smul_projection (ρ : E →L[ℝ] ℝ) (P : E →L[ℝ] F)
+    {D X : E} (hx : ρ (X-D) ≠ 0) :
+    ρ (X-D) • radialProjection ρ P D X = P (X-D) := by
+  simp only [radialProjection,smul_smul,mul_inv_cancel₀ hx,one_smul]
+
+/-- Independent projected chord and tangent directions give independent
+original endpoint rays and original tangent direction. -/
+theorem independent_rays_of_projected_tangent
+    (ρ : E →L[ℝ] ℝ) (P : E →L[ℝ] F)
+    {D A B v : E} {dp : F}
+    (ha : ρ (A-D) ≠ 0) (hb : ρ (B-D) ≠ 0)
+    (derivative : dp=(ρ (A-D))⁻¹ •
+      (P v-ρ v • radialProjection ρ P D A))
+    (ind : LinearIndependent ℝ
+      ![radialProjection ρ P D B-radialProjection ρ P D A,dp]) :
+    LinearIndependent ℝ ![A-D,B-D,v] := by
+  let T : E →L[ℝ] F := P - ρ.smulRight (radialProjection ρ P D A)
+  have formula (X : E) : T X=P X-ρ X • radialProjection ρ P D A := rfl
+  have ta : T (A-D)=0 := by rw [formula,depth_smul_projection ρ P ha,sub_self]
+  have tb : T (B-D)=ρ (B-D) •
+      (radialProjection ρ P D B-radialProjection ρ P D A) := by
+    rw [formula,smul_sub,depth_smul_projection ρ P hb]
+  have tv : T v=ρ (A-D) • dp := by
+    rw [derivative,smul_smul,mul_inv_cancel₀ ha,one_smul,formula]
+  apply Fintype.linearIndependent_iff.mpr
+  intro k eq i
+  have mapped := congrArg T eq
+  simp only [Fin.sum_univ_three,map_add,map_smul,map_zero] at mapped
+  change k 0 • T (A-D)+k 1 • T (B-D)+k 2 • T v=0 at mapped
+  rw [ta,tb,tv,smul_zero,zero_add,smul_smul,smul_smul] at mapped
+  have kill := Fintype.linearIndependent_iff.mp ind
+    ![k 1*ρ (B-D),k 2*ρ (A-D)] (by simpa [Fin.sum_univ_two] using mapped)
+  have k1 : k 1=0 := (mul_eq_zero.mp (kill 0)).resolve_right hb
+  have k2 : k 2=0 := (mul_eq_zero.mp (kill 1)).resolve_right ha
+  have depth := congrArg ρ eq
+  simp only [Fin.sum_univ_three,map_add,map_smul,map_zero] at depth
+  change k 0*ρ (A-D)+k 1*ρ (B-D)+k 2*ρ v=0 at depth
+  rw [k1,k2,zero_mul,zero_mul,add_zero,add_zero] at depth
+  have k0 : k 0=0 := (mul_eq_zero.mp depth).resolve_right ha
+  fin_cases i <;> assumption
+
+/-- Replacing two independent rays by their positive return combination and
+chord direction preserves independence with the tangent. -/
+theorem independent_return_chord {D A B R v : E} {c d : ℝ}
+    (total : c+d ≠ 0) (hit : R-D=c • (A-D)+d • (B-D))
+    (ind : LinearIndependent ℝ ![A-D,B-D,v]) :
+    LinearIndependent ℝ ![R-D,B-A,v] := by
+  apply Fintype.linearIndependent_iff.mpr
+  intro k eq i
+  have combo : (k 0*c-k 1) • (A-D)+(k 0*d+k 1) • (B-D)+k 2 • v=0 := by
+    calc
+      _ = k 0 • (R-D)+k 1 • (B-A)+k 2 • v := by rw [hit]; module
+      _ = 0 := by simpa [Fin.sum_univ_three] using eq
+  have kill := Fintype.linearIndependent_iff.mp ind ![k 0*c-k 1,k 0*d+k 1,k 2]
+    (by simpa [Fin.sum_univ_three] using combo)
+  have e0 : k 0*c-k 1=0 := kill 0
+  have e1 : k 0*d+k 1=0 := kill 1
+  have k2 : k 2=0 := kill 2
+  have times : k 0*(c+d)=0 := by linarith only [e0,e1]
+  have k0 : k 0=0 := (mul_eq_zero.mp times).resolve_right total
+  have k1 : k 1=0 := by rw [k0] at e1; simpa using e1
+  fin_cases i <;> assumption
+
+end
+end Intrexagon.ContactOrder

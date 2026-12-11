@@ -1,0 +1,59 @@
+{
+  "status": "LEAN_4_36_TARGET_BUILDS_PASS",
+  "scope": "Three global-preparation components; unconditional main theorem not claimed",
+  "modules": [
+    {
+      "module": "Intrexagon.FixedReturn.PreparationCones",
+      "file": "Trexagon/Intrexagon/FixedReturn/PreparationCones.lean",
+      "sha256": "cb01757b561ece22e29b97ef5d703a7498bb495acd22cb089b37f56ddc85579c",
+      "lines": 262,
+      "source_public_theorems": [
+        "available_of_unsupported_window",
+        "station_order_before_late_contacts",
+        "unsupported_windows_before_late_contacts",
+        "common_fixed_return_cone_budget",
+        "uniform_source_window_cone_clearance",
+        "contact_windows_protect_previous_chords"
+      ],
+      "source_private_theorem_count": 1,
+      "log": "evidence_round3/preparation-cones-lake.log",
+      "lake_build_pass": true
+    },
+    {
+      "module": "Intrexagon.FixedReturn.PreparationReturn",
+      "file": "Trexagon/Intrexagon/FixedReturn/PreparationReturn.lean",
+      "sha256": "4af911636ae211972b5ebbcb9ff8647b6c1d353edbc8c508dfbc0521dad9b9b0",
+      "lines": 142,
+      "source_public_theorems": [
+        "dense_return_centers",
+        "line_clear",
+        "no_contact",
+        "dense_partners",
+        "choose_return_center_in_interval",
+        "choose_return_center_near",
+        "exposed_transition_with_generic_returns"
+      ],
+      "source_private_theorem_count": 1,
+      "log": "evidence_round3/preparation-return-lake.log",
+      "lake_build_pass": true
+    },
+    {
+      "module": "Intrexagon.FixedReturn.PreparationPlanes",
+      "file": "Trexagon/Intrexagon/FixedReturn/PreparationPlanes.lean",
+      "sha256": "1f2e50f8397224c2b30eeefe7d2271693d4baa3f80fbb7c775a13a0b55e52832",
+      "lines": 418,
+      "source_public_theorems": [
+        "derivative_eq_of_original_point_eq",
+        "ReturnCenter.no_parallel_at_line_hit",
+        "ReturnCenter.countable_bad_cutting_points",
+        "ReturnCenter.dense_anchored_good_cuts",
+        "ReturnCenter.choose_cutting_points",
+        "countable_height_critical_sources",
+        "ReturnCenter.choose_cutting_points_with_heights"
+      ],
+      "source_private_theorem_count": 7,
+      "log": "evidence_round3/preparation-planes-final-lake.log",
+      "lake_build_pass": true
+    }
+  ]
+}

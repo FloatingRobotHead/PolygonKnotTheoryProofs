@@ -1,0 +1,176 @@
+module
+
+public import KnotRemanence.Cancellation
+public import KnotRemanence.Counting
+public import KnotRemanence.Compression
+public import KnotRemanence.Reconstruction
+public import KnotRemanence.ArrowSupport
+public import KnotRemanence.FiniteType
+public import KnotRemanence.Geometry
+public import KnotRemanence.GaussLocality
+public import KnotRemanence.CandidateSegments
+public import KnotRemanence.CyclicDeletion
+public import KnotRemanence.PolygonDeletion
+public import KnotRemanence.PolygonSimplicity
+public import KnotRemanence.ProtectedSelection
+public import KnotRemanence.AnalyticEvents
+public import KnotRemanence.AnalyticPathGeometry
+public import KnotRemanence.LocalCrossings
+public import KnotRemanence.AnchorSelection
+public import KnotRemanence.CoordinatePaths
+public import KnotRemanence.AnalyticDensity
+public import KnotRemanence.SpatialWitness
+public import KnotRemanence.GenericPolygons
+public import KnotRemanence.PlaneSections
+public import KnotRemanence.DoubleEvents
+public import KnotRemanence.TangentPlanes
+public import KnotRemanence.DimensionProjection
+public import KnotRemanence.BadConfigurations
+public import KnotRemanence.EventsOutsideBad
+public import KnotRemanence.FiniteContact
+public import KnotRemanence.RegularLevelDimension
+public import KnotRemanence.ScalarRegularLevels
+public import KnotRemanence.AnalyticFiberDimension
+public import KnotRemanence.IndependentFiberDimension
+public import KnotRemanence.PlaneIncidenceDimension
+public import KnotRemanence.TangentIncidenceDimension
+public import KnotRemanence.CoplanarityFiberDimension
+
+public import KnotRemanence.OrderedSourcePaths
+
+public import KnotRemanence.PolygonEmbedding
+public import KnotRemanence.ClosedSourceEmbedding
+public import KnotRemanence.EmbeddingIsotopy
+public import KnotRemanence.AmbientIsotopy
+public import KnotRemanence.SmallAmbientMotion
+public import KnotRemanence.WallFreeIsotopy
+public import KnotRemanence.CollisionSupport
+
+public import KnotRemanence.PolygonCircle
+public import KnotRemanence.ClosedSourceParameters
+public import KnotRemanence.PolygonDisplacement
+public import KnotRemanence.AmbientPolygonMotion
+public import KnotRemanence.AmbientMotionGluing
+public import KnotRemanence.CrossingCoordinates
+public import KnotRemanence.PolygonCrossing
+public import KnotRemanence.PolygonEvent
+public import KnotRemanence.DeletionCrossing
+public import KnotRemanence.CrossingIsolation
+public import KnotRemanence.CircleCrossing
+
+public import KnotRemanence.SubdiagramInversion
+public import KnotRemanence.GPVReduction
+public import KnotRemanence.GPVExtension
+public import KnotRemanence.GPVLocalMoves
+public import KnotRemanence.GPVTermination
+public import KnotRemanence.MixedGaussDiagrams
+public import KnotRemanence.DescendingGauss
+public import KnotRemanence.ResolutionCutoff
+public import KnotRemanence.GPVWeights
+public import KnotRemanence.GPVCompression
+
+public import KnotRemanence.GPVFirstBad
+public import KnotRemanence.GPVArrowDescent
+public import KnotRemanence.GPVChordPullGeometry
+public import KnotRemanence.ChordGraphGeometry
+public import KnotRemanence.ActiveGauss
+public import KnotRemanence.GPVActivePackets
+public import KnotRemanence.GPVPacketDescent
+public import KnotRemanence.DescendingHeightLift
+public import KnotRemanence.DescendingChordTree
+
+public import KnotRemanence.AxialGauss
+public import KnotRemanence.AxialStability
+public import KnotRemanence.AxialTripleAvoidance
+public import KnotRemanence.GenericGaussAxis
+public import KnotRemanence.AxialCandidateDiagrams
+public import KnotRemanence.GaussAxisPairGeometry
+public import KnotRemanence.GaussAxisTripleGeometry
+public import KnotRemanence.DeletionLinearOrder
+public import KnotRemanence.NumberedDeletionGauss
+public import KnotRemanence.PolygonGaussEvent
+public import KnotRemanence.DeletionGaussCompleteness
+public import KnotRemanence.GeometricGaussCancellation
+public import KnotRemanence.PolygonGaussSigns
+public import KnotRemanence.GPVFreshLabels
+public import KnotRemanence.GPVPlacedPacket
+public import KnotRemanence.DescendingLiftIsotopy
+
+public import KnotRemanence.ChordApproximationBounds
+public import KnotRemanence.UniformChordInterpolation
+public import KnotRemanence.NumberedPolygons
+public import KnotRemanence.InscribedApproximation
+public import KnotRemanence.OrderedDeletionWitnesses
+public import KnotRemanence.ArbitraryProtectedSelection
+public import KnotRemanence.OrderedGaussCompression
+public import KnotRemanence.OrderedMotionValues
+public import KnotRemanence.OrderedSourceCompression
+public import KnotRemanence.PolygonEdgeSubdivision
+public import KnotRemanence.ClosingEdgePadding
+public import KnotRemanence.AnalyticPolygonPadding
+public import KnotRemanence.AnalyticKnotRemanence
+
+public import KnotRemanence.GPVGapReduction
+public import KnotRemanence.GPVGapPlacement
+public import KnotRemanence.GPVPullOrder
+public import KnotRemanence.GPVPositionedReduction
+public import KnotRemanence.GPVPositionedGauss
+
+public import KnotRemanence.DescendingLayerIsotopy
+public import KnotRemanence.DescendingPlanarCore
+public import KnotRemanence.DescendingNoChords
+public import KnotRemanence.DescendingLayeredForms
+public import KnotRemanence.DescendingAlignedShadows
+public import KnotRemanence.DescendingParameters
+public import KnotRemanence.DescendingCoreComparison
+public import KnotRemanence.GPVTerminalTable
+
+public import KnotRemanence.LongCutInversion
+public import KnotRemanence.LongCutSphere
+public import KnotRemanence.LongCutSigns
+public import KnotRemanence.LongCutClock
+public import KnotRemanence.LongCutSphereRotation
+public import KnotRemanence.LongCutAmbient
+public import KnotRemanence.LongCutCurve
+public import KnotRemanence.LongCutGauss
+public import KnotRemanence.LongCutChoice
+public import KnotRemanence.LongCutCompactIsotopy
+public import KnotRemanence.LongCutClosure
+public import KnotRemanence.LongCutFrame
+
+public import KnotRemanence.PolygonPeriodic
+public import KnotRemanence.PolygonProjectionVisits
+public import KnotRemanence.AxialLongFrame
+public import KnotRemanence.AxialLongFrameGeometry
+public import KnotRemanence.PolygonLongCut
+public import KnotRemanence.RegularSliceLongCut
+public import KnotRemanence.PolygonLongCutData
+public import KnotRemanence.PolygonLongCutSigns
+public import KnotRemanence.PolygonTraversalOrder
+public import KnotRemanence.DeletionCutOrder
+public import KnotRemanence.DeletionCutVisits
+public import KnotRemanence.DescendingStripAlignment
+public import KnotRemanence.DescendingGraphAlignment
+public import KnotRemanence.DescendingGraphOrder
+public import KnotRemanence.DescendingCrossingChart
+public import KnotRemanence.DescendingGraphComparison
+public import KnotRemanence.GPVActiveArrow
+public import KnotRemanence.ResolutionTransport
+public import KnotRemanence.SingularResolutionValue
+public import KnotRemanence.SmoothCrossingResolution
+public import KnotRemanence.SignedHeightIsotopy
+public import KnotRemanence.SmoothResolutionFamily
+public import KnotRemanence.ResolutionClosure
+public import KnotRemanence.CutCollisionExhaustion
+public import KnotRemanence.PolygonResolutionRealization
+public import KnotRemanence.OrderZeroBoundary
+public import KnotRemanence.LongDiagramRemanence
+public import KnotRemanence.DescendingTransverseGerms
+public import KnotRemanence.DescendingCrossingNeighborhoods
+
+
+/-!
+The geometric 4d remanence proof, including exact vertex padding, is assembled in
+`analytic_circle_4d_remanence`. It takes the bounded Gauss formula on regular
+polygon diagrams as an explicit hypothesis. See STATUS.md.
+-/

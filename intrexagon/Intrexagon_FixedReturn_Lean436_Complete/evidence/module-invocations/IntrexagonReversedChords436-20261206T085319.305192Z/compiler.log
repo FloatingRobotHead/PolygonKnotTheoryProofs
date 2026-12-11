@@ -1,0 +1,42 @@
+IntrexagonReversedChords436.lean:224:14: warning: This simp argument is unused:
+  finrank_euclideanSpace_fin
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+IntrexagonReversedChords436.lean:380:4: error: Type mismatch: After simplification, term
+  OpenPartialHomeomorph.left_inv H (HasStrictFDerivAt.mem_toOpenPartialHomeomorph_source hd)
+ has type
+  ↑H.symm (↑H s) = s
+but is expected to have type
+  ↑H.symm 0 = s
+IntrexagonReversedChords436.lean:382:4: error: Type mismatch: After simplification, term
+  HasStrictDerivAt.continuousAt (HasStrictDerivAt.to_localInverse hh nz)
+ has type
+  @ContinuousAt ℝ ℝ PseudoMetricSpace.toUniformSpace.toTopologicalSpace
+    PseudoMetricSpace.toUniformSpace.toTopologicalSpace (HasStrictDerivAt.localInverse h q s hh nz) 0
+but is expected to have type
+  @ContinuousAt ℝ ℝ PseudoMetricSpace.toUniformSpace.toTopologicalSpace
+    PseudoMetricSpace.toUniformSpace.toTopologicalSpace (↑H.symm) 0
+IntrexagonReversedChords436.lean:384:2: error: Type mismatch: After simplification, term
+  HasStrictFDerivAt.eventually_right_inverse hd
+ has type
+  @Filter.Eventually ℝ
+    (fun y =>
+      h (HasStrictFDerivAt.localInverse h ((ContinuousLinearEquiv.unitsEquivAut ℝ) (Units.mk0 q nz)) s hd y) = y)
+    (𝓝 0)
+but is expected to have type
+  @Filter.Eventually ℝ (fun t => h (↑H.symm t) = t) (𝓝 0)
+IntrexagonReversedChords436.lean:401:30: error: Type mismatch
+  ContDiff.comp (ContinuousLinearMap.contDiff ?m.132) smooth
+has type
+  ContDiff ℝ 1 (⇑?m.132 ∘ γ)
+but is expected to have type
+  ContDiff ℝ 1 y
+IntrexagonReversedChords436.lean:402:30: error: Type mismatch
+  ContDiff.comp (ContinuousLinearMap.contDiff ?m.171) smooth
+has type
+  ContDiff ℝ 1 (⇑?m.171 ∘ γ)
+but is expected to have type
+  ContDiff ℝ 1 z

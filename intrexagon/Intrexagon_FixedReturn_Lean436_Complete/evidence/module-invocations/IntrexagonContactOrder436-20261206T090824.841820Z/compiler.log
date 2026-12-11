@@ -1,0 +1,115 @@
+IntrexagonContactOrder436.lean:614:24: error: linarith failed to find a contradiction
+case h1
+E : Type u_1
+inst✝¹ : NormedAddCommGroup E
+inst✝ : NormedSpace ℝ E
+D A B R v : E
+t r : ℝ
+hr : r ≠ 0
+hit : (1 - t) • A + t • B = (1 - r) • D + r • R
+ind : LinearIndependent ℝ ![R - D, B - A, v]
+centered : (1 - t) • (A - D) + t • (B - D) = r • (R - D)
+first : A - D = r • (R - D) - t • (B - A)
+second : B - D = r • (R - D) + (1 - t) • (B - A)
+k : Fin (Nat.succ 0).succ.succ → ℝ
+eq : ∑ i, k i • ![A - D, B - D, v] i = 0
+i : Fin (Nat.succ 0).succ.succ
+combo : (r * (k 0 + k 1)) • (R - D) + (-t * k 0 + (1 - t) * k 1) • (B - A) + k 2 • v = 0
+kill : ∀ (i : Fin (Nat.succ 0).succ.succ), ![r * (k 0 + k 1), -t * k 0 + (1 - t) * k 1, k 2] i = 0
+sum : k 0 + k 1 = 0
+relation : -t * k 0 + (1 - t) * k 1 = 0
+a✝ : k 0 < 0
+⊢ False
+failed
+IntrexagonContactOrder436.lean:665:49: error: linarith failed to find a contradiction
+K : AnalyticKnot
+nonplanar : ¬LiesInPlane K
+ρ : Space →L[ℝ] ℝ
+P : Space →L[ℝ] ℂ
+chart : Function.Bijective fun x => (ρ x, P x)
+D R : Space
+a b u v t r : ℝ
+ab : a < b
+positive : ∀ s ∈ Icc a b, 0 < ρ (K.curve s - D)
+hu : u ∈ Ioo a b
+hv : v ∈ Icc a b
+ht : t ∈ Ioo 0 1
+hr : 0 < r
+hit : edge (K.curve u) (K.curve v) t = edge D R r
+trans : LinearIndependent ℝ ![R - D, K.curve v - K.curve u, deriv K.curve u]
+f : ℝ → ℂ := fun s => radialProjection ρ P D (K.curve s)
+ucc : u ∈ Icc a b
+hdepth : 0 < r * ρ (R - D)
+positiveR : 0 < ρ (R - D)
+rays : LinearIndependent ℝ ![K.curve u - D, K.curve v - D, deriv K.curve u]
+derivative :
+  deriv (fun t => radialProjection ρ P D (K.curve t)) u =
+    (ρ (K.curve u - D))⁻¹ • (P (deriv K.curve u) - ρ (deriv K.curve u) • radialProjection ρ P D (K.curve u))
+projected :
+  LinearIndependent ℝ
+    ![radialProjection ρ P D (K.curve v) - radialProjection ρ P D (K.curve u),
+      deriv (fun t => radialProjection ρ P D (K.curve t)) u]
+full : (interior ((convexHull ℝ) ((fun s => (ρ (K.curve s - D))⁻¹ • P (K.curve s - D)) '' Icc a b))).Nonempty
+analytic : AnalyticOnNhd ℝ f (Icc a b)
+pa : 0 < (1 - t) * ρ (K.curve u - D) / ρ ((1 - t) • K.curve u + t • K.curve v - D)
+pb : 0 < t * ρ (K.curve v - D) / ρ ((1 - t) • K.curve u + t • K.curve v - D)
+total :
+  (1 - t) * ρ (K.curve u - D) / ρ ((1 - t) • K.curve u + t • K.curve v - D) +
+      t * ρ (K.curve v - D) / ρ ((1 - t) • K.curve u + t • K.curve v - D) =
+    1
+identity :
+  radialProjection ρ P D R =
+    ((1 - t) * ρ (K.curve u - D) / ρ ((1 - t) • K.curve u + t • K.curve v - D)) • radialProjection ρ P D (K.curve u) +
+      (t * ρ (K.curve v - D) / ρ ((1 - t) • K.curve u + t • K.curve v - D)) • radialProjection ρ P D (K.curve v)
+β : ℝ := t * ρ (K.curve v - D) / ρ (edge (K.curve u) (K.curve v) t - D)
+a✝ : 1 ≤ t * ρ (K.curve v - D) / ρ (edge (K.curve u) (K.curve v) t - D)
+⊢ False
+failed
+IntrexagonContactOrder436.lean:669:6: error: linarith failed to find a contradiction
+case h1
+K : AnalyticKnot
+nonplanar : ¬LiesInPlane K
+ρ : Space →L[ℝ] ℝ
+P : Space →L[ℝ] ℂ
+chart : Function.Bijective fun x => (ρ x, P x)
+D R : Space
+a b u v t r : ℝ
+ab : a < b
+positive : ∀ s ∈ Icc a b, 0 < ρ (K.curve s - D)
+hu : u ∈ Ioo a b
+hv : v ∈ Icc a b
+ht : t ∈ Ioo 0 1
+hr : 0 < r
+hit : edge (K.curve u) (K.curve v) t = edge D R r
+trans : LinearIndependent ℝ ![R - D, K.curve v - K.curve u, deriv K.curve u]
+f : ℝ → ℂ := fun s => radialProjection ρ P D (K.curve s)
+ucc : u ∈ Icc a b
+hdepth : 0 < r * ρ (R - D)
+positiveR : 0 < ρ (R - D)
+rays : LinearIndependent ℝ ![K.curve u - D, K.curve v - D, deriv K.curve u]
+derivative :
+  deriv (fun t => radialProjection ρ P D (K.curve t)) u =
+    (ρ (K.curve u - D))⁻¹ • (P (deriv K.curve u) - ρ (deriv K.curve u) • radialProjection ρ P D (K.curve u))
+projected :
+  LinearIndependent ℝ
+    ![radialProjection ρ P D (K.curve v) - radialProjection ρ P D (K.curve u),
+      deriv (fun t => radialProjection ρ P D (K.curve t)) u]
+full : (interior ((convexHull ℝ) ((fun s => (ρ (K.curve s - D))⁻¹ • P (K.curve s - D)) '' Icc a b))).Nonempty
+analytic : AnalyticOnNhd ℝ f (Icc a b)
+pa : 0 < (1 - t) * ρ (K.curve u - D) / ρ ((1 - t) • K.curve u + t • K.curve v - D)
+pb : 0 < t * ρ (K.curve v - D) / ρ ((1 - t) • K.curve u + t • K.curve v - D)
+total :
+  (1 - t) * ρ (K.curve u - D) / ρ ((1 - t) • K.curve u + t • K.curve v - D) +
+      t * ρ (K.curve v - D) / ρ ((1 - t) • K.curve u + t • K.curve v - D) =
+    1
+identity :
+  radialProjection ρ P D R =
+    ((1 - t) * ρ (K.curve u - D) / ρ ((1 - t) • K.curve u + t • K.curve v - D)) • radialProjection ρ P D (K.curve u) +
+      (t * ρ (K.curve v - D) / ρ ((1 - t) • K.curve u + t • K.curve v - D)) • radialProjection ρ P D (K.curve v)
+β : ℝ := t * ρ (K.curve v - D) / ρ (edge (K.curve u) (K.curve v) t - D)
+beta : β ∈ Ioo 0 1
+a✝ :
+  1 - t * ρ (K.curve v - D) / ρ (edge (K.curve u) (K.curve v) t - D) <
+    (1 - t) * ρ (K.curve u - D) / ρ (edge (K.curve u) (K.curve v) t - D)
+⊢ False
+failed

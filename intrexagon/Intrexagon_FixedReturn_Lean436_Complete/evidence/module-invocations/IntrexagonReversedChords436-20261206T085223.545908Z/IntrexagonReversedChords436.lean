@@ -1,0 +1,373 @@
+import TrexagonDirectSamplingEndpoint
+import Mathlib.Analysis.Calculus.LocalExtr.Basic
+import Mathlib.Analysis.Calculus.InverseFunctionTheorem.Deriv
+
+/-!
+# Two reversed chords
+
+In affine coordinates with return on the X-axis, the earlier chord is farther
+along the return than the later chord. Nine chamber determinants are strictly
+positive at this configuration. The only two zero determinants become positive
+when the upper endpoint of the earlier chord moves to positive Z and the lower
+endpoint of the later chord moves to negative Y. Those moves can be selected
+independently and simultaneously. All six resulting vertices remain on the
+original curve in their original cyclic order.
+-/
+
+namespace Intrexagon.ReversedChords
+
+open Set Filter Trefoil Trefoil.DirectSampling
+open scoped Topology
+noncomputable section
+
+/-- The six vertices before moving the two transverse endpoints. -/
+def baseVertices (b c d am ap bmLen bpLen : ℝ) : Fin 6 → Space :=
+  ![!₂[0,0,0], !₂[c,-am,0], !₂[c,ap,0], !₂[b,0,-bmLen], !₂[b,0,bpLen], !₂[d,0,0]]
+
+/-- The same list with only `C₊` and `B₋` varying. -/
+def movingVertices (b c d am bpLen : ℝ) (p : Space × Space) : Fin 6 → Space :=
+  ![!₂[0,0,0], !₂[c,-am,0], p.1, p.2, !₂[b,0,bpLen], !₂[d,0,0]]
+
+private def baseMinor (b c d am ap bmLen bpLen : ℝ) : Minor → ℝ
+  | .frame => am * bpLen * d
+  | .early₁ => ap * bpLen * d
+  | .early₂ => 0
+  | .early₃ => (am+ap) * bpLen * c
+  | .early₄ => (am+ap) * bpLen * (d-c)
+  | .late₁ => 0
+  | .late₂ => am * bmLen * d
+  | .late₃ => am * b * (bmLen+bpLen)
+  | .late₄ => am * (d-b) * (bmLen+bpLen)
+  | .cross => ap * bmLen * d
+  | .height => (c-b) * (am+ap) * (bmLen+bpLen)
+
+private theorem base_minor (b c d am ap bmLen bpLen : ℝ) (j : Minor) :
+    signedMinor (homogeneous (baseVertices b c d am ap bmLen bpLen)) j =
+      baseMinor b c d am ap bmLen bpLen j := by
+  cases j <;>
+    simp [signedMinor, homogeneous, affineRow, baseVertices, baseMinor,
+      det4, longitudinal, transverse] <;> ring
+
+private theorem nine_base_minors_positive {b c d am ap bmLen bpLen : ℝ}
+    (hb : 0 < b) (hbc : b < c) (hcd : c < d)
+    (ham : 0 < am) (hap : 0 < ap) (hbm : 0 < bmLen) (hbp : 0 < bpLen)
+    {j : Minor} (h₁ : j ≠ .early₂) (h₂ : j ≠ .late₁) :
+    0 < signedMinor (homogeneous (baseVertices b c d am ap bmLen bpLen)) j := by
+  rw [base_minor]
+  have hc : 0 < c := hb.trans hbc
+  have hd : 0 < d := hc.trans hcd
+  have hdc : 0 < d-c := sub_pos.mpr hcd
+  have hdb : 0 < d-b := sub_pos.mpr (hbc.trans hcd)
+  have hcb : 0 < c-b := sub_pos.mpr hbc
+  cases j <;> simp_all only [baseMinor, ne_eq, not_true_eq_false] <;> positivity
+
+private theorem moving_minor_continuous (b c d am bpLen : ℝ) (j : Minor) :
+    Continuous (fun p : Space × Space =>
+      signedMinor (homogeneous (movingVertices b c d am bpLen p)) j) := by
+  cases j <;>
+    simp only [signedMinor, homogeneous, affineRow, movingVertices, det4,
+      longitudinal, transverse, Matrix.cons_val_zero, Matrix.cons_val_one,
+      Matrix.cons_val] <;> fun_prop
+
+/-- The two determinants that vanish in the unmoved configuration depend only
+on the intended transverse sides, even when the other coordinates move. -/
+theorem opening_minors (b c d am bpLen : ℝ) (C B : Space) :
+    signedMinor (homogeneous (movingVertices b c d am bpLen (C,B))) .early₂ =
+      am * d * C 2 ∧
+    signedMinor (homogeneous (movingVertices b c d am bpLen (C,B))) .late₁ =
+      -(bpLen * d * B 1) := by
+  constructor <;>
+    simp [signedMinor, homogeneous, affineRow, movingVertices, det4,
+      longitudinal, transverse] <;> ring
+
+/-- Near the crossed-chord configuration, choosing the two indicated sides
+opens all three strict piercings at once. -/
+theorem chamberSigns_near_reversed_chords {b c d am ap bmLen bpLen : ℝ}
+    (hb : 0 < b) (hbc : b < c) (hcd : c < d)
+    (ham : 0 < am) (hap : 0 < ap) (hbm : 0 < bmLen) (hbp : 0 < bpLen) :
+    ∀ᶠ p : Space × Space in 𝓝 (!₂[c,ap,0], !₂[b,0,-bmLen]),
+      0 < p.1 2 → p.2 1 < 0 →
+      ChamberSigns 1 (homogeneous (movingVertices b c d am bpLen p)) := by
+  have each (j : Minor) : ∀ᶠ p : Space × Space in 𝓝 (!₂[c,ap,0], !₂[b,0,-bmLen]),
+      j ≠ .early₂ → j ≠ .late₁ →
+      0 < signedMinor (homogeneous (movingVertices b c d am bpLen p)) j := by
+    by_cases h₁ : j = .early₂
+    · simp [h₁]
+    by_cases h₂ : j = .late₁
+    · simp [h₂]
+    have hp := nine_base_minors_positive hb hbc hcd ham hap hbm hbp h₁ h₂
+    exact ((moving_minor_continuous b c d am bpLen j).tendsto
+      ((!₂[c,ap,0] : Space), (!₂[b,0,-bmLen] : Space))).eventually_const_lt hp |>.mono
+      (fun _ h _ _ => h)
+  filter_upwards [each .frame, each .early₁, each .early₃, each .early₄,
+    each .late₂, each .late₃, each .late₄, each .cross, each .height]
+    with p h0 h1 h3 h4 h6 h7 h8 h9 h10
+  intro cp bn j
+  have hd : 0 < d := hb.trans (hbc.trans hcd)
+  have ho := opening_minors b c d am bpLen p.1 p.2
+  change 0 < 1 * signedMinor (homogeneous (movingVertices b c d am bpLen p)) j
+  rw [one_mul]
+  cases j
+  · exact h0 (by decide) (by decide)
+  · exact h1 (by decide) (by decide)
+  · rw [ho.1]; exact mul_pos (mul_pos ham hd) cp
+  · exact h3 (by decide) (by decide)
+  · exact h4 (by decide) (by decide)
+  · rw [ho.2]; exact neg_pos.mpr (mul_neg_of_pos_of_neg (mul_pos hbp hd) bn)
+  · exact h6 (by decide) (by decide)
+  · exact h7 (by decide) (by decide)
+  · exact h8 (by decide) (by decide)
+  · exact h9 (by decide) (by decide)
+  · exact h10 (by decide) (by decide)
+
+/-- A transverse scalar function takes positive values arbitrarily nearby. -/
+theorem frequently_pos_of_deriv_ne_zero {f : ℝ → ℝ} {x : ℝ}
+    (hz : f x = 0) (hn : deriv f x ≠ 0) : ∃ᶠ y in 𝓝 x, 0 < f y := by
+  by_contra h
+  have hh : ∀ᶠ y in 𝓝 x, f y ≤ f x := by
+    filter_upwards [not_frequently.mp h] with y hy
+    rw [hz]
+    exact le_of_not_gt hy
+  exact hn (show IsLocalMax f x from hh).deriv_eq_zero
+
+/-- A transverse scalar function takes negative values arbitrarily nearby. -/
+theorem frequently_neg_of_deriv_ne_zero {f : ℝ → ℝ} {x : ℝ}
+    (hz : f x = 0) (hn : deriv f x ≠ 0) : ∃ᶠ y in 𝓝 x, f y < 0 := by
+  by_contra h
+  have hh : ∀ᶠ y in 𝓝 x, f x ≤ f y := by
+    filter_upwards [not_frequently.mp h] with y hy
+    rw [hz]
+    exact le_of_not_gt hy
+  exact hn (show IsLocalMin f x from hh).deriv_eq_zero
+
+/-- An affine-normalized original curve with two reversed transverse chords
+has six chamber samples, in the original source order. Only two endpoints
+are moved, and the moves may be arbitrarily small. -/
+theorem chamberSamples_of_normalized_reversed_chords
+    {f : ℝ → Space} (hf : Continuous f)
+    {a cm cp bm bp dₛ b c d am ap bmLen bpLen : ℝ}
+    (horder : a < cm ∧ cm < cp ∧ cp < bm ∧ bm < bp ∧ bp < dₛ)
+    (hspan : dₛ < a+1)
+    (hA : f a = !₂[0,0,0]) (hCm : f cm = !₂[c,-am,0])
+    (hCp : f cp = !₂[c,ap,0]) (hBm : f bm = !₂[b,0,-bmLen])
+    (hBp : f bp = !₂[b,0,bpLen]) (hD : f dₛ = !₂[d,0,0])
+    (hb : 0 < b) (hbc : b < c) (hcd : c < d)
+    (ham : 0 < am) (hap : 0 < ap) (hbm : 0 < bmLen) (hbp : 0 < bpLen)
+    (transC : deriv (fun s => f s 2) cp ≠ 0)
+    (transB : deriv (fun s => f s 1) bm ≠ 0) : HasChamberSamples f := by
+  have signC := frequently_pos_of_deriv_ne_zero (by rw [hCp]; rfl) transC
+  have signB := frequently_neg_of_deriv_ne_zero (by rw [hBm]; rfl) transB
+  have signs : ∃ᶠ p : ℝ × ℝ in 𝓝 (cp,bm), 0 < f p.1 2 ∧ f p.2 1 < 0 := by
+    rw [nhds_prod_eq]
+    exact frequently_prod_and.mpr ⟨signC,signB⟩
+  have pair_cont : Continuous (fun p : ℝ × ℝ => (f p.1, f p.2)) :=
+    (hf.comp continuous_fst).prodMk (hf.comp continuous_snd)
+  have tend := pair_cont.tendsto (cp,bm)
+  change Tendsto (fun p : ℝ × ℝ => (f p.1, f p.2)) (𝓝 (cp,bm)) (𝓝 (f cp,f bm)) at tend
+  rw [hCp,hBm] at tend
+  have near := tend.eventually
+    (chamberSigns_near_reversed_chords hb hbc hcd ham hap hbm hbp)
+  have near' : ∀ᶠ p : ℝ × ℝ in 𝓝 (cp,bm), 0 < f p.1 2 → f p.2 1 < 0 →
+      ChamberSigns 1 (homogeneous (movingVertices b c d am bpLen (f p.1,f p.2))) := by
+    simpa only [hCp,hBm] using near
+  have order : ∀ᶠ p : ℝ × ℝ in 𝓝 (cp,bm), cm < p.1 ∧ p.1 < p.2 ∧ p.2 < bp := by
+    have first : ∀ᶠ p : ℝ × ℝ in 𝓝 (cp,bm), cm < p.1 :=
+      continuousAt_fst.eventually_const_lt horder.2.1
+    have second : ∀ᶠ p : ℝ × ℝ in 𝓝 (cp,bm), p.1 < p.2 :=
+      continuousAt_fst.eventually_lt continuousAt_snd horder.2.2.1
+    have third : ∀ᶠ p : ℝ × ℝ in 𝓝 (cp,bm), p.2 < bp :=
+      continuousAt_snd.eventually_lt_const horder.2.2.2.1
+    exact first.and (second.and third)
+  obtain ⟨p,hsg,hnear,hord⟩ := (signs.and_eventually (near'.and order)).exists
+  let t : Fin 6 → ℝ := ![a,cm,p.1,p.2,bp,dₛ]
+  refine ⟨t,?_,hspan,1,?_⟩
+  · apply Fin.strictMono_iff_lt_succ.mpr
+    intro i
+    fin_cases i
+    · exact horder.1
+    · exact hord.1
+    · exact hord.2.1
+    · exact hord.2.2
+    · exact horder.2.2.2.2
+  · have vertices : (fun i => f (t i)) = movingVertices b c d am bpLen (f p.1,f p.2) := by
+      funext i
+      fin_cases i <;> simp [t,movingVertices,hA,hCm,hBp,hD]
+    have ss := hnear hsg.1 hsg.2
+    rw [← vertices] at ss
+    exact ss
+
+/-- The normalized two-reversed-chords lemma, with the conclusion expressed as
+an embedded original-vertex hexagon ambient isotopic to a trefoil. -/
+theorem hexagon_of_normalized_reversed_chords
+    (K : AnalyticKnot)
+    {a cm cp bm bp dₛ b c d am ap bmLen bpLen : ℝ}
+    (horder : a < cm ∧ cm < cp ∧ cp < bm ∧ bm < bp ∧ bp < dₛ)
+    (hspan : dₛ < a+1)
+    (hA : K.curve a = !₂[0,0,0]) (hCm : K.curve cm = !₂[c,-am,0])
+    (hCp : K.curve cp = !₂[c,ap,0]) (hBm : K.curve bm = !₂[b,0,-bmLen])
+    (hBp : K.curve bp = !₂[b,0,bpLen]) (hD : K.curve dₛ = !₂[d,0,0])
+    (hb : 0 < b) (hbc : b < c) (hcd : c < d)
+    (ham : 0 < am) (hap : 0 < ap) (hbm : 0 < bmLen) (hbp : 0 < bpLen)
+    (transC : deriv (fun s => K.curve s 2) cp ≠ 0)
+    (transB : deriv (fun s => K.curve s 1) bm ≠ 0) : HasTrefoilHexagon K := by
+  apply hasHexagon_of_chamberSamples K
+  exact chamberSamples_of_normalized_reversed_chords (K.analytic.contDiff (n:=1)).continuous horder hspan
+    hA hCm hCp hBm hBp hD hb hbc hcd ham hap hbm hbp transC transB
+
+
+private theorem linear_frame {X U W : Space}
+    (ind : LinearIndependent ℝ ![X,U,W]) :
+    ∃ L : Fin 3 → Space →L[ℝ] ℝ,
+      (∀ i j : Fin 3, L i ((![X,U,W] : Fin 3 → Space) j) = if j=i then 1 else 0) ∧
+      (∀ V : Space, L 0 V • X + L 1 V • U + L 2 V • W = V) := by
+  let B := basisOfLinearIndependentOfCardEqFinrank ind
+    (by simp [finrank_euclideanSpace_fin] : Fintype.card (Fin 3) = Module.finrank ℝ Space)
+  have bv : (B : Fin 3 → Space) = ![X,U,W] := coe_basisOfLinearIndependentOfCardEqFinrank _ _
+  let L (i : Fin 3) := LinearMap.toContinuousLinearMap (B.coord i)
+  refine ⟨L, ?_, ?_⟩
+  · intro i j
+    rw [← bv]
+    simp [L,Module.Basis.coord_apply,Finsupp.single_apply,eq_comm]
+  · intro V
+    have rep := B.sum_repr V
+    rw [Fin.sum_univ_three] at rep
+    change L 0 V • B 0 + L 1 V • B 1 + L 2 V • B 2 = V at rep
+    simpa only [bv,Matrix.cons_val_zero,Matrix.cons_val_one,Matrix.cons_val] using rep
+
+private theorem endpoint_from_crossing {A D M P : Space} {x v : ℝ}
+    (meet : edge M P v = edge A D x) :
+    M-A = x • (D-A) + (-v) • (P-M) ∧
+    P-A = x • (D-A) + (1-v) • (P-M) := by
+  have e : (M-A) + v • (P-M) = x • (D-A) := by
+    calc
+      _ = edge M P v - A := by unfold edge; module
+      _ = edge A D x - A := by rw [meet]
+      _ = _ := by unfold edge; module
+  constructor
+  · calc
+      M-A = ((M-A) + v • (P-M)) - v • (P-M) := by abel
+      _ = _ := by rw [e]; module
+  · calc
+      P-A = ((M-A) + v • (P-M)) + (1-v) • (P-M) := by module
+      _ = _ := by rw [e]
+
+/-- Two properly crossing original chords in distinct planes, whose order along
+the return reverses their source order, give an original-vertex trefoil hexagon.
+Only transversality at the two endpoints that are moved is needed. -/
+theorem chamberSamples_of_reversed_transverse_chords
+    {γ : ℝ → Space} (smooth : ContDiff ℝ 1 γ) {a cm cp bm bp dₛ b c v w : ℝ}
+    (horder : a < cm ∧ cm < cp ∧ cp < bm ∧ bm < bp ∧ bp < dₛ)
+    (hspan : dₛ < a+1)
+    (hv : v ∈ Ioo (0:ℝ) 1) (hw : w ∈ Ioo (0:ℝ) 1)
+    (hb : 0 < b) (hbc : b < c) (hc : c < 1)
+    (meetC : edge (γ cm) (γ cp) v = edge (γ a) (γ dₛ) c)
+    (meetB : edge (γ bm) (γ bp) w = edge (γ a) (γ dₛ) b)
+    (distinctPlanes : LinearIndependent ℝ
+      ![γ dₛ-γ a, γ cp-γ cm, γ bp-γ bm])
+    (transC : LinearIndependent ℝ
+      ![γ dₛ-γ a, γ cp-γ cm, deriv γ cp])
+    (transB : LinearIndependent ℝ
+      ![γ dₛ-γ a, γ bp-γ bm, deriv γ bm]) :
+    HasChamberSamples γ := by
+  let X := γ dₛ-γ a
+  let U := γ cp-γ cm
+  let W := γ bp-γ bm
+  obtain ⟨L,co,rep⟩ := linear_frame distinctPlanes
+  have xco (i : Fin 3) : L i X = if (0:Fin 3)=i then 1 else 0 := co i 0
+  have uco (i : Fin 3) : L i U = if (1:Fin 3)=i then 1 else 0 := co i 1
+  have wco (i : Fin 3) : L i W = if (2:Fin 3)=i then 1 else 0 := co i 2
+  have cv := endpoint_from_crossing meetC
+  have bw := endpoint_from_crossing meetB
+  let f (s : ℝ) := inSpatialFrame L (γ a) (γ s)
+  have hf : Continuous f := by
+    have ck : Continuous γ := smooth.continuous
+    dsimp [f,inSpatialFrame]
+    fun_prop
+  have coord (s : ℝ) (i : Fin 3) : f s i = L i (γ s-γ a) := by
+    fin_cases i <;> rfl
+  have fa : f a = !₂[0,0,0] := by
+    ext i; rw [coord]; simp; fin_cases i <;> rfl
+  have fd : f dₛ = !₂[1,0,0] := by
+    ext i; rw [coord]; change L i X = _; rw [xco]; fin_cases i <;> rfl
+  have fcm : f cm = !₂[c,-v,0] := by
+    ext i
+    rw [coord,cv.1,map_add,map_smul,map_smul]
+    change c * L i X + (-v) * L i U = _
+    rw [xco,uco]
+    fin_cases i <;> simp
+  have fcp : f cp = !₂[c,1-v,0] := by
+    ext i
+    rw [coord,cv.2,map_add,map_smul,map_smul]
+    change c * L i X + (1-v) * L i U = _
+    rw [xco,uco]
+    fin_cases i <;> simp
+  have fbm : f bm = !₂[b,0,-w] := by
+    ext i
+    rw [coord,bw.1,map_add,map_smul,map_smul]
+    change b * L i X + (-w) * L i W = _
+    rw [xco,wco]
+    fin_cases i <;> simp
+  have fbp : f bp = !₂[b,0,1-w] := by
+    ext i
+    rw [coord,bw.2,map_add,map_smul,map_smul]
+    change b * L i X + (1-w) * L i W = _
+    rw [xco,wco]
+    fin_cases i <;> simp
+  have dc : L 2 (deriv γ cp) ≠ 0 := by
+    intro z
+    have reconstruct := rep (deriv γ cp)
+    rw [z,zero_smul,add_zero] at reconstruct
+    have eq : L 0 (deriv γ cp) • X + L 1 (deriv γ cp) • U +
+        (-1:ℝ) • deriv γ cp = 0 := by
+      rw [reconstruct,neg_one_smul,add_neg_cancel]
+    have kill := Fintype.linearIndependent_iff.mp transC
+      ![L 0 (deriv γ cp),L 1 (deriv γ cp),-1]
+      (by simpa [Fin.sum_univ_three,X,U,W] using eq) 2
+    norm_num at kill
+  have db : L 1 (deriv γ bm) ≠ 0 := by
+    intro z
+    have reconstruct := rep (deriv γ bm)
+    rw [z,zero_smul,add_zero] at reconstruct
+    have eq : L 0 (deriv γ bm) • X + L 2 (deriv γ bm) • W +
+        (-1:ℝ) • deriv γ bm = 0 := by
+      rw [reconstruct,neg_one_smul,add_neg_cancel]
+    have kill := Fintype.linearIndependent_iff.mp transB
+      ![L 0 (deriv γ bm),L 2 (deriv γ bm),-1]
+      (by simpa [Fin.sum_univ_three,X,U,W] using eq) 2
+    norm_num at kill
+  have derivative (s : ℝ) (i : Fin 3) :
+      deriv (fun z => f z i) s = L i (deriv γ s) := by
+    have dK := (smooth.differentiable (by norm_num) s).hasDerivAt
+    have h := (L i).hasFDerivAt.comp_hasDerivAt s (dK.sub_const (γ a))
+    have same : (fun z => f z i) = (fun z => L i (γ z-γ a)) := funext (fun z => coord z i)
+    rw [same]
+    exact h.deriv
+  have samples : HasChamberSamples f :=
+    chamberSamples_of_normalized_reversed_chords hf horder hspan fa fcm fcp fbm fbp fd
+      hb hbc hc hv.1 (sub_pos.mpr hv.2) hw.1 (sub_pos.mpr hw.2)
+      (by rw [derivative]; exact dc) (by rw [derivative]; exact db)
+  exact samples_of_frame L (γ a) samples
+
+
+/-- Coordinate-free original-curve version for distinct chord planes. -/
+theorem hexagon_of_reversed_transverse_chords
+    (K : AnalyticKnot) {a cm cp bm bp dₛ b c v w : ℝ}
+    (horder : a < cm ∧ cm < cp ∧ cp < bm ∧ bm < bp ∧ bp < dₛ)
+    (hspan : dₛ < a+1)
+    (hv : v ∈ Ioo (0:ℝ) 1) (hw : w ∈ Ioo (0:ℝ) 1)
+    (hb : 0 < b) (hbc : b < c) (hc : c < 1)
+    (meetC : edge (K.curve cm) (K.curve cp) v = edge (K.curve a) (K.curve dₛ) c)
+    (meetB : edge (K.curve bm) (K.curve bp) w = edge (K.curve a) (K.curve dₛ) b)
+    (distinctPlanes : LinearIndependent ℝ
+      ![K.curve dₛ-K.curve a, K.curve cp-K.curve cm, K.curve bp-K.curve bm])
+    (transC : LinearIndependent ℝ
+      ![K.curve dₛ-K.curve a, K.curve cp-K.curve cm, deriv K.curve cp])
+    (transB : LinearIndependent ℝ
+      ![K.curve dₛ-K.curve a, K.curve bp-K.curve bm, deriv K.curve bm]) :
+    HasTrefoilHexagon K := by
+  apply hasHexagon_of_chamberSamples K
+  exact chamberSamples_of_reversed_transverse_chords (K.analytic.contDiff (n:=1))
+    horder hspan hv hw hb hbc hc meetC meetB distinctPlanes transC transB
+
+end
+end Intrexagon.ReversedChords

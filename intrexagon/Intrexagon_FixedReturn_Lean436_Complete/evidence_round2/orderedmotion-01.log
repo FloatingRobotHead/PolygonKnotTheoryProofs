@@ -1,0 +1,27 @@
+Intrexagon/FixedReturn/OrderedMotion.lean:129:2: error: Type mismatch: After simplification, term
+  ends
+ has type
+  advancingChord H.graph (p (K.curve c)) ((⇑p ∘ K.curve) ↑d) (p (K.curve c)) = K.curve c ∧
+    advancingChord H.graph (p (K.curve c)) ((⇑p ∘ K.curve) ↑d) ((⇑p ∘ K.curve) e) = H.graph ((⇑p ∘ K.curve) e)
+but is expected to have type
+  advancingChord H.graph (p (K.curve c)) (p (K.curve ↑d)) (p (K.curve c)) = K.curve c ∧
+    advancingChord H.graph (p (K.curve c)) (p (K.curve ↑d)) (p (K.curve e)) = K.curve e
+Intrexagon/FixedReturn/OrderedMotion.lean:144:13: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  advancingChord H.graph ((⇑p ∘ K.curve) c) ((⇑p ∘ K.curve) ↑d) '' Icc ((⇑p ∘ K.curve) c) ((⇑p ∘ K.curve) e)
+in the target expression
+  advancingChord H.graph (p (K.curve c)) (p (K.curve ↑d)) '' Icc (p (K.curve c)) (p (K.curve e)) =
+    chordTrace K.curve c ↑d ∪ K.curve '' Icc (↑d) e
+
+K : AnalyticKnot
+p : Space →L[ℝ] ℝ
+l r c e : ℝ
+H : HeightCoordinates K p l r
+hc : c ∈ Icc l r
+he : e ∈ Icc l r
+d : ↑(Icc c e)
+dmem : ↑d ∈ Icc l r
+image :
+  range (H.heightFamily c e d) =
+    advancingChord H.graph (p (K.curve c)) (p (K.curve ↑d)) '' Icc (p (K.curve c)) (p (K.curve e))
+⊢ advancingChord H.graph (p (K.curve c)) (p (K.curve ↑d)) '' Icc (p (K.curve c)) (p (K.curve e)) =
+    chordTrace K.curve c ↑d ∪ K.curve '' Icc (↑d) e

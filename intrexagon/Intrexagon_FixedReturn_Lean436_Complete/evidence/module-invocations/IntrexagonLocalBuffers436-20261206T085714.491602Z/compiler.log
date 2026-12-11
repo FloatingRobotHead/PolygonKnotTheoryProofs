@@ -1,0 +1,39 @@
+IntrexagonLocalBuffers436.lean:350:52: error(lean.unknownIdentifier): Unknown identifier `forall_false_left`
+IntrexagonLocalBuffers436.lean:351:15: warning: `Set.setOf_mem_eq` has been deprecated: Use `Set.ofPred_mem_eq` instead
+
+Hint: Replace the deprecated name:
+  s̵e̵t̵O̵f̵_̵m̵e̵m̵_̵e̵q̵o̲f̲P̲r̲e̲d̲_̲m̲e̲m̲_̲e̲q̲
+IntrexagonLocalBuffers436.lean:352:4: error: Type mismatch
+  subset_rfl
+has type
+  ?m.225 ≤ ?m.225
+but is expected to have type
+  K.curve '' {t | t ∈ Icc (E.D.cut C.i).2 E.b ∧ ∀ j ∈ ∅, t ∉ Ioo (E.D.cut j).1 (E.D.cut j).2} ∪
+      asymmetricCorner C.crossingPoint (K.curve E.b) (K.curve (E.D.cut C.i).2) (C.radius / (1 - C.w))
+          (C.radius / (1 - C.v)) ''
+        Icc (-1) 1 ⊆
+    originalArc K (E.D.cut C.i).2 E.b ∪ originalLateCorner C
+IntrexagonLocalBuffers436.lean:350:70: warning: This simp argument is unused:
+  implies_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.coe_empty, mem_empty_iff_false, forall_false_left, and_true, setOf_mem_eq, iUnion_of_empty,
+    iUnion_empty, union_empty]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+IntrexagonLocalBuffers436.lean:351:6: warning: This simp argument is unused:
+  and_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.coe_empty, mem_empty_iff_false, forall_false_left, implies_true, setOf_mem_eq,
+    iUnion_of_empty, iUnion_empty, union_empty]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+IntrexagonLocalBuffers436.lean:351:15: warning: This simp argument is unused:
+  setOf_mem_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.coe_empty, mem_empty_iff_false, forall_false_left, implies_true, and_true, iUnion_of_empty,
+    iUnion_empty, union_empty]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

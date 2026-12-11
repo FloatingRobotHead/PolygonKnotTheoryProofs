@@ -1,0 +1,116 @@
+IntrexagonReversedChords436.lean:224:14: warning: This simp argument is unused:
+  finrank_euclideanSpace_fin
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+IntrexagonReversedChords436.lean:550:46: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+IntrexagonReversedChords436.lean:550:50: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+IntrexagonReversedChords436.lean:550:50: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+IntrexagonReversedChords436.lean:586:37: error: Application type mismatch: The argument
+  hz
+has type
+  ((k 0 * if 0 = 2 then 1 else 0) + k 1 * if 1 = 2 then 1 else 0) + k 2 * (L 2) W = 0
+but is expected to have type
+  k 2 * (L 2) W = 0
+in the application
+  mul_eq_zero.mp hz
+IntrexagonReversedChords436.lean:585:30: warning: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [xco, uco, ite_true, Fin.isValue, zero_mul, mul_zero, mul_one, add_zero, zero_add] at hz hy hx
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+IntrexagonReversedChords436.lean:585:52: warning: This simp argument is unused:
+  zero_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [xco, uco, ite_true, ite_false, Fin.isValue, mul_zero, mul_one, add_zero, zero_add] at hz hy hx
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+IntrexagonReversedChords436.lean:585:61: warning: This simp argument is unused:
+  mul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [xco, uco, ite_true, ite_false, Fin.isValue, zero_mul, mul_one, add_zero, zero_add] at hz hy hx
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+IntrexagonReversedChords436.lean:585:78: warning: This simp argument is unused:
+  add_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [xco, uco, ite_true, ite_false, Fin.isValue, zero_mul, mul_zero, mul_one, zero_add] at hz hy hx
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+IntrexagonReversedChords436.lean:585:87: warning: This simp argument is unused:
+  zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [xco, uco, ite_true, ite_false, Fin.isValue, zero_mul, mul_zero, mul_one, add_zero] at hz hy hx
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+IntrexagonReversedChords436.lean:641:6: error: ring failed, ring expressions not equal
+γ : ℝ → Space
+smooth : ContDiff ℝ 1 γ
+a cm cp bm bp dₛ b c v w : ℝ
+horder : a < cm ∧ cm < cp ∧ cp < bm ∧ bm < bp ∧ bp < dₛ
+hspan : dₛ < a + 1
+hv : v ∈ Ioo 0 1
+hw : w ∈ Ioo 0 1
+hb : 0 < b
+hbc : b < c
+hc : c < 1
+meetC : edge (γ cm) (γ cp) v = edge (γ a) (γ dₛ) c
+meetB : edge (γ bm) (γ bp) w = edge (γ a) (γ dₛ) b
+transC : LinearIndependent ℝ ![γ dₛ - γ a, γ cp - γ cm, deriv γ cp]
+transBm : LinearIndependent ℝ ![γ dₛ - γ a, γ bp - γ bm, deriv γ bm]
+transBp : LinearIndependent ℝ ![γ dₛ - γ a, γ bp - γ bm, deriv γ bp]
+X : Space := ⋯
+U : Space := ⋯
+W : Space := ⋯
+V : Space := ⋯
+L : Fin 3 → Space →L[ℝ] ℝ
+co : ∀ (i j : Fin 3), (L i) (![γ dₛ - γ a, γ cp - γ cm, deriv γ cp] j) = if j = i then 1 else 0
+rep : ∀ (V : Space), (L 0) V • (γ dₛ - γ a) + (L 1) V • (γ cp - γ cm) + (L 2) V • deriv γ cp = V
+xco : ∀ (i : Fin 3), (L i) X = if 0 = i then 1 else 0
+uco : ∀ (i : Fin 3), (L i) U = if 1 = i then 1 else 0
+vco : ∀ (i : Fin 3), (L i) V = if 2 = i then 1 else 0
+flat : (L 2) W = 0
+wy : (L 1) W ≠ 0
+T : Space
+ind : LinearIndependent ℝ ![X, W, T]
+z : (L 2) T = 0
+rt : (L 0) T • (γ dₛ - γ a) + (L 1) T • (γ cp - γ cm) = T
+rw' : (L 0) W • (γ dₛ - γ a) + (L 1) W • (γ cp - γ cm) = W
+⊢ (L 1) ((L 0) W • (γ dₛ - γ a) + (L 1) W • (γ cp - γ cm)) * (L 0) ((L 0) T • (γ dₛ - γ a) + (L 1) T • (γ cp - γ cm)) -
+          (L 1) ((L 0) W • (γ dₛ - γ a) + (L 1) W • (γ cp - γ cm)) * (L 0) T -
+        (L 1) ((L 0) T • (γ dₛ - γ a) + (L 1) T • (γ cp - γ cm)) *
+          (L 0) ((L 0) W • (γ dₛ - γ a) + (L 1) W • (γ cp - γ cm)) +
+      (L 1) ((L 0) T • (γ dₛ - γ a) + (L 1) T • (γ cp - γ cm)) * (L 0) W =
+    0
+IntrexagonReversedChords436.lean:689:4: error: Type mismatch: After simplification, term
+  mul_ne_zero (neg_ne_zero.mpr (LT.lt.ne' hw.left)) wy
+ has type
+  -w * (L 1) W ≠ 0
+but is expected to have type
+  (b * if 0 = 1 then 1 else 0) + -w * (L 1) W ≠ 0
+IntrexagonReversedChords436.lean:695:4: error: Type mismatch: After simplification, term
+  eq
+ has type
+  (1 - w) • f bm + w • f bp = (1 - b) • !₂[0, 0, 0] + b • !₂[1, 0, 0]
+but is expected to have type
+  (1 - w) • f bm + w • f bp = !₂[b, 0, 0]
+IntrexagonReversedChords436.lean:699:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [vco]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`

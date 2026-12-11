@@ -1,0 +1,107 @@
+Intrexagon/FixedReturn/HeightGraph.lean:62:61: error: Function expected at
+  continuous_projIcc
+but this term has type
+  Continuous[?m.325, instTopologicalSpaceSubtype] (projIcc ?m.322 ?m.323 ?m.324)
+
+Note: Expected a function because this term is being applied to the argument
+  _
+Intrexagon/FixedReturn/HeightGraph.lean:110:8: error: Application type mismatch: The argument
+  derivative
+has type
+  HasDerivAt (⇑p ∘ K.curve) (p (deriv K.curve (H.inverse (p (K.curve t))))) (H.inverse (p (K.curve t)))
+but is expected to have type
+  HasDerivAt (⇑p ∘ K.curve) (p (deriv K.curve t)) (H.inverse (p (K.curve t)))
+in the application
+  HasDerivAt.of_local_left_inverse (Continuous.continuousAt H.continuous_inverse) derivative
+Intrexagon/FixedReturn/HeightGraph.lean:156:2: error: Type mismatch: After simplification, term
+  heights
+ has type
+  @Eq ℝ (p (K.curve s)) (p (K.curve t))
+but is expected to have type
+  @Eq ℝ ((⇑p ∘ K.curve) s) ((⇑p ∘ K.curve) t)
+Intrexagon/FixedReturn/HeightGraph.lean:161:15: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  advancingChord H.graph ((⇑p ∘ K.curve) c) ((⇑p ∘ K.curve) c) ((⇑p ∘ K.curve) t)
+in the target expression
+  advancingChord H.graph (p (K.curve c)) (p (K.curve c)) (p (K.curve t)) = K.curve t
+
+K : AnalyticKnot
+p : Space →L[ℝ] ℝ
+l r c t : ℝ
+H : HeightCoordinates K p l r
+hc : c ∈ Icc l r
+ht : t ∈ Icc l r
+ct : c ≤ t
+⊢ advancingChord H.graph (p (K.curve c)) (p (K.curve c)) (p (K.curve t)) = K.curve t
+Intrexagon/FixedReturn/HeightGraph.lean:168:15: error: don't know how to synthesize implicit argument `c`
+  @advancingChord_endpoints H.graph ?m.45 ((⇑p ∘ K.curve) d) ((⇑p ∘ K.curve) e)
+    (StrictMonoOn.monotoneOn H.increasing hd he de)
+context:
+K : AnalyticKnot
+p : Space →L[ℝ] ℝ
+l r c d e : ℝ
+H : HeightCoordinates K p l r
+hc : c ∈ Icc l r
+hd : d ∈ Icc l r
+he : e ∈ Icc l r
+de : d ≤ e
+⊢ ℝ
+Intrexagon/FixedReturn/HeightGraph.lean:168:7: error: failed to infer `have` declaration type
+Intrexagon/FixedReturn/HeightGraph.lean:167:65: error: unsolved goals
+K : AnalyticKnot
+p : Space →L[ℝ] ℝ
+l r c d e : ℝ
+H : HeightCoordinates K p l r
+hc : c ∈ Icc l r
+hd : d ∈ Icc l r
+he : e ∈ Icc l r
+de : d ≤ e
+⊢ H.advance c d c = K.curve c ∧ H.advance c d e = K.curve e
+Intrexagon/FixedReturn/HeightGraph.lean:201:16: error: don't know how to synthesize implicit argument `e`
+  @advancingChord_joint_continuous H.graph (p (K.curve c)) ?m.191 (Continuous.continuousOn (continuous_graph H))
+    (HasDerivAt.differentiableAt (graph_hasDerivAt H hc nonzero))
+context:
+K : AnalyticKnot
+p : Space →L[ℝ] ℝ
+l r c e : ℝ
+H : HeightCoordinates K p l r
+hc : c ∈ Ioo l r
+he : e ∈ Icc l r
+ce : c ≤ e
+nonzero : p (deriv K.curve c) ≠ 0
+c_mem : c ∈ Icc l r
+sub : Icc c e ⊆ Icc l r
+height : ↑(Icc c e) → ↑(Icc (p (K.curve c)) (p (K.curve e))) := ⋯
+ch : Continuous height
+⊢ ℝ
+Intrexagon/FixedReturn/HeightGraph.lean:201:48: error: don't know how to synthesize implicit argument `s`
+  @Continuous.continuousOn ℝ Space PseudoMetricSpace.toUniformSpace.toTopologicalSpace
+    (PiLp.topologicalSpace 2 fun x => ℝ) H.graph (Icc (p (K.curve c)) ?m.191) (continuous_graph H)
+context:
+K : AnalyticKnot
+p : Space →L[ℝ] ℝ
+l r c e : ℝ
+H : HeightCoordinates K p l r
+hc : c ∈ Ioo l r
+he : e ∈ Icc l r
+ce : c ≤ e
+nonzero : p (deriv K.curve c) ≠ 0
+c_mem : c ∈ Icc l r
+sub : Icc c e ⊆ Icc l r
+height : ↑(Icc c e) → ↑(Icc (p (K.curve c)) (p (K.curve e))) := ⋯
+ch : Continuous height
+⊢ Set ℝ
+Intrexagon/FixedReturn/HeightGraph.lean:201:7: error: failed to infer `have` declaration type
+Intrexagon/FixedReturn/HeightGraph.lean:193:69: error: unsolved goals
+K : AnalyticKnot
+p : Space →L[ℝ] ℝ
+l r c e : ℝ
+H : HeightCoordinates K p l r
+hc : c ∈ Ioo l r
+he : e ∈ Icc l r
+ce : c ≤ e
+nonzero : p (deriv K.curve c) ≠ 0
+c_mem : c ∈ Icc l r
+sub : Icc c e ⊆ Icc l r
+height : ↑(Icc c e) → ↑(Icc (p (K.curve c)) (p (K.curve e))) := fun t => ⟨p (K.curve ↑t), ⋯⟩
+ch : Continuous height
+⊢ Continuous fun z => H.advance c ↑z.1 ↑z.2

@@ -1,0 +1,48 @@
+IntrexagonNewConeAlgebra436.lean:120:6: error: Tactic `apply` failed: could not unify the conclusion of `Tendsto.eventually
+  (ContinuousAt.mul continuousAt_id continuousAt_const)`
+  ∀ᶠ (x : ?m.1102) in 𝓝 ?m.1099, ?m.1106 ((id * fun x => ?m.1100) x)
+with the goal
+  ∀ᶠ (q : ℝ) in 𝓝 1, q * t < 1
+
+Note: The full type of `Tendsto.eventually (ContinuousAt.mul continuousAt_id continuousAt_const)` is
+  (∀ᶠ (y : ?m.1102) in 𝓝 ((id * fun x => ?m.1100) ?m.1099), ?m.1106 y) →
+    ∀ᶠ (x : ?m.1102) in 𝓝 ?m.1099, ?m.1106 ((id * fun x => ?m.1100) x)
+
+V : Type u_1
+inst✝¹ : AddCommGroup V
+inst✝ : Module ℝ V
+A E P B R : V
+w t α β γ : ℝ
+hw : w ∈ Ioo 0 1
+ht : t ∈ Ioc 0 1
+atP : P = (1 - w) • A + w • B
+ap : 0 ≤ α
+bp : 0 ≤ β
+gp : 0 < γ
+ab : 0 < α + β
+total : α + β + γ = 1
+interiorTime : β = 0 → t < 1
+hit : (1 - t) • A + t • E = α • P + β • B + γ • R
+wp : 0 < 1 - w
+arepr : A = (1 / (1 - w)) • P - (w / (1 - w)) • B
+ca : ℝ → ℝ := fun q => (1 - q) / (1 - w) + q * α
+cb : ℝ → ℝ := fun q => -w * (1 - q) / (1 - w) + q * β
+cg : ℝ → ℝ := fun q => q * γ
+continuousA : Continuous ca
+continuousB : Continuous cb
+totalAt : ∀ (q : ℝ), ca q + cb q + cg q = 1
+hitAt : ∀ (q : ℝ), (1 - q * t) • A + (q * t) • E = ca q • P + cb q • B + cg q • R
+bz✝ : 0 = β
+bz : β = 0
+apos : 0 < α
+na : ∀ᶠ (q : ℝ) in 𝓝 1, 0 < ca q
+⊢ ∀ᶠ (q : ℝ) in 𝓝 1, q * t < 1
+IntrexagonNewConeAlgebra436.lean:123:11: error: Tactic `rcases` failed: `right✝ : Quot.lift ((fun x1 x2 => x1 < x2) (CauSeq.const abs 1)) ⋯
+  q.cauchy` is not an inductive datatype
+IntrexagonNewConeAlgebra436.lean:84:58: warning: This simp argument is unused:
+  one_div
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [smul_sub, smul_smul, div_eq_mul_inv]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

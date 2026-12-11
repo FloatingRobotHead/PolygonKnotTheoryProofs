@@ -1,0 +1,69 @@
+IntrexagonRelativeGraph436.lean:30:36: warning: This simp argument is unused:
+  smul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [map_add, map_smul, ny, nz, add_zero, map_zero, smul_eq_mul, mul_zero] at tests
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+IntrexagonRelativeGraph436.lean:77:14: warning: This simp argument is unused:
+  finrank_euclideanSpace_fin
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+IntrexagonRelativeGraph436.lean:102:55: error: Application type mismatch: The argument
+  hit
+has type
+  (fun z => edge (f z.1) (edge (f a) (f b) ((p (f z.1) - p (f a)) / (p (f b) - p (f a)))) z.2) (a, t) ∈ R
+but is expected to have type
+  f a ∈ R
+in the application
+  avoids a aI hit
+IntrexagonRelativeGraph436.lean:108:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  edge (f b) (edge (f a) (f b) ((p (f b) - p (f a)) / (p (f b) - p (f a)))) t
+in the target expression
+  (fun z => edge (f z.1) (edge (f a) (f b) ((p (f z.1) - p (f a)) / (p (f b) - p (f a)))) z.2) (b, t) ∈ R
+
+case pos
+f : ℝ → Space
+a b level : ℝ
+ab : a < b
+p : Space →L[ℝ] ℝ
+mono : StrictMonoOn (⇑p ∘ f) (Icc a b)
+H : Space →L[ℝ] ℝ
+side : ∀ u ∈ Icc a b, level ≤ H (f u)
+strict : level < H (f a) ∨ level < H (f b)
+R : Set Space
+inPlane : ∀ x ∈ R, H x = level
+original : Disjoint (f '' Icc a b) R
+aI : a ∈ Icc a b
+bI : b ∈ Icc a b
+height : p (f a) < p (f b)
+width : 0 < p (f b) - p (f a)
+t : ℝ
+avoids : ∀ x ∈ Icc a b, f x ∉ R
+hu : (b, t).1 ∈ Icc a b
+ht : (b, t).2 ∈ Icc 0 1
+hit : (fun z => edge (f z.1) (edge (f a) (f b) ((p (f z.1) - p (f a)) / (p (f b) - p (f a)))) z.2) (b, t) ∈ R
+ua : ¬b = a
+simpl : edge (f b) (edge (f a) (f b) ((p (f b) - p (f a)) / (p (f b) - p (f a)))) t = f b
+⊢ False
+IntrexagonRelativeGraph436.lean:157:32: error: Invalid argument name `R` for function `Cap.replace_graph_marked_off_track`
+
+Hint: Perhaps you meant one of the following parameter names:
+  • `f`: R̵f̲
+  • `cf`: R̵c̲f̲
+  • `a`: R̵a̲
+  • `b`: R̵b̲
+  • `ab`: R̵a̲b̲
+  • `p`: R̵p̲
+  • `mono`: R̵m̲o̲n̲o̲
+  • `o`: R̵o̲
+  • `ρ`: R̵ρ̲
+  • `pos`: R̵p̲o̲s̲
+  • `near`: R̵n̲e̲a̲r̲
+  • `T`: R̵T̲
+  • `closed`: R̵c̲l̲o̲s̲e̲d̲
+  • `apart`: R̵a̲p̲a̲r̲t̲
+IntrexagonRelativeGraph436.lean:156:9: error: Tactic `rcases` failed: `x✝ : ?m.491` is not an inductive datatype

@@ -1,0 +1,2394 @@
+{
+  "status": "passed",
+  "compiler": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "mathlib_pin": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "root_module": "IntrexagonNewApproachManuscript436",
+  "project": "/workspace/scratch/4bf4d54cda61/lean_pass436/Trexagon",
+  "started_utc": "20261206T091852.270857Z",
+  "project_import_closure": {
+    "IntrexagonNewApproachManuscript436": {
+      "source": "IntrexagonNewApproachManuscript436.lean",
+      "source_sha256": "27c83e89a81df70a5176e1a152017559c2c6542b0980df2aa4915be9e7413375",
+      "olean_sha256": "1e6bc0b62f4dfffc1bed5098007956cdda8f0ecd55a767fac588b22a8946e5f5"
+    },
+    "IntrexagonNewApproach436": {
+      "source": "IntrexagonNewApproach436.lean",
+      "source_sha256": "71027616d485e1d9f94a6366357c502653fb9f0abe560b466638c46ad4ac631a",
+      "olean_sha256": "216f007c36176dcce44a01154c08e15db6e78a1f72a12eed52481830f30defa4"
+    },
+    "IntrexagonContactWindows436": {
+      "source": "IntrexagonContactWindows436.lean",
+      "source_sha256": "04c868f3b8212618b30df24845b0d0435ae670bc9e211741d078e0ebe08be763",
+      "olean_sha256": "e4930a91abb8c7cda84c783b30afbcbc9179f3b070491b72058ae2018ec9165d"
+    },
+    "IntrexagonConeBudget436": {
+      "source": "IntrexagonConeBudget436.lean",
+      "source_sha256": "9d6181b2e5506ab8ab80af2b4d8f89efdb91c50af5db35c014d369b9ffc147b0",
+      "olean_sha256": "f5dc2df88eaadb6058c3d06ec3b469875793623ac2405a118eacc2e4a829a7c5"
+    },
+    "IntrexagonOrderedCone436": {
+      "source": "IntrexagonOrderedCone436.lean",
+      "source_sha256": "6b078cb54fabd2130f485a9b4fbcf628cb8f5f3cef1158d151af93275a262e43",
+      "olean_sha256": "eae62ba295eba958763176641adab400196b054c41bebd4be0d7eb73222bc875"
+    },
+    "IntrexagonSpectatorClearance436": {
+      "source": "IntrexagonSpectatorClearance436.lean",
+      "source_sha256": "db48eee09a58d847c952b3043eac4c1c39534837b3a06db2ba7af98a95fdeac0",
+      "olean_sha256": "244514cf671ef199895308a34332e5ea73d28e68650a48f42bca23748b7c7e58"
+    },
+    "AlignedSpectatorClearance": {
+      "source": "AlignedSpectatorClearance.lean",
+      "source_sha256": "133562395c9e51209d4c7c42461581cf947c2b6cd7e65ea632de53bdc21ea07d",
+      "olean_sha256": "59665aad7427cdba46d88429e3e217cf42d10e873b1190c9e236841a30c3e246"
+    },
+    "TrexagonCompat": {
+      "source": "TrexagonCompat.lean",
+      "source_sha256": "d194fb106d3032276545bcfe8c0a06a00dff40bfba954fb665f8764bb408c6c6",
+      "olean_sha256": "7fd17274ad18c9dc42149b9038b8bcbb95be6ad1ad1b2f040ddb82bdc2e75e54"
+    },
+    "Trefoil.Clearance": {
+      "source": "Trefoil/Clearance.lean",
+      "source_sha256": "72ae8ff17f9ff6f1d2476bce851fd83dfc82d23939d35ff00998eb503eeaa89f",
+      "olean_sha256": "0fd61f3f5d4b8c6c62f1b3355054b8d7d68851b85de039829da547b8c4dae6bb"
+    },
+    "GoodPlaneExtraction": {
+      "source": "GoodPlaneExtraction.lean",
+      "source_sha256": "b533791ec236708bab1c6b72e06328d2f1fe4318ec180a0c44d0f0f18dd6c47e",
+      "olean_sha256": "2c450085f3ad31573f1a8aaa44a84e814a8f412e0de9ed4e8d976723931ba26b"
+    },
+    "ExtractFromLoops": {
+      "source": "ExtractFromLoops.lean",
+      "source_sha256": "ca30eac565d787dc3dec026b49b7ca2860b1a3d91a024163de7b806a3b05c9c7",
+      "olean_sha256": "90d16131c390a5d218d7791b85cff68c6e123fddcaf2922a50458ed2c556539c"
+    },
+    "InscribedTrefoilWithHole": {
+      "source": "InscribedTrefoilWithHole.lean",
+      "source_sha256": "42e27959087684b2e76a3505c31fe62bb579a551b85522e6895f861bc3c2cab9",
+      "olean_sha256": "eb7657627cf60f9b9622d1e90302e92b4c62e5eac637aedebc2fadb45558d9d1"
+    },
+    "Trefoil": {
+      "source": "Trefoil.lean",
+      "source_sha256": "a69ab1be64495b6ab182df6974522eb590f809abdf239eabc1cb61496519c87e",
+      "olean_sha256": "9f3664ff563bcc47d3fe85723a7b2581504dcad3da7b52517f3d66ef9a8ee3fb"
+    },
+    "Trefoil.Statement": {
+      "source": "Trefoil/Statement.lean",
+      "source_sha256": "2eb334de7e177eabeaca722a89af89b5a73e9ca8b85a50badb635bdaf85a47d4",
+      "olean_sha256": "6cc805d7792d0337a63bd5b773080c6642d104730087880f18da9bdbed966159"
+    },
+    "Trefoil.Anchor": {
+      "source": "Trefoil/Anchor.lean",
+      "source_sha256": "3bdb8860296ff994202642f1c8d9f60ac1d788a73983dfff361c1b2895efc0ca",
+      "olean_sha256": "33896ef1441cf4b04f9548f5c9a4db45cdf7ce8dabc96c5fb2a58ec62d6f9dd2"
+    },
+    "Trefoil.Incidence": {
+      "source": "Trefoil/Incidence.lean",
+      "source_sha256": "6aa224e5f6b26ea3040ebe003c2e761ccb2bf974c3c70448e9f700e9c255d147",
+      "olean_sha256": "f5e7fc7ad7092aacf63f8083e0a7f869dc194d14b16db5862081ea48052d9ec8"
+    },
+    "Trefoil.Trisecant": {
+      "source": "Trefoil/Trisecant.lean",
+      "source_sha256": "7aa1dfd406aff5a8eef7501f7e4e6348eddc2a4ebaa57695b5b4920822e8b090",
+      "olean_sha256": "07ee0ae35bb568bd67ac3cd267e8933092ab9aa4f8588f6a4045898ca95ba616"
+    },
+    "Trefoil.CriticalContact": {
+      "source": "Trefoil/CriticalContact.lean",
+      "source_sha256": "86620afb71e30b1866cf48a08f10f4e653e1fed122c4c2db0d65a75fe1bb7e41",
+      "olean_sha256": "c6290ffc29d9034e726039c2b62bbaeff3ce2ab03c37de4d7ea53b5bc279f1f5"
+    },
+    "Trefoil.TerminalCap": {
+      "source": "Trefoil/TerminalCap.lean",
+      "source_sha256": "9d0a7041ca23be81999cc55b02422b5cbb1c0bcb8509dddad5724d20bc0bec16",
+      "olean_sha256": "6771dc24f8dbd314894786ce96a796bd0fe86c960b52ea4731bd5bcae442e317"
+    },
+    "Trefoil.StartingCap": {
+      "source": "Trefoil/StartingCap.lean",
+      "source_sha256": "bb78fd40ddd871e8bd122cde55a74a65b010e891fc818bbe02577a5483a968b8",
+      "olean_sha256": "a5d9dd7b107d210726300a5789768d29299fa8a3faeddbb42be539cf53f3de63"
+    },
+    "Trefoil.Shear": {
+      "source": "Trefoil/Shear.lean",
+      "source_sha256": "3ad374cf83b2bf41f3177d1d5da78af4cbaaf35da92e493ac66c5eab23f6a188",
+      "olean_sha256": "07c41f8b834b056caaa58e05e9b4aa745bab70281e223d85c47de671b2ba1530"
+    },
+    "Trefoil.Initial": {
+      "source": "Trefoil/Initial.lean",
+      "source_sha256": "8dac08560b461c9a068b4f0cde68726d7d3ef98d2f27177247a7fd6f247747e7",
+      "olean_sha256": "42f4388460530459f84a9e5b270d2dfe850ee6453f4892e1f1e11d10bb808420"
+    },
+    "Trefoil.ShortcutCap": {
+      "source": "Trefoil/ShortcutCap.lean",
+      "source_sha256": "852eaa778167d8b0ff11a60622f282d67b33d86cb7810dffdcceedaccf95ca46",
+      "olean_sha256": "7024c81289f1db6ee4bdca382a04fb37a5b02813642ec60c546e413997dc7ec4"
+    },
+    "Trefoil.Cap": {
+      "source": "Trefoil/Cap.lean",
+      "source_sha256": "e6102c9c449daa916fc953b43b6575e1fd19834639ee1575d9f647be48b25482",
+      "olean_sha256": "16e60f4f862b01d486544fc2c75c261514f37f01c6904787795f76074aa229a7"
+    },
+    "Trefoil.PlaneMotion": {
+      "source": "Trefoil/PlaneMotion.lean",
+      "source_sha256": "7b83ce62a707f37c35963f7c461efb3c06da653ab47fe1e3ac6f8017397ae09b",
+      "olean_sha256": "49344457090913a863b45ec4ebde57dd79ab69c9d0b1c3aeaecdcf40aa45e043"
+    },
+    "Trefoil.Diagram": {
+      "source": "Trefoil/Diagram.lean",
+      "source_sha256": "25342a11e2fde5503aa9b97e7508659a02e2009184c53dc67613726aea02a964",
+      "olean_sha256": "b748b75eb9db9409dba25198f1c910baee59b27706e41895ae5e54eb252b217e"
+    },
+    "Trefoil.Representatives": {
+      "source": "Trefoil/Representatives.lean",
+      "source_sha256": "c890b93ce41908347926bb6ae646ae32e1a86bd865af68ac86ad0840acf82b89",
+      "olean_sha256": "b456181936b804c9e591d47e60af84be5c5c5db3abbb8085769b1b372e5ea68b"
+    },
+    "Trefoil.Relabel": {
+      "source": "Trefoil/Relabel.lean",
+      "source_sha256": "21a720bd7bbdf2d7224e938a6eba0fe2267b7d3c3c31be716a21a980ff65e310",
+      "olean_sha256": "220b3dd1de0650ae7793fc10e34a86943454f941e07f5cc15e09361c63be76b3"
+    },
+    "Trefoil.Families": {
+      "source": "Trefoil/Families.lean",
+      "source_sha256": "bffa0c23b6afaefbd9a7f9989b9df516293cb2d60f0d840470091899d638841e",
+      "olean_sha256": "93771ed5edd4b94bda163ed7353803d7a7112e9ce93aa7df980d1343fbe489dd"
+    },
+    "Trefoil.Stability": {
+      "source": "Trefoil/Stability.lean",
+      "source_sha256": "7c1c0b874a0de2d3fe1e01c3e5e051f879ec4e5f82c9e2c8708260b8eedeb684",
+      "olean_sha256": "e315510054516efea64b898409bcfd54e293bd50feb1fce219e537630369f4cd"
+    },
+    "Trefoil.Ambient": {
+      "source": "Trefoil/Ambient.lean",
+      "source_sha256": "71dc2296fd987845b96164a64565ae809d086bc9be4d90b406cc1c96b649a707",
+      "olean_sha256": "a5330bfcd1f0b2a027baff55ab6ac29ff2f265a818cc39307f40b0763025dac4"
+    },
+    "Trefoil.Interpolation": {
+      "source": "Trefoil/Interpolation.lean",
+      "source_sha256": "b70fb4b96a65ddb0944e3f3c116c8ae3f30b3f748dc0f4771829030c582516bf",
+      "olean_sha256": "8c20d7dcbeda2a580bbae5c6342ae640ea78afe7e37bdf65ae0cffde2789c4f3"
+    },
+    "Trefoil.Polygon": {
+      "source": "Trefoil/Polygon.lean",
+      "source_sha256": "8698ad5a69cd8a55e4e81f422b25c0961f91f40e68fc9a73e91fef7f14e45e01",
+      "olean_sha256": "2a81e0e4a4cd709aabd335e63aa6778e6682b1e55f1af3e2a7e885b5e2d9353b"
+    },
+    "Trefoil.Cone": {
+      "source": "Trefoil/Cone.lean",
+      "source_sha256": "a778a2d305de5578f929ab80eae85bb4603f6bbee9e636075e28e86a04d98d4e",
+      "olean_sha256": "e9f4505418dff64483919d0873596e64f1250ef3e14f50d86afa190a5616d893"
+    },
+    "Trefoil.DiagramLift": {
+      "source": "Trefoil/DiagramLift.lean",
+      "source_sha256": "d4b36ab337936dc62ebb06e09996bb84ec827f17726da8113c3791c9062395e6",
+      "olean_sha256": "41fbf7eacf4a9757a88b16246d2b96e1554e6089d3f7e6578df8ba335946f144"
+    },
+    "Trefoil.Normalize": {
+      "source": "Trefoil/Normalize.lean",
+      "source_sha256": "0672bc2cd8511a9f4bfaec91c84968e2dbd93eb53e66167da0c312d33aa70a8a",
+      "olean_sha256": "b1a1ccb012ac1fe2d8f44a931e2f10be004b622879aad5030c606616f1b5767f"
+    },
+    "Trefoil.JetWitness": {
+      "source": "Trefoil/JetWitness.lean",
+      "source_sha256": "9e3ccba93e1be12eafe48b94d2fa90b46174641dad911cf9b32547d03e1835a5",
+      "olean_sha256": "dad5e092de1dec006984899960e1fccd9b3eceb31179b6817fdcea22ef768fed"
+    },
+    "Trefoil.Jets": {
+      "source": "Trefoil/Jets.lean",
+      "source_sha256": "694b90b1a039a5347ba61aa9742756eefc7345c4b4b23ada83c79ae3b87dfaf5",
+      "olean_sha256": "086456c3633950d0d309066ea8659831ecf86b0b962edbfe0f9afe67b67a2a07"
+    },
+    "Trefoil.ArcReplacement": {
+      "source": "Trefoil/ArcReplacement.lean",
+      "source_sha256": "0bdd301854b29f22be35f38fad6efc22773554a4ad3a835d0b310b2cec04812b",
+      "olean_sha256": "8bff53695581256ed34832142d40e4bb6643138e17674546604db39c4e8c70ad"
+    },
+    "Trefoil.FiberTrackMotion": {
+      "source": "Trefoil/FiberTrackMotion.lean",
+      "source_sha256": "167603f8bad824d0fbecb240c5645389fa5ddc0937088fad149bd4fbc8150c21",
+      "olean_sha256": "ed325930bcd700d192f773cc44cf14d952347888c4ad043e91535b6845dc2317"
+    },
+    "Trefoil.Tube": {
+      "source": "Trefoil/Tube.lean",
+      "source_sha256": "dfb046c490c806678e15f74d183c90ec2d8021e3385599a0d0505a2748a75579",
+      "olean_sha256": "4f7982700899107b3e7bf40a4d9a73fdf13e9d4d3c583c68332766f824410689"
+    },
+    "Trefoil.Cube": {
+      "source": "Trefoil/Cube.lean",
+      "source_sha256": "f67e4db898c85ec0b3c5fae63a08030284767eeaf3ff0dd8a529e673414457d9",
+      "olean_sha256": "5f17548d22bdcb96895e745e03f793546ecede375263e79c737ba242acdb5b95"
+    },
+    "Trefoil.Piercing": {
+      "source": "Trefoil/Piercing.lean",
+      "source_sha256": "dd88b1986f76160d4cbd1d904a8c7cddc8f03ed6524b3e8c5ea57859a426aa81",
+      "olean_sha256": "0331e74e4ae57e4c7bc80d7f96133db9b110366e2554d4e495d82b39d6b05a22"
+    },
+    "Trefoil.Ruling": {
+      "source": "Trefoil/Ruling.lean",
+      "source_sha256": "58a27bb984a75b48b13bcd5ce33e6507f0446f398dce84bad38420425ed580b3",
+      "olean_sha256": "84503edcb27291c164d38384b79e5e408b368eae2cd59252da8450355d75093c"
+    },
+    "Trefoil.Repair": {
+      "source": "Trefoil/Repair.lean",
+      "source_sha256": "60c56f19b1fad141f5b8c04226a5e3fa536ea51b9e4929d94ebbde1e46f0929c",
+      "olean_sha256": "bfb7f0e32e6d185e9d8c6ab585cfe900362e0a9a28173fd5b0d93529ed7c521a"
+    },
+    "Trefoil.Cylinder": {
+      "source": "Trefoil/Cylinder.lean",
+      "source_sha256": "b6eadfe35557c920e0771dc1e07322d2181dd7713309d7ca9326097dfc818661",
+      "olean_sha256": "01721e4ee4f4dfbfabd50e18a8d07210552c229ce2c2bd5ef71c765516608cfd"
+    },
+    "Trefoil.TorusDiagram": {
+      "source": "Trefoil/TorusDiagram.lean",
+      "source_sha256": "97155279056fab7e685f7fbafcdbe817999e35f3e87d11783f38dce1af2e4e43",
+      "olean_sha256": "7c2058fbae56ec83fcce568b1bd59be8517ce48bda5a595c1892959360d5a71f"
+    },
+    "Trefoil.ConeWitness": {
+      "source": "Trefoil/ConeWitness.lean",
+      "source_sha256": "44184c3300658d4a6142a97271acded82aaff9fd81c2c0749a72986e33acd010",
+      "olean_sha256": "6452b961394766d18bb2146e8ce610eee29c25feb8281955e93e4b246fec2a8b"
+    },
+    "Trefoil.EndpointTangents": {
+      "source": "Trefoil/EndpointTangents.lean",
+      "source_sha256": "65db343aca57132bf7eaa6aebea28b1fad5797171bccd49747c78e235b19d5ca",
+      "olean_sha256": "4fdde238933e60bb7f78b690285e66201276f69b68f2a8ab86a0a69fe50542e2"
+    },
+    "Trefoil.SweepSamples": {
+      "source": "Trefoil/SweepSamples.lean",
+      "source_sha256": "1f54fc7993c28c217d127bd501dd09076f8b0a99a560572e54f1f45f18882c79",
+      "olean_sha256": "666467c876fdbeb9ce4cb5bf2a833222537fecc5872ae03e0b1b9fa7e8c8a229"
+    },
+    "Trefoil.FiniteSweep": {
+      "source": "Trefoil/FiniteSweep.lean",
+      "source_sha256": "8cc560e0e67c01a01ecb273eb34c3cbeac364b4738328d482f60f6ebdfbe2373",
+      "olean_sha256": "3f8a10fb62f9bc0fec424edd1bacb95e2c73f0ffba1be4a2e83796375717f132"
+    },
+    "Trefoil.GenericContacts": {
+      "source": "Trefoil/GenericContacts.lean",
+      "source_sha256": "41767ccd221ac2c28b2a64016336d5e5c73b810c3f7e2ee6431d0147136cc92f",
+      "olean_sha256": "be3d685d949e1a9895677e519bcbaa2f9a091ff7cbeef0eef2343165f9dcd89d"
+    },
+    "Trefoil.IncidenceChart": {
+      "source": "Trefoil/IncidenceChart.lean",
+      "source_sha256": "e2c53443bb74f66b3cda2f066bf960b6da7e693ac50d1927f5613173d4bc45db",
+      "olean_sha256": "a80b0e7be78f7d811f75ee97ebe36573479f8c23e6fb1cd5c8c16648c594a4d3"
+    },
+    "Trefoil.IncidenceRectangle": {
+      "source": "Trefoil/IncidenceRectangle.lean",
+      "source_sha256": "61b3035cf0060fd7607f0305297df447b473056ed4fca5f2a405b49effdc2366",
+      "olean_sha256": "3d3344fa72b465a0fd0379867aefbedad7e1681f290add00231a71623402dbe7"
+    },
+    "Trefoil.ContactIntervals": {
+      "source": "Trefoil/ContactIntervals.lean",
+      "source_sha256": "3dbf31f3ac268c51683077ab27c30b76a3b592002f906a072b205c1dfedf7d3e",
+      "olean_sha256": "e50fb7f892770a4d659303c65763a1866432bbbbd72107f57a6c02909474ddd3"
+    },
+    "Trefoil.ContactBoundary": {
+      "source": "Trefoil/ContactBoundary.lean",
+      "source_sha256": "287c93d926605692542727de9ba598bb4b4b87c4ed9dcc3c32965314c38d1181",
+      "olean_sha256": "c86ec6671adc9d77b967bb1bf9583600cd77c1b96b8ced04a8fadc34eeb611b5"
+    },
+    "Trefoil.ContactBranch": {
+      "source": "Trefoil/ContactBranch.lean",
+      "source_sha256": "cd68529bf0d67cdbee9a8360483002e4bbe653de99cc864ef150e28da27af295",
+      "olean_sha256": "5c787c9c7f5774ed2a49cf86939f814332ac822d6506a918f97f18c172cf8717"
+    },
+    "Trefoil.GenericSweep": {
+      "source": "Trefoil/GenericSweep.lean",
+      "source_sha256": "1c34102b1bc2e192627e7ceb059c8a38a61c2bfd1262017c544a77dba52cbabe",
+      "olean_sha256": "5f900fc4e6ffaa6f6404c9db0136c35fdb8c18fdc46acdd3d57342a9922b6485"
+    },
+    "Trefoil.Planarity": {
+      "source": "Trefoil/Planarity.lean",
+      "source_sha256": "50657f52af327de121f67b3b275d9cb7321e1ecf8eb0d250e2a44301a9c608f1",
+      "olean_sha256": "706648d71cf660bc581da4cfaaec2b5e7e5d1456f1089292df8e2f192b63aec9"
+    },
+    "Trefoil.OsculatingPlane": {
+      "source": "Trefoil/OsculatingPlane.lean",
+      "source_sha256": "3f3fda3d2268613e4be00706851ea4454797eb14d174dbb71c99773f06e7882e",
+      "olean_sha256": "5b37875621be102ed9c6fe8611315e1c7aa09c093a1836eb20546474e02e6fa8"
+    },
+    "Trefoil.ContactFiniteness": {
+      "source": "Trefoil/ContactFiniteness.lean",
+      "source_sha256": "279800badf20ec53b02640536b76c4cbf0097b8bee751b9e8d2b4c992ccfd491",
+      "olean_sha256": "f2ad2d5bbe196cb0c50efb2a5eaadf3da5eafb9801d9c0c218c46eb8d48485ee"
+    },
+    "Trefoil.ContactLimits": {
+      "source": "Trefoil/ContactLimits.lean",
+      "source_sha256": "8cced23490fa5680c32577cc626ee95fc08ff0020c129b249cf606417dd0dbf2",
+      "olean_sha256": "83bb53a9e9b5cdcb5637ee11e17af97411065d54c3a83cb651df6c76f536c197"
+    },
+    "Trefoil.RadialJet": {
+      "source": "Trefoil/RadialJet.lean",
+      "source_sha256": "004e72305b95a21509d7694749ed5e07ef44b4fc0a6fb1525a6abc8d6f35a64e",
+      "olean_sha256": "6e144019d6d31244ddcb67895a12dc81a6f692e1153543cdcf06e31f9357bdc3"
+    },
+    "Trefoil.TransverseContact": {
+      "source": "Trefoil/TransverseContact.lean",
+      "source_sha256": "b933d09d0a01b9bddad803856f53a7b716f7938b99bb33ac1f679a2f6ab732ac",
+      "olean_sha256": "aa56d10e97471fcddca1f1674ac01108c17d64c5401ddc2c9112e2433ae85395"
+    },
+    "Trefoil.AnalyticBranches": {
+      "source": "Trefoil/AnalyticBranches.lean",
+      "source_sha256": "d260c020ede6aac9d2279fee8517425eefee573568e1168bf01b0b10a6a17bae",
+      "olean_sha256": "f9894d7c8c41fc3607fb12409d0438ed570d737448d26ede07c5d18d879829a4"
+    },
+    "Trefoil.PowerCoordinate": {
+      "source": "Trefoil/PowerCoordinate.lean",
+      "source_sha256": "97cce8f4dffde30c6a3fab393f9f9604e7eb9c23b31db1ee73ff523bcccd2015",
+      "olean_sha256": "4cff9945aefd4a8cde20d10514d8a4fed7d4dd68607847edd8cd6847a7c9afee"
+    },
+    "Trefoil.PlanarUnknot": {
+      "source": "Trefoil/PlanarUnknot.lean",
+      "source_sha256": "fccc1a76f3ca060b8e4efe254d547f2d46a11790e293de2b882a2ef42a33cd79",
+      "olean_sha256": "a0b55229197bd9d6ea2834537f09b492c74388f63df196434d4856b13c54348f"
+    },
+    "Trefoil.SimpleProjection": {
+      "source": "Trefoil/SimpleProjection.lean",
+      "source_sha256": "73e9735edd80c052a6608cebf9c4405e127a8f08e565724d191276300db05204",
+      "olean_sha256": "f43b0663e1ad64d7751883f39083008a922994c4512809558292efa9bce71304"
+    },
+    "Trefoil.AnalyticDirection": {
+      "source": "Trefoil/AnalyticDirection.lean",
+      "source_sha256": "8e25bf248014af6ad382141c834a93677cd3f4c3db8f0235192ccfc8827f4702",
+      "olean_sha256": "9a2d625919320449fb131a2f54c972027b07d78ac6a597fa4509c20ac082012d"
+    },
+    "Trefoil.AngularObservation": {
+      "source": "Trefoil/AngularObservation.lean",
+      "source_sha256": "041459979e4172055387be8b0af41e39f6896b76bd30fcb1e576eb6e89aa7267",
+      "olean_sha256": "a9dfd4a4bd56317159b717a86ef95c6d1caaf8a44e007a46f2780b06d081dda7"
+    },
+    "Trefoil.AngleSlide": {
+      "source": "Trefoil/AngleSlide.lean",
+      "source_sha256": "864696308a4ffb9e7290177104f0b46edc86e0d6ecfa6cd34d568e7e76fb322e",
+      "olean_sha256": "0276a589855ec610695bc6f74f5c4f55c8120d4e9bcff8ee5160e2209f4d7eb8"
+    },
+    "Trefoil.FiberFrame": {
+      "source": "Trefoil/FiberFrame.lean",
+      "source_sha256": "3410cf24a997a0f416f208dd758fec1895c59cabd94d3f8e7b1e235b07e4d9c1",
+      "olean_sha256": "07f502ce2be61e4ac7482b9f99809265e72c3dfef2d448a3751d96abcb1d91fe"
+    },
+    "Trefoil.PhysicalTransition": {
+      "source": "Trefoil/PhysicalTransition.lean",
+      "source_sha256": "3be954c3de7909113c2108bacceb315d39d0a61c090641da4981a145b5889df8",
+      "olean_sha256": "2924296ddc46de247814ea5cc79d00ae72931444f1fa74e2e63e680fece9056f"
+    },
+    "Trefoil.ShortcutFan": {
+      "source": "Trefoil/ShortcutFan.lean",
+      "source_sha256": "a68c355f9526488ab31ef75d3dfb4ab4129732aa4f41d9b4aaea095a67ad702b",
+      "olean_sha256": "c8f45e77fc48e8f80f157f7c24bb414dcd8246bb79a52c1d20c6162589e874b8"
+    },
+    "Trefoil.FanClearance": {
+      "source": "Trefoil/FanClearance.lean",
+      "source_sha256": "2b00d05b4fd6c15ac6ae37f91eea52e7d72fa432ac621c87c810a78afe8da140",
+      "olean_sha256": "510432ee6735d0bd3cc2b16beef08bef7374dac881aa92fd52f7ae26badbd5c5"
+    },
+    "Trefoil.SourceFan": {
+      "source": "Trefoil/SourceFan.lean",
+      "source_sha256": "6c94e38c4f6ef5e7f0a2eae270e3b118d4fccddb0dfc02beec5a6f7e98178f2f",
+      "olean_sha256": "7d699d1e632a8481dc270903e25b686718eea28bf89ebd7ca64555210b4f213b"
+    },
+    "Trefoil.FanMotion": {
+      "source": "Trefoil/FanMotion.lean",
+      "source_sha256": "4f12f1090e83e69a4d045e38e339f58c3ed05c99f71238f3cac0068c5b1183a9",
+      "olean_sha256": "de8800493c0dc2bbe300330f035eb89f153cf5415d30e64d6fe6774eab606f46"
+    },
+    "Trefoil.MaskedSlide": {
+      "source": "Trefoil/MaskedSlide.lean",
+      "source_sha256": "a39e435d37775e3ee8c92e1bd2ee613c693e0597da48977282f8b4e251071e5d",
+      "olean_sha256": "21a2e79657951f0c7df8e066b77d57a925ad2e85d468c6547eba9611cdf49c31"
+    },
+    "Trefoil.CrossedCuts": {
+      "source": "Trefoil/CrossedCuts.lean",
+      "source_sha256": "bf1e63e32fc4bc9efc3e6dd78c94e7fe083c4e1e7789bf4282e2fb0eb52de72f",
+      "olean_sha256": "f9019f9533a5b06bb26fecbb55841689308a8c8fef27696fa2f9811c5606b983"
+    },
+    "Trefoil.RadialSplit": {
+      "source": "Trefoil/RadialSplit.lean",
+      "source_sha256": "1f1487429614b17d5936c8383efe5135d133d65b13ff931b3d5e2034bd28f385",
+      "olean_sha256": "50ca635ad75564fae820523f1531b5769c4adde65cc92dc12a6fbd0bea8b8e0e"
+    },
+    "Trefoil.SpectatorCut": {
+      "source": "Trefoil/SpectatorCut.lean",
+      "source_sha256": "87ea23a5759886b79800900fedd505f56999f2f9654f8a9eda26f7862da9f41b",
+      "olean_sha256": "0e1c7027f27dec7d4e19382b30a98772cbc0af1834910eec4abb8168aba529c5"
+    },
+    "Trefoil.SingleTangle": {
+      "source": "Trefoil/SingleTangle.lean",
+      "source_sha256": "99488f637c3c7a3dfc9c2db6ebfb3a8efec7c667913ee52a49a4976acf615040",
+      "olean_sha256": "d61ae17359ef484bc9ea071798776b378d0d0ed120b2276f505535a9fb226503"
+    },
+    "Trefoil.LocalCrossingBox": {
+      "source": "Trefoil/LocalCrossingBox.lean",
+      "source_sha256": "16c15d6a09fafe3e0c0f48ebb9dc60542af3b62e682e663d633ec69e8677e163",
+      "olean_sha256": "dc44d9fb0fc24a1431d1c510fa0f8eec13b71962554798fabfc91ccc0702fa26"
+    },
+    "Trefoil.PhysicalCrossingChart": {
+      "source": "Trefoil/PhysicalCrossingChart.lean",
+      "source_sha256": "e39b3b4a4c522a6e7ac69c06128fa86c84b34fbc2f49eea2dff3ec28d9271f48",
+      "olean_sha256": "12f774d0675972d5b20d22f2f5e5e8040044414af2fc395b64c15b2d6a1bdeb2"
+    },
+    "Trefoil.SingleCrossing": {
+      "source": "Trefoil/SingleCrossing.lean",
+      "source_sha256": "497f750fc6bd40457a71be144286c9690fe981100b90e5a030abfb9f782e9fbd",
+      "olean_sha256": "953bae35e9ebb545a62ac957dc636e4875aa5a2faccd1b81b36e82f48c9182b3"
+    },
+    "Trefoil.CrossingModel": {
+      "source": "Trefoil/CrossingModel.lean",
+      "source_sha256": "f2fc9dcd683d526b8e54a42b292d6181512b8dfb7639f01dda1def0e973206c6",
+      "olean_sha256": "4234bc1981fa29a343d43a311c71434d0a68efcdde12c418441198fea161740d"
+    },
+    "Trefoil.TangleWinding": {
+      "source": "Trefoil/TangleWinding.lean",
+      "source_sha256": "7ee2ad1cace3946c311f7c41b9efbe14fa860e0a34b4d94d800d717db4fb46d1",
+      "olean_sha256": "8630560f40b974c5b22fb571aab82fd4f034b5f3bbc6673f8bbe16ba1b5ca773"
+    },
+    "Trefoil.TangleMotion": {
+      "source": "Trefoil/TangleMotion.lean",
+      "source_sha256": "5064e77ad96d57c792e4356adb031591a42668f5e45b9d422bbf21e65a87d7b0",
+      "olean_sha256": "5511b42acb40c5b7b38e831a1dc44ce82a81ddcf55ca90cd723b788aee4696fd"
+    },
+    "Trefoil.ContactPiercing": {
+      "source": "Trefoil/ContactPiercing.lean",
+      "source_sha256": "5acd8a9cf70c9514d4390f62973554629e1b94d12d322e498bba594fcf8bd1ec",
+      "olean_sha256": "cc465ad308ea3e09d4634fc4f588aad02b79c452d197aa1eee7821076fd4b69c"
+    },
+    "Trefoil.ContactWinding": {
+      "source": "Trefoil/ContactWinding.lean",
+      "source_sha256": "a42cf163cef14efdb892d32339947f38375544cd6183ea3673d20abde8289555",
+      "olean_sha256": "814c8f1c006b235d53588950c9bfeeaff8ec5841d273988820fb858c5cea0631"
+    },
+    "Trefoil.ContactPatches": {
+      "source": "Trefoil/ContactPatches.lean",
+      "source_sha256": "b64fe6b757f250cb4b330f98822c8b0fec58708809829e74d29c0e50e647e203",
+      "olean_sha256": "d9c4a765dbf1bc5564b8281daf43c5029e73df759aeeaa87708fd245df0963ed"
+    },
+    "Trefoil.OrientedSmoothing": {
+      "source": "Trefoil/OrientedSmoothing.lean",
+      "source_sha256": "16e20dcbf9b5ca4782055e423a7c1eb5b4c84ec45d8c6f930857599a046ae97a",
+      "olean_sha256": "75ada88aab798adc7fcde80d40b19ea7cba34fb3c573b26a7550511b73d10a53"
+    },
+    "Trefoil.OrdinaryTransition": {
+      "source": "Trefoil/OrdinaryTransition.lean",
+      "source_sha256": "218ae11d87e1dc5f50a0e7b0a1f068ec8e7166c33cff06f91e7c0954060ff40e",
+      "olean_sha256": "6d76ee628a8cf70e7ca00a59e4d25eddb61483fb246f43fbba07d84a4130ddbd"
+    },
+    "Trefoil.CutMovie": {
+      "source": "Trefoil/CutMovie.lean",
+      "source_sha256": "85f3109b391b744a63f8a2e75eaaae88cb9eb58e415701f592c17b667b080fb2",
+      "olean_sha256": "7066b946b2ae2d932c18b28dea506c01ffadd309ef64a8fcc226fa2aae304834"
+    },
+    "Trefoil.SimultaneousCuts": {
+      "source": "Trefoil/SimultaneousCuts.lean",
+      "source_sha256": "e022b961d8268f3d2bb0d0346735059083c95acf8d05280bdeadd46df157a82c",
+      "olean_sha256": "2516e890ab1b1e2b9c0609fe888ca0182f3690696ffeedc081ba1ffefd8fe00e"
+    },
+    "Trefoil.GenericSecants": {
+      "source": "Trefoil/GenericSecants.lean",
+      "source_sha256": "632ccb22b62db15039fef0a0a1c6d3dde3ab7197083f48b873e69ab15d3846db",
+      "olean_sha256": "2fac5f6477a2746f8a14d4369c66ccc1c4765383d9076a229a984323eda25c99"
+    },
+    "Trefoil.DisplacedContraction": {
+      "source": "Trefoil/DisplacedContraction.lean",
+      "source_sha256": "aa56ecb4ffb12cecddbf674398fbd543de97411d76698647f3af3621740d2c29",
+      "olean_sha256": "77c5e8d61060eb18a77a473ee3ec6bdd53db95107d8952229152d4a14dc4efb4"
+    },
+    "Trefoil.RadialPiercing": {
+      "source": "Trefoil/RadialPiercing.lean",
+      "source_sha256": "ba436ff9e0180ed84a00569e3a8efa1d56ac6918e3749a96cac400facc74d7b0",
+      "olean_sha256": "3515ee2524efee16b5c4adbddec66f9434b08b98a196a39bbf8be492cec7726f"
+    },
+    "Trefoil.SmoothingIsotopy": {
+      "source": "Trefoil/SmoothingIsotopy.lean",
+      "source_sha256": "fc4a735204f63b25d319718e8d2a144fb40c5048ed8890150341ea057fd8e758",
+      "olean_sha256": "5b781b5b1b85547c918ef425de2d1da3b2217d39c47523e9effa19f6de85cb17"
+    },
+    "Trefoil.SmoothingContacts": {
+      "source": "Trefoil/SmoothingContacts.lean",
+      "source_sha256": "fb37dee2f423680d571ce1120915878193aaa08a396065099ac2b233f513b9a3",
+      "olean_sha256": "9240aa262d34b40e8874eb3f3a05cebef1dcc5ccbe4496438972e974d63876ac"
+    },
+    "SourceCrossingResolution": {
+      "source": "SourceCrossingResolution.lean",
+      "source_sha256": "d938b7eeea54f09cf9321bb3526e24f4f56ab1a0d47ef3556d2e5a4a21e5a774",
+      "olean_sha256": "1f31b42a49d14df84f8b92b8f1775201f5c10d71d8292bbe9f1cdccdb40726ae"
+    },
+    "PhysicalEventApproximation": {
+      "source": "PhysicalEventApproximation.lean",
+      "source_sha256": "eddbf8aa3addbbbb921f3a90cfd3432a9683489d8c0b7116ddd765ef3b8b6f63",
+      "olean_sha256": "8439b12eea2e21e5578662f9cf444f0b157575c1a37962efdc2fb925789ec945"
+    },
+    "TransferProgress": {
+      "source": "TransferProgress.lean",
+      "source_sha256": "386b7226f0a99bb187b00abac9959f608a0a13fed6591716bc9895da2690f4aa",
+      "olean_sha256": "8648ca729039c491905643bf14ebd8f88ddce1ee312da9e38cf8d6778f326767"
+    },
+    "TransferGeometry": {
+      "source": "TransferGeometry.lean",
+      "source_sha256": "bbe4b63f6ff281eba3873490d1ac1a238b57efd1fcbd8e8aabc9867e7cfb55f1",
+      "olean_sha256": "8d5970b468731c8db121eefb94adfd00dde3205af98b3fa4e8a3ef68474d937a"
+    },
+    "NearbyQuad": {
+      "source": "NearbyQuad.lean",
+      "source_sha256": "7e9e0453d40c14066516d051f546d13a255a524ce8b312365dafe4dcccc1d1cc",
+      "olean_sha256": "bd6362106d169240f2fd05304360910200f5689c98aec650378a51485c90303d"
+    },
+    "ClosedArcClearance": {
+      "source": "ClosedArcClearance.lean",
+      "source_sha256": "64deb6733ad22f95cd2236cc2b33b3c8e2a3d66311adfaefbbbe790a5ddc653b",
+      "olean_sha256": "bbfa049bb3369541cf165bc6a42345b0616c8307402de4e65f0e6e0f4ab847aa"
+    },
+    "PlaneAtMarks": {
+      "source": "PlaneAtMarks.lean",
+      "source_sha256": "d48693335b5b48212bb8b916c4c18f5f2e38b14ff8ba4077fc2bbc89b93c77a0",
+      "olean_sha256": "05d354a5ef731c11dee80bfe055c7768da5de4e1a0c384d189d0eac640f35e72"
+    },
+    "PlaneSelection": {
+      "source": "PlaneSelection.lean",
+      "source_sha256": "57f97662014d47510d6955629d3845935b38b6f97d723de5fea8283db2786387",
+      "olean_sha256": "33dd40103366c60500e143f52df59931c2b673022dfbf68aa498002bda436dab"
+    },
+    "Trefoil.CrossingWindow": {
+      "source": "Trefoil/CrossingWindow.lean",
+      "source_sha256": "b06d668417f7448675e6e77f6e9f6b4363c86cdf79e82d8edd0b06a9f238ae27",
+      "olean_sha256": "f3c65921756be753ed46db61191c6ad251d47ee2c1f86ca9868e725f694bd4ef"
+    },
+    "IntrexagonContactOrder436": {
+      "source": "IntrexagonContactOrder436.lean",
+      "source_sha256": "1b5a6350f4578052c4866fef72de5c56661a556a1fa712ef6ca9de1cbb6f62a6",
+      "olean_sha256": "9f659dd928699544d7425e1a13b53c8e5d9efc3a629b81f2a38ecfe39685366b"
+    },
+    "IntrexagonAvailability436": {
+      "source": "IntrexagonAvailability436.lean",
+      "source_sha256": "72b97c30b6291a5390dc5e31e08733f0ab55f171e1392d481efc9a9e6fc2fca4",
+      "olean_sha256": "2e41d24d8e0884dbf509bca2ce87b064e0b0c6279bda610dccd8f80b3ca019fa"
+    },
+    "IntrexagonReversedChords436": {
+      "source": "IntrexagonReversedChords436.lean",
+      "source_sha256": "2e4af91c92fa74f0ddf139c01d76a9c37d9438c074e2c148000747e481654ac4",
+      "olean_sha256": "cc11e951d8d346bed25ff009d1e10758524bd80640a2c18d7f69518a7c10ee34"
+    },
+    "TrexagonDirectSamplingEndpoint": {
+      "source": "TrexagonDirectSamplingEndpoint.lean",
+      "source_sha256": "3acc1718012fcf31b37048aa150a8d9641c372cffcef4907c8b11d015c3c9f90",
+      "olean_sha256": "1c4f5201e9009185b20db85212e76512cc7059bd6227634e5d3dbe335f49acb7"
+    },
+    "TrexagonDirectSamplingPolygon": {
+      "source": "TrexagonDirectSamplingPolygon.lean",
+      "source_sha256": "93bace1352c4fffe089f08ff98b2f73b81b6734ae0c621c5e0a2818206b80e70",
+      "olean_sha256": "469feb1e3aabbc1bce52e3144dbf5e3faad7cb343355d548823ae3c783f7fa47"
+    },
+    "TrexagonDirectSamplingChamber": {
+      "source": "TrexagonDirectSamplingChamber.lean",
+      "source_sha256": "286cbd35f89eb1ada54daebf7e89a9c711e5d1cfa623cf39c3c099034d5b83e4",
+      "olean_sha256": "05552ffe751a78168aff3a4d0b49309b56a2a32103d44064b7d99bc256a1fee0"
+    },
+    "TrexagonDirectSamplingIdentities": {
+      "source": "TrexagonDirectSamplingIdentities.lean",
+      "source_sha256": "8773b983ba5d9b32c5e77900b275a8b4dfa3dd2bf9eb4c23ddfe9a5c7250b881",
+      "olean_sha256": "7212c2af83489a52f35f704742f31d3289d611445e28b16646273d5c8c5444b2"
+    },
+    "TrexagonDirectSamplingCore": {
+      "source": "TrexagonDirectSamplingCore.lean",
+      "source_sha256": "aa3cd3be7ebbc7459557975f0a9db6fa7770c4ccf980a7534ed8540e60a83704",
+      "olean_sha256": "ee61b314345d726e5999ec2ddbd6dd842114e0daa1e72b091791a5635e7a39b9"
+    },
+    "CurvedModelCoordinates": {
+      "source": "CurvedModelCoordinates.lean",
+      "source_sha256": "9ecdcc986e7d9b8c0ebece00899ce4fe0a1bc2a0ed763d1aeda282801bb1bf11",
+      "olean_sha256": "f752133bb5d98a99252ca7fcb49873a76213c9b4c25222951e8ccb9af8ca9a8b"
+    },
+    "NondevelopableTemplate": {
+      "source": "NondevelopableTemplate.lean",
+      "source_sha256": "591f124abdf6c27eefad4b219709b6a95c69e0b8e58a60ad2c36984b9a1f87a8",
+      "olean_sha256": "d5a9e80f2153bd5efb6ad2514038b3a7d03001d650334aea78496257ac75d6ea"
+    },
+    "RulingTemplateCoordinates": {
+      "source": "RulingTemplateCoordinates.lean",
+      "source_sha256": "e1fa949908b5f8c331856731d7a5f9c33247e992e8a2be8365e14a1f509902e6",
+      "olean_sha256": "6e95b3c7e8c0e4c059ad786c21ed1f03376d72d01c8c64c8c5b33739d17734e0"
+    },
+    "CurvedModelClassification": {
+      "source": "CurvedModelClassification.lean",
+      "source_sha256": "10caafb2203e536fc36967f2de36ac72a8aa37989858ca88e3542077241c18bf",
+      "olean_sha256": "58f77c84045bf06186710d78b7319ac8c68a5b7c6ca8d94f55528bf76ef518c6"
+    },
+    "CurvedModelSource": {
+      "source": "CurvedModelSource.lean",
+      "source_sha256": "45c7045822d001027f8d7bade37d228534dc8ddeae53511e7c2934122bc2e91d",
+      "olean_sha256": "970e33dccd3af6b74b2ac41653a06cc43c826870c5159d080f77bccf4d153d6f"
+    },
+    "SideSourceModel": {
+      "source": "SideSourceModel.lean",
+      "source_sha256": "bd4194c399d3da9302f74035119f9ffcbad4341843e464c6248962d83d1f2bd2",
+      "olean_sha256": "3c94d4f48b9f56e406daca8f98c808f6a9192c72b6ca8d6cee24e1ffd7f0b0ff"
+    },
+    "SideCanonicalModel": {
+      "source": "SideCanonicalModel.lean",
+      "source_sha256": "82936cfabb260a92bc8763ebbf593b22e7c4238d974761827f8fc87d89f3a9aa",
+      "olean_sha256": "4a5730eab0b0d458b6dec3410c0470cd10467021fc42199532e078be7e373c77"
+    },
+    "SideRegularDiagram": {
+      "source": "SideRegularDiagram.lean",
+      "source_sha256": "9a1f3b067944326b57ad2137b66e93c4ca4606d44208a592650eda6ba56f302f",
+      "olean_sha256": "75e10359aebc52301e7b0da26c904ba4da66ffe29925ae7f457eeda47d41742b"
+    },
+    "PiercingCoordinates": {
+      "source": "PiercingCoordinates.lean",
+      "source_sha256": "601945d23588c6bbb91737ee5f7188112b93fbeb59ef8aa5d49a794972f9421a",
+      "olean_sha256": "adcba18545354aac515fb7d83a230960e9d7521819842912a592a37043b59c77"
+    },
+    "EmbeddedHexagonMotion": {
+      "source": "EmbeddedHexagonMotion.lean",
+      "source_sha256": "02a1b9229e93f08ee61d61210912341f00bbc50602f40ed2a07415e99ee37443",
+      "olean_sha256": "b111fe3821b5bb7a41e0aff025db9bbcdfe0e579059bc69cd2181adc0db70aaa"
+    },
+    "ResolvedHexagon": {
+      "source": "ResolvedHexagon.lean",
+      "source_sha256": "8087a05706c3caa409b48f03f40368b855de9f945d417c3c1b03623b7daf2218",
+      "olean_sha256": "a25e0570304549c543ed14e2dfd994c8ffe7355963b52de2cafa63887d2e116a"
+    },
+    "AffineHexagonType": {
+      "source": "AffineHexagonType.lean",
+      "source_sha256": "fb5b6f45c3a88a0d2bae7cab9bf7aec6fba8a05c08b7d20ab8c3b88d9321dd96",
+      "olean_sha256": "9b82fc827cca3e2a07f95748f45db718d1eca7188112cbb62c344ed4c4fd454a"
+    },
+    "SideCrossingDiagram": {
+      "source": "SideCrossingDiagram.lean",
+      "source_sha256": "b85aef4171b47f2ec9cb29e2a2683e241e7f92013632ca98f75347fe580ebd5d",
+      "olean_sha256": "576d1c0aca07c7ed50914a2d143acc3a34c3245411d36e43791bbbebfb229676"
+    },
+    "SixSourceResolutions": {
+      "source": "SixSourceResolutions.lean",
+      "source_sha256": "cb9f1167fb75cbf1699ca634ff319d6bfc2c43e33781062075d3498cce54509b",
+      "olean_sha256": "d117bcd9b64a323dba15a21e5c3ffe1d6aa324d1d14381fbb9fe2e48e62b9e5d"
+    },
+    "SmoothedDiskPiercing": {
+      "source": "SmoothedDiskPiercing.lean",
+      "source_sha256": "905f7a3daeee7247b070ce3eb492266908d3dfa88ead3a6f3f4633fe86a0a722",
+      "olean_sha256": "ead7eb9cbef2a4ce4d5198c002fc0d1a6c770128d8c6005e49d3c52266761d65"
+    },
+    "StraightResolutions": {
+      "source": "StraightResolutions.lean",
+      "source_sha256": "edab22a808c731c2e1a15be391c2d8114a5fefe778f92eb18c02c51282ecac46",
+      "olean_sha256": "fc7b47c286717a9ab9e2b5960f2b3d2374c4aaa02f42dfc8784b3864a03fd507"
+    },
+    "ResolutionPair": {
+      "source": "ResolutionPair.lean",
+      "source_sha256": "0c775163e3f693e75ad8cfe5d046738cc9a824440ecb447774137dff36d147d9",
+      "olean_sha256": "347522f2f6a7aeb858ca4779dc65435b2a7d32448c6c74cc747b468e142da588"
+    },
+    "CompletedPlaneSelection": {
+      "source": "CompletedPlaneSelection.lean",
+      "source_sha256": "c2b202bb2674149045e8310e6a95fd90b152c8c36c1ba34725372f55037199ab",
+      "olean_sha256": "db00a3d3c2e04b964d89ff11609fcf87857464dc68f5254436ee2112e66b75c4"
+    },
+    "TrefoilSmoothedResolutions": {
+      "source": "TrefoilSmoothedResolutions.lean",
+      "source_sha256": "488119660cf67533778f8f74c8acbd135695893272bd20d0aa3d113f78b7dd82",
+      "olean_sha256": "449738acbe53d2dcc6be52fbaa023e179c88f35575322b4e732b5c02edb67774"
+    },
+    "TrefoilProofStatus": {
+      "source": "TrefoilProofStatus.lean",
+      "source_sha256": "e93f02401fe366071c4a6ebb09cfcace7798f5cf8b8e30933a26a35c087a1443",
+      "olean_sha256": "c50b565cb898391433d9671720ad63759529ac1c55ae22e5b7d3e136803d15e9"
+    },
+    "LoopPersistence": {
+      "source": "LoopPersistence.lean",
+      "source_sha256": "0726be9d72256a06544ae923cb9a5b291b27ad2fbe6fa113713ad086a3af9108",
+      "olean_sha256": "dd6f0cd0d7ba9499f4769fc4eeac2b441517dc7f5774144ab2688e814855e198"
+    },
+    "EndpointBall": {
+      "source": "EndpointBall.lean",
+      "source_sha256": "d838bd011c57760e185df99fa5b198e7255d553924400845bffd9068ebd9e82a",
+      "olean_sha256": "8cee37b35165acc7d37d760f6a0e064071cfde226e24aedcc7ec7386b96e991e"
+    },
+    "TrimmedMotion": {
+      "source": "TrimmedMotion.lean",
+      "source_sha256": "f0d7f5e60162b9e9dcbfa272d2df4517e866039e5e6f7d7ba0c9ce566c9980b8",
+      "olean_sha256": "c19829fac7f51039438dc9bb83446e0135a0f6d24b86e3c03df165a8b73e8395"
+    },
+    "CyclicSourceOrder": {
+      "source": "CyclicSourceOrder.lean",
+      "source_sha256": "3693ea41bbed9cf9aab7d4ff4503123eb46da5dbebc01a1cf678eb7237dae288",
+      "olean_sha256": "f0daa349564308c447396a6039c6cf0dea934d2e31de3922792b41aa18354ad2"
+    },
+    "CurvedResolutionWinding": {
+      "source": "CurvedResolutionWinding.lean",
+      "source_sha256": "5a4afc34e18babdd71aa159df885af0862471bf7ca6efec0b533843f345894e4",
+      "olean_sha256": "da0d2fdab3793b2d9661b4f2c530a0ded7ed3e878f3ef05e4f0125fe155970be"
+    },
+    "LocalMeridianCrossing": {
+      "source": "LocalMeridianCrossing.lean",
+      "source_sha256": "10c2a31528f8a51c0cbb348231675b3d9290403be60d37c788fbdb8a12aa493b",
+      "olean_sha256": "4e6aa202fad4f99155d482ae4befc72af47c94823a6750ecaa3f43e2ba1d6d2a"
+    },
+    "WindingGeometry": {
+      "source": "WindingGeometry.lean",
+      "source_sha256": "cae31a558c095fb3ed5396e4800bf495e02aefb1dcb3855e9d75e21b39c2ffae",
+      "olean_sha256": "d3c88593bad2ac03fd40d6066bd2c356de62ff8c04488b4fa49078b37fb5951b"
+    },
+    "MeridianWinding": {
+      "source": "MeridianWinding.lean",
+      "source_sha256": "462b7a63f17bd86bc65feb7a22fd5318a63598202b7b52454fbbb694955bd390",
+      "olean_sha256": "88fb279b482b96fd64c05475d2e086f620e3ba11d5abb397e97e81ba93fa0cc3"
+    },
+    "PiercingMeridian": {
+      "source": "PiercingMeridian.lean",
+      "source_sha256": "6626bfce74f384ecc5558be25d099aab305523d8930c30693fa5e16372b518dd",
+      "olean_sha256": "91ae587adaa0abb343466c81fd8bb0fc308760e90c84e025c68d17b5e9cdf103"
+    },
+    "SmoothingBoundary": {
+      "source": "SmoothingBoundary.lean",
+      "source_sha256": "53aedda69f4071129f6c6aa3d251a5c0083b522e23f10fb4237c6fc36f1b2f3d",
+      "olean_sha256": "9a483249ec134b6351b4a3354dd46ca8ace86615f14452752bc181745c49eda4"
+    },
+    "FlattenSmoothedDisk": {
+      "source": "FlattenSmoothedDisk.lean",
+      "source_sha256": "e049b930ea01642cfa9004f3e6fc169eed1b9a75dc94ff86c3044bd38cf4d9f9",
+      "olean_sha256": "418b0e3f5dea18460142ca265d5924d96d7772e7dd028dbb84a90ac6b7602ad8"
+    },
+    "ResolutionWinding": {
+      "source": "ResolutionWinding.lean",
+      "source_sha256": "1db2701ea050da7b868755cdb2f4c9ade5aca555f6bd62968b802bf39bbf837f",
+      "olean_sha256": "65dbc0877e451c04575b2f2cef7cc83ef200e85b0de26876e04b308bad3e4c55"
+    },
+    "CurvedModelFrame": {
+      "source": "CurvedModelFrame.lean",
+      "source_sha256": "a4ef05ccf0678119885a5228ccadcaaa8ba2276a9412e01c23d326eebd6dd3b1",
+      "olean_sha256": "ac0428a04f3bf6d27041c39adf2791670aa549eabf2860af057716077147b46e"
+    },
+    "CurvedChamber": {
+      "source": "CurvedChamber.lean",
+      "source_sha256": "60fd2a27f12d196160464738983fe6f08b3121b59e6367c69875b0e8a1f6c0d8",
+      "olean_sha256": "b201ce83a75037395f06568f671a5188b11649d815c077998f9a6820c3933f7c"
+    },
+    "StandardTorusIdentification": {
+      "source": "StandardTorusIdentification.lean",
+      "source_sha256": "d2e2827993a646d3cc009ada0226cc281af59d8d90d3895424b4d01b7df7fcf2",
+      "olean_sha256": "f8c619101d50f1e97b275d959eeb91b1de93e5631cecdd590d8611c927f2e2eb"
+    },
+    "StandardTorusTrace": {
+      "source": "StandardTorusTrace.lean",
+      "source_sha256": "83d7ab6903d2b15d8a89d29e61272a6c076075aa0c582c4550d06aade0d07376",
+      "olean_sha256": "8ff1b4d8454697206bba13955ebf8a174332cd3286473d88709e7dd7043aa958"
+    },
+    "StandardTorusLiftedProfile": {
+      "source": "StandardTorusLiftedProfile.lean",
+      "source_sha256": "3fae89d546d6491408d9719096be334592c3fad67ab20464fac8ba7f6747239e",
+      "olean_sha256": "8b67dc2e623794e55568699e1cec20fd3571cbe3523016ffac029f294f6c2fe8"
+    },
+    "StandardTorusHeights": {
+      "source": "StandardTorusHeights.lean",
+      "source_sha256": "5870ad9f85a0c7a0b21f565e3fe85e45afd871575ab50d2b2dd7a93d4cd14843",
+      "olean_sha256": "c3bf878b286a607d30e97a9e489837234bb1c3b3993b86e68aad9b1c5e5dde85"
+    },
+    "StandardBraidView": {
+      "source": "StandardBraidView.lean",
+      "source_sha256": "bd87565916fbe43b8b614a3dea66a4e52ca201883ea251e8dc2b53e1916a52ff",
+      "olean_sha256": "d09823aefd0724084c9e869d02f81a6d335a165953fff965c65c616e735adecb"
+    },
+    "StandardTorusProfiles": {
+      "source": "StandardTorusProfiles.lean",
+      "source_sha256": "ceeec5b0923b3e8cba23e48f3a369600c56ae9cfeb57e6acfd80eaf25eb9ce59",
+      "olean_sha256": "9e14b0401800925ba7ee7e8af4cb4762fb8feda8b1359f7c4fc039fab9f2ba9d"
+    },
+    "StandardTorusLift": {
+      "source": "StandardTorusLift.lean",
+      "source_sha256": "74812a07706bb8ab544a6b257f116e0bb1ec6659fc7db92893a3621b17f0d277",
+      "olean_sha256": "264bb4548cb215cfcfb36a3852fc135efc9d718d87d993b72a9e842aa78adeaf"
+    },
+    "StandardTorusPhase": {
+      "source": "StandardTorusPhase.lean",
+      "source_sha256": "344b8fcb6b2d073653cd686f1d9a89431fa71b2b7857153936e96b4d62712a4c",
+      "olean_sha256": "5eed5b0efa73840fe20a886f897513413cd810ed7144cc3bedb7367926f5bc61"
+    },
+    "StandardTorusMatching": {
+      "source": "StandardTorusMatching.lean",
+      "source_sha256": "f3564e64d0b7137ba0ee7dbe0c9e1b655f5203c6c00f4c712aefbe5607e94c9c",
+      "olean_sha256": "15a89b7969725bcad685c4f70421f7ae8526286f3e8b6a8a45c42bc5087e2b80"
+    },
+    "StandardTorusTarget": {
+      "source": "StandardTorusTarget.lean",
+      "source_sha256": "1196a0c3a90cc4f325a10f551935e10c87b25c5796fcb9f7059c1cc81b4ffbe7",
+      "olean_sha256": "1dcc43cee10b306611494c0fe9005dcf3a0473afb709563588ed128d06278916"
+    },
+    "StandardTorusCrossings": {
+      "source": "StandardTorusCrossings.lean",
+      "source_sha256": "8edbbd57874ad9df20437a8c57e99f2c54c6ab6057d162584be61704fe1916d8",
+      "olean_sha256": "7251da612870ab90c200c97926f9c81fa870f91df48a1a0fe8ee26fb42fef1a5"
+    },
+    "StandardTorusSourceAngles": {
+      "source": "StandardTorusSourceAngles.lean",
+      "source_sha256": "f9c825ab1d5fb4744e704272f72ceb202797fc655e739f7e4a74f0db9e1f9f8a",
+      "olean_sha256": "fe23450346466461ca626311dd4bccd027cea00a9f3622b39ea938c4f48ee4bd"
+    },
+    "StandardTorusAngles": {
+      "source": "StandardTorusAngles.lean",
+      "source_sha256": "50ebae420242191f1b7b1db3349f63193e8065980784790716e0ba13f67818c0",
+      "olean_sha256": "bb6c6d2fdd7d829bbacca59a8a3c330171521ae8bd53fdac6dfbfabbae49716e"
+    },
+    "StandardTorusAlignment": {
+      "source": "StandardTorusAlignment.lean",
+      "source_sha256": "7f5ed8a9f9c24b125fe2529c71202883dcdd0891a51fa30713c08e48b39e1de6",
+      "olean_sha256": "abe5f469c98913b964f418a7719738213cad71eab4252a809e38741863924e9c"
+    },
+    "StandardTorusDiagramLift": {
+      "source": "StandardTorusDiagramLift.lean",
+      "source_sha256": "6f9e6f1ec581e6998f9b6db0fa095f700c01562cdcfc0aad3cb7f4ae8100f9fa",
+      "olean_sha256": "84259fe2b102c365441fbc3a65c88df3376419fc6434f84b56feab2903bb9b48"
+    },
+    "StandardTorusSheetMatch": {
+      "source": "StandardTorusSheetMatch.lean",
+      "source_sha256": "b8afc15ac14871d3a6a16d4b4e447ad18295698e60c4eafb998e62f83b0ddc1d",
+      "olean_sha256": "a2c73383bb1c58e27ff186fb2aba14fa71c6d66f3af46a029ea4fa69d3dd2e24"
+    },
+    "StandardTorusRadialMatch": {
+      "source": "StandardTorusRadialMatch.lean",
+      "source_sha256": "ffc1d215abb873131f93be5e2ab16f614fb750feb0a78094e50c102d5cba7574",
+      "olean_sha256": "d6cefb2f38dd0fc0b780858c1c79ab508854578a4aa9ec44ef5e70dd4bc9d7a5"
+    },
+    "StandardTorusRadialMarks": {
+      "source": "StandardTorusRadialMarks.lean",
+      "source_sha256": "334439839c69c9ebebeacf59662e73802fb6ef1a314ebddc7c909aa31f72b466",
+      "olean_sha256": "345dbfc8bf9edb4dbaf04fc87debf51add7ec0638a56ce9847a49fd9743e83d7"
+    },
+    "StandardTorusRadial": {
+      "source": "StandardTorusRadial.lean",
+      "source_sha256": "a386c9dcbef428ee11065aa07d31752a05716f98cfc3e44ddc706719466ca51d",
+      "olean_sha256": "1db5fc5b4b5dfb3435f71c2b71140b4530eccdf32c34332913c8c21e71869e00"
+    },
+    "StandardTorusProfileExtension": {
+      "source": "StandardTorusProfileExtension.lean",
+      "source_sha256": "57857e34f25a7ed8be51de9595a683ee9c316b979f290fe280289cd706353830",
+      "olean_sha256": "0293bc59a37f9d155812847005e819e079de5d5bb0a14dc9c3dabd85afdafc70"
+    },
+    "StandardTorusGaugeOrder": {
+      "source": "StandardTorusGaugeOrder.lean",
+      "source_sha256": "ed1efd9edfcb00ee62c6d23e73f03baffc739357ce6ed5928e66696941b8a656",
+      "olean_sha256": "18dba56502b206b9f1e189ed62e8cacbb71a1777f89e3e3dc26174de138ee008"
+    },
+    "StandardTorusCrossingOrder": {
+      "source": "StandardTorusCrossingOrder.lean",
+      "source_sha256": "b21172057555e1459adba355c7ccf438741d31d72e087ffc5bfdf366bb2db37c",
+      "olean_sha256": "f3b965439e46351cf972caf03209ed38fbb51fa309c910117fd77517c98a2dab"
+    },
+    "TrexagonDirectSamplingAffine": {
+      "source": "TrexagonDirectSamplingAffine.lean",
+      "source_sha256": "2875e463fbeaa675eac1c36d5951823af1414cb25f0fe853145c7579dabd6f00",
+      "olean_sha256": "ca38d2b18d1f18dcccfc9b92f1e4b3f2fa945467d78ff573ed8cf9c568957806"
+    },
+    "TrexagonDirectSamplingExclusions": {
+      "source": "TrexagonDirectSamplingExclusions.lean",
+      "source_sha256": "ed603f5927782824a386b0542b1927a9d675792f88a7e92327c5be86581a21b8",
+      "olean_sha256": "3d02edbc05c1bceb47851e2d996addf3c1d31061c8f59f2a5e7316c28df3f0b6"
+    },
+    "TrexagonDirectSampling": {
+      "source": "TrexagonDirectSampling.lean",
+      "source_sha256": "e8041ac86c5071a19d083ca2574f262eb83e3e28c07595d809607fcd58aa9cda",
+      "olean_sha256": "1276a9de954dcfb44c71e307aeae02d257cbc050b71b67a8f9198a60779e28cd"
+    },
+    "TrexagonDirectSamplingOuterNegative": {
+      "source": "TrexagonDirectSamplingOuterNegative.lean",
+      "source_sha256": "babb16794605e6ae63c7bebd20723cc3d466920307e94d0c3dec5a4374fc535a",
+      "olean_sha256": "1e04082b51c3901f6faf0d5519a456f08df7b4d3ad13ca8eff02ce92f7b382d0"
+    },
+    "TrexagonDirectSamplingOuterPositive": {
+      "source": "TrexagonDirectSamplingOuterPositive.lean",
+      "source_sha256": "3834d8576140583c706cec1556bc5c1cd4605bc53e52938e4b7ddc352fbc537d",
+      "olean_sha256": "d114033e4abc1acffcca524538bd6569e496560ad7fcbc8fbd10308d68ce0068"
+    },
+    "TrexagonDirectSamplingMiddleLow": {
+      "source": "TrexagonDirectSamplingMiddleLow.lean",
+      "source_sha256": "ec55174f9e0f75cd594ec9d8c9634ec87ddd0f1f813995e859726109f4de18ef",
+      "olean_sha256": "4ce2dfed6fd8cdc2bab28c8108d72fd5d3c2ac89170241a4c0d023b5d660bfa4"
+    },
+    "TrexagonDirectSamplingOuterSector": {
+      "source": "TrexagonDirectSamplingOuterSector.lean",
+      "source_sha256": "a7f217151452f49b2e34f14f57ce401c725487f7c092a37191be5b650e807198",
+      "olean_sha256": "d9e6ad4f7eaabb027af40ccf89fcfbb1c14b53e9612a23a15bf6db43a558fcb1"
+    },
+    "TrexagonDirectSamplingSource": {
+      "source": "TrexagonDirectSamplingSource.lean",
+      "source_sha256": "e638f2ded7761a8e4497238a2029fec364ece1bffed1ba39707877f16994402d",
+      "olean_sha256": "9e4444102754b8f015143d31c539e4271d987717a448069b701d3c5af3c3939b"
+    },
+    "TrexagonDirectSamplingCoordinates": {
+      "source": "TrexagonDirectSamplingCoordinates.lean",
+      "source_sha256": "e97307cebdc39fa90846eecc528a6d4cea58b6fc616701111655800ec2f018bb",
+      "olean_sha256": "4103061c95a0a735096a0c7a6baa34ca5fcc293b0353d2c8f3541dd60b0d5cd1"
+    },
+    "TrexagonDirectSamplingTransfer": {
+      "source": "TrexagonDirectSamplingTransfer.lean",
+      "source_sha256": "5538ded6477ebdd557a411964f756469055d38a5f94e658c4dd1a58994628e4d",
+      "olean_sha256": "17b12f836fa7fc97c472b631f5750089ab4deb03e659ab0149b87b7b7abd2792"
+    },
+    "RulingSourceSamples": {
+      "source": "RulingSourceSamples.lean",
+      "source_sha256": "0017478906b13c2cb4feddaa5842961b1b907f6623660ee9a64deb28e91c5611",
+      "olean_sha256": "c18f43deb81c7c6732b1d71d375460b9bd901655b05089c542bfadf859844b49"
+    },
+    "IntrexagonSecantCenters436": {
+      "source": "IntrexagonSecantCenters436.lean",
+      "source_sha256": "f7b1d796ca2ac8d3164705497a50a58dcde8aa4cdf50d2c24af85d00e047fd8d",
+      "olean_sha256": "fafff9f7a2ef9a304a57332efda65035a95418fd0c13959e682fd70de861747c"
+    },
+    "IntrexagonSecantCharts436": {
+      "source": "IntrexagonSecantCharts436.lean",
+      "source_sha256": "ed2c7324a7a3195a93d6350e19572a5dcbf932f97918581db87b1f50e33116c1",
+      "olean_sha256": "b2c7834761aad633c60f7f1b8f240a26c2cc981d6347574e57679ce00a3528d4"
+    },
+    "IntrexagonSecantRectangle436": {
+      "source": "IntrexagonSecantRectangle436.lean",
+      "source_sha256": "2dfd99e7e036dbfee24df6c128237549620b06f5068355e95ca74257a13c9fdb",
+      "olean_sha256": "3693824acd6bf39d47e3f18fbdccdded6676b9737b464c22a5307ffc2eb42cb0"
+    },
+    "IntrexagonRadialChart436": {
+      "source": "IntrexagonRadialChart436.lean",
+      "source_sha256": "f1fff61b826f8e987eecb4b2ecd111328846e85ded87f0a8e8cf249a52501454",
+      "olean_sha256": "f8d0b6d526ffc4ad78d43cde0fbcd6feffc49eb91ecaab6fbc1beb9cb1062bac"
+    },
+    "IntrexagonOriginalArcCone436": {
+      "source": "IntrexagonOriginalArcCone436.lean",
+      "source_sha256": "f6950aa99f6b52ddab2fb4841c96f225a16248e6a1f9639566d8ab12ad2b752b",
+      "olean_sha256": "d5e6c29637920e51efa2a9a98b43fa991e9870ade4816cb96472934c6643a0c2"
+    },
+    "IntrexagonUniformCone436": {
+      "source": "IntrexagonUniformCone436.lean",
+      "source_sha256": "278851d9c3b172fcdda764c963d501fc23c35b27f5725683b909b790156a81fe",
+      "olean_sha256": "5eecd7bc269651d643f775d00eafe8e89751d52105fcbcd9c6fee764f4fad79e"
+    },
+    "PrivateRadialClearance": {
+      "source": "PrivateRadialClearance.lean",
+      "source_sha256": "2c90701dde285385dd2931394ac22d773cef670f57c64280365dc4b293fcf117",
+      "olean_sha256": "a24c71f491a65706c4723fc02697951a73561b72e5cf6023c36e134b97e507d4"
+    },
+    "PrivateCutExtraction": {
+      "source": "PrivateCutExtraction.lean",
+      "source_sha256": "a19690cd9e62272f39cb40fcbc93dfe6ab49102195173cd2d09b557cfeceb0b4",
+      "olean_sha256": "632a6c4bc6788662cb28497ebb91b60350b0937f3beaa1f67a516b59d064d41b"
+    },
+    "Trexagon": {
+      "source": "Trexagon.lean",
+      "source_sha256": "032e9c714b5eab9cb6aa9b85baf483349bffc136b85ad3685bbdd9a2c8438d28",
+      "olean_sha256": "371bf93b15d828cc0d4153616e4cc1ad0ce9db3459b89c8a28840853c1e1717d"
+    },
+    "TrexagonAssembly": {
+      "source": "TrexagonAssembly.lean",
+      "source_sha256": "216b895fd2fbc7ac300d7bcb751a034b166ad3a482fe2e24729d569b7599015f",
+      "olean_sha256": "6293ce0c958811c0d26183ea3fa82300ebce55a018b085756da2a249f6ba082e"
+    },
+    "RationalModelWitness": {
+      "source": "RationalModelWitness.lean",
+      "source_sha256": "5b05e620e26bbbb045a56324d5a21720345862e486bef964897ebbfd8e79b8a8",
+      "olean_sha256": "1f55de9c6a7da47235033a0ec60ddb0c92591e7436d5b88c6d06922f3c594691"
+    },
+    "RestoreSpectators": {
+      "source": "RestoreSpectators.lean",
+      "source_sha256": "9557df9c75bea7560dd9492e046ab6e03fa3f2302f84a1d39d00cb4d1b2956e1",
+      "olean_sha256": "b24685d759ee2e5472a5f0d483580592cc81c4096de9161a3dcf3a1ff2606c0a"
+    },
+    "IntrexagonSelectedRestoration436": {
+      "source": "IntrexagonSelectedRestoration436.lean",
+      "source_sha256": "57ac6c177e85a3271086d05f8897e518bdd4151624b784e5146840cf529d0363",
+      "olean_sha256": "ccadd754144550136d1210a587245a08d7d6ff79a90bf1d15d98e4cf6a7ffcbc"
+    },
+    "IntrexagonAssembleRestoration436": {
+      "source": "IntrexagonAssembleRestoration436.lean",
+      "source_sha256": "d858d791e280fe4c025962158413b2d5b20fa60874673c8d970a517de2a97911",
+      "olean_sha256": "8e69fa2f4b492d3fffb7852567a167193da90a8cf8e2d8780f3955cb2cb165d0"
+    },
+    "IntrexagonEventRestoration436": {
+      "source": "IntrexagonEventRestoration436.lean",
+      "source_sha256": "423a5e22664e9b7ef6447031ded29095df963fcda72d2beb49405bf6f89be0ac",
+      "olean_sha256": "bccf06c33eee10e5e64fb7d1063fff7f1cbc41103ebca7e38fd514573438f239"
+    },
+    "IntrexagonLocalBuffers436": {
+      "source": "IntrexagonLocalBuffers436.lean",
+      "source_sha256": "12ab2f154e684fa0f08b197a32b5464e68258e4d96f51a0652f5a3e155e0bc9a",
+      "olean_sha256": "ca43c406dda9d0c485f9a0ca97c3c6089b55535c5e69c5035083c472bb90b45b"
+    },
+    "IntrexagonSingleCrossing436": {
+      "source": "IntrexagonSingleCrossing436.lean",
+      "source_sha256": "7ed368bbe12e8f0f3c9ef114081b7a60b4bcd51d13951438c53e584d3cbb5d3b",
+      "olean_sha256": "3802f3a2abd5331aab94a3d2229c01c00d3ce268cf4350e6208c2de0d307ba78"
+    },
+    "IntrexagonCorner436": {
+      "source": "IntrexagonCorner436.lean",
+      "source_sha256": "bcf641a1c4b1ec7f5bb7bbf81253e5aa6a1eba9c9205337f39cc708adfacf70f",
+      "olean_sha256": "4509384dcf2e66e12f3687912fe0cfeb97b4707f09da54e1bb9a4ec90ed89d6e"
+    },
+    "IntrexagonNewConeAlgebra436": {
+      "source": "IntrexagonNewConeAlgebra436.lean",
+      "source_sha256": "cdc9e5cd101adae217b56531a8d958cc5a01813c8005f83ca0382f9d4aa60db4",
+      "olean_sha256": "0061f0b76a399c8ad7572f479dba3debaa404de6b895f341c038bd8c2681075e"
+    },
+    "IntrexagonConeAlgebra436": {
+      "source": "IntrexagonConeAlgebra436.lean",
+      "source_sha256": "d32e5b1d1739b02b7d9557c9be727fdce49fb83e6c6d280b5ae8b2d0be481085",
+      "olean_sha256": "e3e18a1d17386b13e02823cb44d497d430927ed94cbede7adb97220a1fed1a9c"
+    },
+    "TrexagonDirectAligned": {
+      "source": "TrexagonDirectAligned.lean",
+      "source_sha256": "766fc41e0e9fcc50b7ff77a6aab93498627a626a0069289673a1f0866c7250f2",
+      "olean_sha256": "6e140239f91dc9d009de0a07ef4545583a2ff4bd722cdcd75a70ad2bfc376499"
+    },
+    "TrexagonDirectAlignedIncidence": {
+      "source": "TrexagonDirectAlignedIncidence.lean",
+      "source_sha256": "4f45b4177119fa74746d93842a7008d0d4558436c3a7b48442153c15b6bbbfef",
+      "olean_sha256": "5635d47fe579fe64adcdb407195633334ed0df449dd10d250d6fb8a2833d364f"
+    },
+    "TrexagonDirectAlignedLevel": {
+      "source": "TrexagonDirectAlignedLevel.lean",
+      "source_sha256": "769b5aec50635978838bd2997989db946f73645ab7a5027274bbd818829a860f",
+      "olean_sha256": "3a3b73d968005ffe6987896e2edfc6328a636a36b7e206842574b5dbb42a4151"
+    },
+    "TrexagonDirectAlignedMotion": {
+      "source": "TrexagonDirectAlignedMotion.lean",
+      "source_sha256": "da13d9b6ccf68387f3732ff08c8105f85a3bd337be4e1b685bbf6c2bf2045bc5",
+      "olean_sha256": "d4ab2d847823e2463c47e2f9e46a3aaec35b01e11819a6ad79a6995d72460fb0"
+    },
+    "TrexagonDirectAlignedLocalization": {
+      "source": "TrexagonDirectAlignedLocalization.lean",
+      "source_sha256": "0b789bad19839f89ab43c91889dacee5b11788233be2e4b714b3ae36bbf17fbd",
+      "olean_sha256": "13cbe69ffc6f8a0de912c511f98b8fb4f9b7662d047934d9c412dcaae398ad19"
+    },
+    "ReversePrivateProtection": {
+      "source": "ReversePrivateProtection.lean",
+      "source_sha256": "aa19792c4d6d77dfb48c42a829a55d9cf30a47af321d8e09c7705db4bae1479e",
+      "olean_sha256": "b24c8c53d962c908e01a141fcc1f489d8c3460b702c4fb64ac7e7fb1942b1c53"
+    },
+    "SplitBandCoreClearance": {
+      "source": "SplitBandCoreClearance.lean",
+      "source_sha256": "b6f14700c35a3cab321ff66e87eb5e4e77843d1eccc67d12c5cd16d6c5791237",
+      "olean_sha256": "fa2315f2d18f3e25f03c4d93c04c19e8babb799ff6044c8ad6a77f048424a4c4"
+    },
+    "Trefoil.SourceReturnCrossing": {
+      "source": "Trefoil/SourceReturnCrossing.lean",
+      "source_sha256": "2520e05e96e702ecedcc349e3ff33f4fed2dcea5ae1df4423b132b4fc9670ba7",
+      "olean_sha256": "4cee00822271aad9269ed177d7ec3c676189ec31714a6945fd2cf01373af751f"
+    },
+    "Trefoil.PhysicalRadialObstruction": {
+      "source": "Trefoil/PhysicalRadialObstruction.lean",
+      "source_sha256": "f429dde7e6ba682b3fe852646092e82de6c1783e4020b1a0b9c8ff15a9152ae3",
+      "olean_sha256": "6483a6f6fb77e6592992049bd11aebc84901086d21f410abcc99c8d1cc2c4385"
+    },
+    "Trefoil.PhysicalCrossingConvexHulls": {
+      "source": "Trefoil/PhysicalCrossingConvexHulls.lean",
+      "source_sha256": "7b6c2d5fc08135b0bbf2920a852c8b2ebba998fdf818f91748fd8b926523326d",
+      "olean_sha256": "e00ba97b12977e6f7b15d844cf0f348e1150bcf09ed063635bcae697baed7def"
+    },
+    "Trefoil.RoundPhysicalCrossing": {
+      "source": "Trefoil/RoundPhysicalCrossing.lean",
+      "source_sha256": "f971755ed01836f0d302800552c65959d6569c243ab6ba4ace2655592d7e5432",
+      "olean_sha256": "b0c8b181bf085caa9079bcd8b92bcac314a2575d0c3128b60330e7d0ac966600"
+    },
+    "Trefoil.RoundRailGeometry": {
+      "source": "Trefoil/RoundRailGeometry.lean",
+      "source_sha256": "1022285bd0cd9a68b34b3528db1f4666f183d597086493e803f1b4ab1d11100c",
+      "olean_sha256": "317423761d58b32935c0cc6d0c0ed1fb58a605bf7137d4556c988e4ffcfac0f0"
+    },
+    "Trefoil.TransverseLevel": {
+      "source": "Trefoil/TransverseLevel.lean",
+      "source_sha256": "90242464310bf1481694ba0334d77d0a6e635938ebf08b85739d88e012c87fbc",
+      "olean_sha256": "6874a8fdb9923b129e29c30cdb248c75c152f047d2e97faad389ac0fb309be55"
+    },
+    "Trefoil.ThinBandSpanningArc": {
+      "source": "Trefoil/ThinBandSpanningArc.lean",
+      "source_sha256": "b51dcac5d33f8af8ab799c215eb9d1fba643710e990a9cc082cd58fb10437420",
+      "olean_sha256": "ebd8715d56cbc627da6ffcaa8660f9d6d6bdf0317ac373aac563a774284e4207"
+    },
+    "Trefoil.SplitBandRibbon": {
+      "source": "Trefoil/SplitBandRibbon.lean",
+      "source_sha256": "570ac8e0ba4f7aac2f6571eefecd079f80eb0de7cf014109e50b4374d3ee5c7a",
+      "olean_sha256": "25204f9354d1a3d18bd085bc99ecab9d9a803f247f91e5fc628c84d9253a39ac"
+    },
+    "SplitBandTwist": {
+      "source": "SplitBandTwist.lean",
+      "source_sha256": "4725961c4e77473b34ebeecd9eda0814949528363bcaa799b900d5012f1c6c13",
+      "olean_sha256": "f45cfd8b792acb6680316967cd54a17bba820b2410d5c014a09fbf95b3bf3e8b"
+    },
+    "Trefoil.IsolatedBandSphere": {
+      "source": "Trefoil/IsolatedBandSphere.lean",
+      "source_sha256": "9a8b1188cff5428e13c4dd844c52446991f90c3b69f2ad684ef02f7221311dc3",
+      "olean_sha256": "1293be5eaa5364e5a180bcf7e725fe13273c1c6f8b2923718c7a5a66a6838b45"
+    },
+    "Trefoil.ReflectedCrossingBand": {
+      "source": "Trefoil/ReflectedCrossingBand.lean",
+      "source_sha256": "3d2f1b691544ba0610f5c9cc42da8895ec30d1453af5cbc526f24e61ff88959b",
+      "olean_sha256": "02858eb150681f2df9b44b110971c17a0dd4aac83c4c064c592575ca0774be02"
+    },
+    "Trefoil.SpanningArcCrossing": {
+      "source": "Trefoil/SpanningArcCrossing.lean",
+      "source_sha256": "d15b5fdf1e72cf6b39216bedc55089df0665f918dd89adf8be1d7a6e0b8beca1",
+      "olean_sha256": "92865e77b3a04ca0c17eb170d4f9f7dc93049539f273afa7efed5fdf33505b95"
+    },
+    "Trefoil.PhysicalRailClosure": {
+      "source": "Trefoil/PhysicalRailClosure.lean",
+      "source_sha256": "02ccfb5458e6e8a8542275da0c64ba39a1ba99e2abf548242dd2a0afcc2e6fa6",
+      "olean_sha256": "92023380107bc77398e3a0d4d8eaf929add49959fc2637c4ae68df95a4cad72e"
+    },
+    "Trefoil.RegularBandSphere": {
+      "source": "Trefoil/RegularBandSphere.lean",
+      "source_sha256": "ece17be84d6dfbcb310b7efbb9d8ef165eb23d8ff7c4f7cdfe75e5f2743c1eb5",
+      "olean_sha256": "2dc97b59674b5e6bf11441096469206282ca421e54430165abb8b2a3d1e197aa"
+    },
+    "Trefoil.RegularRailSphere": {
+      "source": "Trefoil/RegularRailSphere.lean",
+      "source_sha256": "f3cc6baccac588d7feb6fff537f637b0730368c03480ad603ee431f3eb7c45f2",
+      "olean_sha256": "28f07f0fab4b2605076740458dacc3b9921fab9cbf97703392ca80fe6cc66087"
+    },
+    "Trefoil.TransverseRailCrossing": {
+      "source": "Trefoil/TransverseRailCrossing.lean",
+      "source_sha256": "500d9532f3206193035d71b9994dda6f02f04547bce5e6433159c1ad54a29635",
+      "olean_sha256": "85d77cf6a56f49c321d66066787c9ae630c1ae82619f51853660f0b37bd21487"
+    },
+    "Trefoil.LocalProductCrossing": {
+      "source": "Trefoil/LocalProductCrossing.lean",
+      "source_sha256": "a5fba3bbd5a67cba9ff885f63832c8e2f9df48f63d17f7bd5df6863716cb524e",
+      "olean_sha256": "ec67d7ef0e1e46a3b880bdfb2a1cef4befff96bb87f7fec3e0373bac22d5ca9a"
+    },
+    "Trefoil.CommonRailShell": {
+      "source": "Trefoil/CommonRailShell.lean",
+      "source_sha256": "57470bea2a13071f0bf36cdfd172c8b7c38fe2d53487585e76426ebac4eadb65",
+      "olean_sha256": "50a00d87b10c25746d361ba476be29f905b29416af9900b0ff7b50db8c478708"
+    },
+    "Trefoil.SphericalRailMotion": {
+      "source": "Trefoil/SphericalRailMotion.lean",
+      "source_sha256": "f76b5d4a33b4ce1c572a3019ae149f35931b495d88b1a81236a662a2a96bc65f",
+      "olean_sha256": "a57576976a912b28d43c6aed9ba360323cdce5caac81e9f9967bb778ae9ce035"
+    },
+    "Trefoil.CrossingBandShell": {
+      "source": "Trefoil/CrossingBandShell.lean",
+      "source_sha256": "40a709cbdc42c530764ab56fe7b8c095c57121a592fbb5888bd4fadfae8273db",
+      "olean_sha256": "9916242ffb46511ac0bd07d32592668c6db1b1bddd4c2b3aa0403a93d3bf717a"
+    },
+    "Trefoil.BandTwistOffSphere": {
+      "source": "Trefoil/BandTwistOffSphere.lean",
+      "source_sha256": "9097cb67226f1faee3cecd9b3d5401bea824cd01f89dda944a9456a84d48c7a7",
+      "olean_sha256": "ef360784535cc6f3591ced0f8074e6ccc823db99f924f12422f6fdd9e7246c58"
+    },
+    "Trefoil.FullBandSpanningArc": {
+      "source": "Trefoil/FullBandSpanningArc.lean",
+      "source_sha256": "6865e18a3742a4dc8ab52c12ef9edc1c411115f6e1ff74afcb1453d8e6e1646a",
+      "olean_sha256": "956a2852ef2074afc3d9aee438db6adc27f3cb981d920036f17452e3ace8236d"
+    },
+    "Trefoil.BandTwistLocalization": {
+      "source": "Trefoil/BandTwistLocalization.lean",
+      "source_sha256": "61aa8b79a03d50aa584ab50a462e1a762d51d416f6f73b52b1a9ca23b594d303",
+      "olean_sha256": "8057c474626cc746d100e0a4571f2aef48cf7a07648612f4922346dd4918b1c7"
+    },
+    "CrossingBands": {
+      "source": "CrossingBands.lean",
+      "source_sha256": "5850ebd4bee31347291cdea1eef050bc7e1e1ce14d3c35cae8f5f8f9a71460ec",
+      "olean_sha256": "72d9e15b958eab909fe8c9465d430142d5145cb3f0e54ffd39f772a205df6e69"
+    },
+    "MarkedChordFamily": {
+      "source": "MarkedChordFamily.lean",
+      "source_sha256": "24802557f4f46e4e5d29c5da522833701ed7101612902353181f642d48dc1ed5",
+      "olean_sha256": "0ee4008cef194fe1dc5c044ce6e233cf43eece5c2b047e4ecd99764745c746be"
+    },
+    "MarkedChordBandTrace": {
+      "source": "MarkedChordBandTrace.lean",
+      "source_sha256": "3f892341617e47d0ba048185996359fc5eaa0488215bb0735326be67c8308ff6",
+      "olean_sha256": "e4377c2baa0d3546f12ca94f65002da26f81aeb30263092becea9b81ae85383f"
+    },
+    "MarkedChordEmbeddedMovie": {
+      "source": "MarkedChordEmbeddedMovie.lean",
+      "source_sha256": "4dc0aa08fae57ba45addc2d8475cab05259a9a9ef54476ed154bdd12ea27577d",
+      "olean_sha256": "7ad28b5bf36ac5f414d261c37b583998e7f05d9f4e1add68a14df46e5b3ab96b"
+    },
+    "MarkedChordFaces": {
+      "source": "MarkedChordFaces.lean",
+      "source_sha256": "553fe1c2c3f47885d6c9b824a2921612dcfdfa6aea0f80fa7e2e97bd1971cfb9",
+      "olean_sha256": "18415e8b71490d55cbd8c1a6cc99036c5e61be507db7c56b7dda26078870aac2"
+    },
+    "MarkedChordSmoothingMovie": {
+      "source": "MarkedChordSmoothingMovie.lean",
+      "source_sha256": "561987437164e22506ad7e49973339d63ced13b4522ed4bf06c9df828289bb51",
+      "olean_sha256": "772067cac08465761e219686fe57cc92e989bc0202d81c32c4a39723bab3bd68"
+    },
+    "MarkedChordMovie": {
+      "source": "MarkedChordMovie.lean",
+      "source_sha256": "37aa84a9674c962d509f51ffae03a470684ac939553faec3362cbfb3f4487f66",
+      "olean_sha256": "a0b38649a732598b05f10e02e3ce8c6166553c20824b483c425c4224e4054c2a"
+    },
+    "MarkedChordLoss": {
+      "source": "MarkedChordLoss.lean",
+      "source_sha256": "9734a34efdbd314bd5b220cb6d752844abaeb762149addaa0d5477698032446c",
+      "olean_sha256": "92ab13082b88de707269c040fa2adb881eec46fbfc66538f304ded8731d18f54"
+    },
+    "MarkedChordEvent": {
+      "source": "MarkedChordEvent.lean",
+      "source_sha256": "40b509e2710bf13129c0a0085c56f82e43dc77ac45a830324d479206952ba911",
+      "olean_sha256": "00ae50ea71aa6992550949a58c542207a6351ecbd489ea309b8f578540868dd8"
+    },
+    "MarkedChordExterior": {
+      "source": "MarkedChordExterior.lean",
+      "source_sha256": "eddf4b72cac5bcaa7eda7e91a3357e259defad9248d6360a8db55c5ba48079bf",
+      "olean_sha256": "3625df0202d8c2fb2c7b958728bb059af9ae57177cd1c2fb1bb480f261de4482"
+    },
+    "MarkedChordNear": {
+      "source": "MarkedChordNear.lean",
+      "source_sha256": "d472f96702de06768542753d7ce10d4127f453b13bfa8bfeaa4ee927dd7c8de7",
+      "olean_sha256": "914dce3a99787629aa5fbd0a66b3cac8284cde731d2cdeb8c508efe969e672c2"
+    },
+    "MarkedChordSlide": {
+      "source": "MarkedChordSlide.lean",
+      "source_sha256": "6056963befa0e617b6539a56060854587ac84906d4101d308df8fda467b5180a",
+      "olean_sha256": "b43bcfc45f91e9db3944bffc17ef327681c92b5b94f5476f229317268256bd54"
+    },
+    "AlternateWallParametrization": {
+      "source": "AlternateWallParametrization.lean",
+      "source_sha256": "d1773a5b4125dd31c8e1ad1669604504f944f9c5ca7daf65b39e8c26e4933340",
+      "olean_sha256": "e8d68a42755eddef25d8af47fea1aa6c446fa7073b3e4344ed83f5fc4185eafd"
+    },
+    "AlternateWallCircle": {
+      "source": "AlternateWallCircle.lean",
+      "source_sha256": "6ef3f37aaf88e98ab57bfc324520a7f7e6713a201af2f10aefb8fb3d534801b9",
+      "olean_sha256": "479d12cd3df29bf01d3357f2f3a9618a150733b67ce76251ec26c4ae41116a53"
+    },
+    "AlternateWallComponents": {
+      "source": "AlternateWallComponents.lean",
+      "source_sha256": "7917a2c6aadcf198ae777995b6b277982c7edd5d6633962d7c5122b933699de3",
+      "olean_sha256": "db752e8c91e810302cfe47e740aef5e9fd7a11066a6f4723eb47bc9c05c2992a"
+    },
+    "AlternateWallSurgery": {
+      "source": "AlternateWallSurgery.lean",
+      "source_sha256": "f02ff2501ac0f5ba6a5d916c36bf4409fb00c83e27c7c7843ab37d7322ee441b",
+      "olean_sha256": "e8fbe70adb2889437b3d5d91bbc076cbef02389ea2df4180166c007a213ab126"
+    },
+    "AlternateWallCircleFamily": {
+      "source": "AlternateWallCircleFamily.lean",
+      "source_sha256": "a9a3209e837124c0f482fef4e5eb2c3fdee3edfccdf1f4b09f3b2c33f2430e2b",
+      "olean_sha256": "9e47687a27563685c69bdd545f53c142cc084b5a9adae990b9d88a10f71b80cd"
+    },
+    "Trefoil.FixedCrossingDetour": {
+      "source": "Trefoil/FixedCrossingDetour.lean",
+      "source_sha256": "7d2e65179a7880880b830e43ac863e4bb2f8f5aa466aa4a3ce3d1969aef0a5e0",
+      "olean_sha256": "b7275a4ea48bad257ac5674d55509084c51140457186bbb989ef76e80ccf1042"
+    },
+    "Trefoil.PhysicalExteriorTransport": {
+      "source": "Trefoil/PhysicalExteriorTransport.lean",
+      "source_sha256": "86a834f907ee501171d88d44efa8514a9ff5a378872c0bb5950b17811b088803",
+      "olean_sha256": "5904fcd6cf685cb601ba2b8d93674e443d470b8ca28fffcd7b4a99af9792f954"
+    },
+    "Trefoil.MatchedCrossingExterior": {
+      "source": "Trefoil/MatchedCrossingExterior.lean",
+      "source_sha256": "ea90a60b68dd9b9ad21f5a6474a10eadafbc4093848e09cd35c63250f91a566f",
+      "olean_sha256": "c5ef82663e5397e1429b63ee5e4edd5fa35fcd3e7d1082cdbf2d179d9d480c81"
+    },
+    "Trefoil.CappedSmoothing": {
+      "source": "Trefoil/CappedSmoothing.lean",
+      "source_sha256": "45eab5fa1d38c281d23ef0845e0c827d9dcebaf934f7f71c6d1bcb1260d83492",
+      "olean_sha256": "3c2409a23d8d058673edf91f27f11d475579ada4eaf04510d270eb119831a9a9"
+    },
+    "Trefoil.IsolatedCappedStrips": {
+      "source": "Trefoil/IsolatedCappedStrips.lean",
+      "source_sha256": "b1c9bc3856ca27074a309b066d5b839c0f8f52f6666e7546f0418995b7107a65",
+      "olean_sha256": "f049012de13d6a705255fa51a1108ed5d495c6e4e87d2742393321d07de03c76"
+    },
+    "Trefoil.TerminalCapClearance": {
+      "source": "Trefoil/TerminalCapClearance.lean",
+      "source_sha256": "fd71814a1769976a30eed396af5615b32e1b8835b033b488c077063984c71479",
+      "olean_sha256": "955856e238374aaaa7a58309046c28f9146babf4eb38fc4648420ceb1692ba68"
+    },
+    "Trefoil.SingleSiteEndpointFocus": {
+      "source": "Trefoil/SingleSiteEndpointFocus.lean",
+      "source_sha256": "69dce6f431ae8265d989363d8cbd8e950bae7e5bcbc57752a78c50a51648a74f",
+      "olean_sha256": "ce0074c8cc2a7949ae2f0be9371e70e68d3070bf42421d65e3c39688226e380a"
+    },
+    "Trefoil.IntermediateSingleSite": {
+      "source": "Trefoil/IntermediateSingleSite.lean",
+      "source_sha256": "a2421ff519fff60686a2ebf8ef7bb9904f15bbf3f2ce1bd2259d7ae8434a29f6",
+      "olean_sha256": "d3760a02c2e94e43e602136d8a20c182acb4b8204d51841123442354a4a6dc3b"
+    },
+    "Trefoil.CentralPrivateSmoothing": {
+      "source": "Trefoil/CentralPrivateSmoothing.lean",
+      "source_sha256": "7fa0f51751edaf8ec25d610f64b2a6cacef756003e120412f38afe7ce6b59c84",
+      "olean_sha256": "93b8c05b2e852c6b280805c4bf00ea6f8ee1d0e1268fad164dbbc72a57c6720e"
+    },
+    "Trefoil.TerminalCornerMotion": {
+      "source": "Trefoil/TerminalCornerMotion.lean",
+      "source_sha256": "ce84ec7d018b9410f42e69549a714705e4ebfdc8b5bbbb4569f8f94e2a82d17b",
+      "olean_sha256": "9559214e04a49d1cf4a567852babd8652c520bfbc8727938aa7e8da7c478a3c5"
+    },
+    "Trefoil.RelativeGraphBend": {
+      "source": "Trefoil/RelativeGraphBend.lean",
+      "source_sha256": "487fef03cdf7c36c6625d4d2edc96c69c649c3c6175ada208b51a5cb3684a121",
+      "olean_sha256": "78cd3d943752e7f54a52e079cce5608a394cd220eee43975ed6f6aeff6bc78ac"
+    },
+    "Trefoil.AsymmetricSmoothing": {
+      "source": "Trefoil/AsymmetricSmoothing.lean",
+      "source_sha256": "5a4404ca054daaa2c0d792837e2bed4af3f8b521e0d2c90f188f9492789a0389",
+      "olean_sha256": "dd6f464784f39702e34f09baf5474809fc1c8ecc1518e6c6eb01b787931149a6"
+    },
+    "RestoreSingleContact": {
+      "source": "RestoreSingleContact.lean",
+      "source_sha256": "e03edf5ffb707a04c18b28dedee9f064f5759d27e01a625639d460ba4a7035d3",
+      "olean_sha256": "07e27980898cecc9c746d3d207387d4d081551b76a7521720209b18a625389b8"
+    },
+    "RestoreEndpointSectors": {
+      "source": "RestoreEndpointSectors.lean",
+      "source_sha256": "80cb65c1b07f377270698f250e15d62df1640e137f960a133daa7ce097571161",
+      "olean_sha256": "c9a45b1a44b584e569523141d8b995f6ee9aa908091497cd4ca35c9c8035e404"
+    },
+    "RestoreTransverseSite": {
+      "source": "RestoreTransverseSite.lean",
+      "source_sha256": "0866cb1dba4dca36007e5a3098439b6f548ecf366fc8ad09e2734cc9c317085d",
+      "olean_sha256": "1d754a5c58adc3175860bb3ff94a6887bb7967ac530b2505d3f49e5cde8e3626"
+    },
+    "RestoreSectorLimits": {
+      "source": "RestoreSectorLimits.lean",
+      "source_sha256": "8f1efea33f652c8e274d29651c1653d1010a3ad97ebdd1f22efafa9e9995ce3d",
+      "olean_sha256": "4fbd115ca6ae27ee890df917bf96e544ea3747f41c8bfe13dc569a5d9caeb5dc"
+    },
+    "RestoreSourceParameters": {
+      "source": "RestoreSourceParameters.lean",
+      "source_sha256": "665b422fd8419bc52b51676ff6f151879a7eb6e5f12a8ab75d807e3a233f4e18",
+      "olean_sha256": "5eb911ee53b51721442e2793e8c26f7f19d90156bca26ee07e1ad0b65e4c9c5d"
+    },
+    "Trefoil.AngularSiteClearance": {
+      "source": "Trefoil/AngularSiteClearance.lean",
+      "source_sha256": "896627b7dc16abfeb26dfefbcf87e2c58dfdcb036b29daa17e831dacd5b6418a",
+      "olean_sha256": "fb5d1134be4e53470beab9319c5538f4b2940244cf78c64282edafcfdf9b210c"
+    },
+    "SplitnessTransfer": {
+      "source": "SplitnessTransfer.lean",
+      "source_sha256": "0bffc31060415dbf7a92b465fed7826aac30bd1efca47808c4637b12929ce273",
+      "olean_sha256": "6d1461b2f581d8fe0ddb42739ef21fbd172870ced34a77d7d5fd123ecc312257"
+    },
+    "PhysicalWallTransition": {
+      "source": "PhysicalWallTransition.lean",
+      "source_sha256": "6956e26c51ee71406d6ed0a07824602e60679d32c8cf736c05466581171192da",
+      "olean_sha256": "ee6fb84cc520afa8297597656b39e21c7628e44447963e3c008bfed5b9550022"
+    },
+    "PhysicalWallClearance": {
+      "source": "PhysicalWallClearance.lean",
+      "source_sha256": "b3da4f07399d8cd52e0c7ab0ab4a419d3f4ea87e266af1f80e2f5c41f92bff8a",
+      "olean_sha256": "6f1e30ae5552c6ed7503880f2c79fb83212c42930ef485a645bbf4165c9b1944"
+    },
+    "Trefoil.PrivateCutMotion": {
+      "source": "Trefoil/PrivateCutMotion.lean",
+      "source_sha256": "a4e100f5d2d3a6c2b146fd7a7259f754f346cc6f7c1c8d90314809cdb7e3a670",
+      "olean_sha256": "7ebc03c858eb6b39af453ee7673b1dd6b214cea52090e2a5d068c0b4513b8139"
+    },
+    "Trefoil.SingleSiteCornerSplit": {
+      "source": "Trefoil/SingleSiteCornerSplit.lean",
+      "source_sha256": "be5f3c3affe4b75b4cfb9dae9de861641defe0b18e45d96e50897ea3dd93c4a7",
+      "olean_sha256": "6a2557eb12936d49ebd3d2f7e9483296d4e5139e106511a81e864d0a40ca18e6"
+    },
+    "Trefoil.SingleSitePhysicalSplit": {
+      "source": "Trefoil/SingleSitePhysicalSplit.lean",
+      "source_sha256": "bf56c54fa5b73af4c9687161f2445349653191d3f09e1de23b27586dc1b674a7",
+      "olean_sha256": "4b6c07bd10ed20cf8b8ac806a1560385ebcd548f64b0b49332f2418fef46719b"
+    },
+    "Trefoil.SingleSiteChartTrace": {
+      "source": "Trefoil/SingleSiteChartTrace.lean",
+      "source_sha256": "4ff974ede5e8ffe02dfb1bcdcfe6e55d012a82927f2857f7cad2280d6a29b7a2",
+      "olean_sha256": "0ca659bd2df795cce3abec6f420c2596a0309ca6480317996d06609e8dd41aa4"
+    },
+    "MarkedChordSplitNeighborhood": {
+      "source": "MarkedChordSplitNeighborhood.lean",
+      "source_sha256": "7a40a8a97c30ed484a19cdfea8e3fcecc1020a25760b4e49783d93709b56cd90",
+      "olean_sha256": "d5782d5434da0c715a899a1a0ad290307c27710653164e1bdbf68da5d444b2bc"
+    },
+    "Trefoil.SingleSitePassage": {
+      "source": "Trefoil/SingleSitePassage.lean",
+      "source_sha256": "59fc7c48e74a240c33be21581652bf38f59d10f24490a0a03528dfa00b1f2733",
+      "olean_sha256": "f96e464869be495d81af4827556d5f866bd4e4216da70d9550de9c9c118cd46d"
+    },
+    "Trefoil.SelectedContact": {
+      "source": "Trefoil/SelectedContact.lean",
+      "source_sha256": "63bd5ec951c49c34da1434ad4cf1a2dda540a4db895f7530da527be445fecefb",
+      "olean_sha256": "01ef55f09e18b66423fb6865273678e95ad298785d10a743263bd8e71267fc25"
+    },
+    "Trefoil.LossStatus": {
+      "source": "Trefoil/LossStatus.lean",
+      "source_sha256": "5945ac625c9a198192d21f56c0913da39ba4d7a244614871b32c883fb4869950",
+      "olean_sha256": "b2763d711993278aed59d4a77296c3f38716bfaf8a3a013ed905bf471d1f4ca7"
+    },
+    "Trefoil.SharedRulingBranch": {
+      "source": "Trefoil/SharedRulingBranch.lean",
+      "source_sha256": "9a06a0fe5944347050f16879fa1bb05f9627953089f6c6d0f5f90316aae1eeb9",
+      "olean_sha256": "cbe355a370c1089ffcc8f30944b9f9a01f6bf03c238ec49c9f2bc6b4498d739d"
+    },
+    "Trefoil.SupportingLineBranch": {
+      "source": "Trefoil/SupportingLineBranch.lean",
+      "source_sha256": "6d7a59573c0cdf2ba11ab1e7e10d714e9584364a3a1fa65f1be802e94631caa2",
+      "olean_sha256": "980ca310dcd5553f0232c8c073f8adaffe5f55cb55914825a39e76aad3ad0861"
+    },
+    "Trefoil.ClassifiedLoss": {
+      "source": "Trefoil/ClassifiedLoss.lean",
+      "source_sha256": "ef1d629944ee04bae3412053ae2a912f23501097471805d0f7038a9675a20816",
+      "olean_sha256": "99e2d39d1dc3d315921127cb5f4bd0e27e9b2e428f2ec0b49b4691a2e635794d"
+    },
+    "Trefoil.ContactClassification": {
+      "source": "Trefoil/ContactClassification.lean",
+      "source_sha256": "92164cdb1fe679f9274b065e143305da21030344610f9980cd2cb7304e4e79e0",
+      "olean_sha256": "2626d37538cefd94589a419057f6297437ae5e4e623f2a3c687a7c6f1c94030d"
+    },
+    "Trefoil.FullLineBranches": {
+      "source": "Trefoil/FullLineBranches.lean",
+      "source_sha256": "de6505cb352c842194765165dbc12812c7bb3ca90d93b06bfa401c50078f2c14",
+      "olean_sha256": "076af49c39e497c8d9ccf03ca10bca838e730ee6f2f8d8dea3b69b149f5c9c14"
+    },
+    "Trefoil.RegularRootBranches": {
+      "source": "Trefoil/RegularRootBranches.lean",
+      "source_sha256": "5c7fbf89ea7f6ba14d88101a97afa65236f2b041398dfef43068e0ee39bfc64d",
+      "olean_sha256": "ce4a02a6dadc46444f6ea804762d1e333f4eb50f507940e18b3e8d984d856411"
+    },
+    "Trefoil.AnalyticRootCharts": {
+      "source": "Trefoil/AnalyticRootCharts.lean",
+      "source_sha256": "6fb76d666d6596b11639f0c116aa8cab0299bafab55ea9d0b0a48a98a3ad71c0",
+      "olean_sha256": "2512936acf17d59a616cc30a70d0d0fe7282a86745b60403616e646965be95ac"
+    },
+    "Trefoil.TangentRulingBranch": {
+      "source": "Trefoil/TangentRulingBranch.lean",
+      "source_sha256": "5c6810a35448225ed5de43a6626c77c85c099ae7885fd63a9bdf60c7847ec42b",
+      "olean_sha256": "ed5b04046124bfc1e25776277d0d0b93b0d7902fc83ebb167b1bb7a33876ad10"
+    },
+    "Trefoil.TangentRulingJets": {
+      "source": "Trefoil/TangentRulingJets.lean",
+      "source_sha256": "91ce917b6b4f4edf1d0a64758e8524ed00719685bbcf6f4d90f637d6af289012",
+      "olean_sha256": "ae8d5a50cf033bf71344504432be89d93c53b89222484e3375a0cdf6c00dc6b0"
+    },
+    "Trefoil.RulingSpeeds": {
+      "source": "Trefoil/RulingSpeeds.lean",
+      "source_sha256": "eab1131ff7ac21b3b1aaf41451fc705124c3948f167ca5b41628b1e1bd0eead6",
+      "olean_sha256": "c876a2a05684028a9d2596bde90f4ff9c77a8b6b4fcfe81a6514903cf11edfde"
+    },
+    "Trefoil.RulingKinematics": {
+      "source": "Trefoil/RulingKinematics.lean",
+      "source_sha256": "250f9be83396d4acd70c19e760e59676b8dd6f7932a84c710ef720ac28b2804d",
+      "olean_sha256": "c630d5e621c99e5725082764fc9734b2ef157868fdfee65a69de596f5eeb8a0b"
+    },
+    "Trefoil.StationaryRulingVertex": {
+      "source": "Trefoil/StationaryRulingVertex.lean",
+      "source_sha256": "60cc86aa5f677ef9e4f0de82484aa93225f417ba371784e33f9313f2128fb8b7",
+      "olean_sha256": "a4a1bd1c8605b33cca6a1cc04cd1a3059bd201bbcd8e5fa86d4fb025bff59022"
+    },
+    "Trefoil.RelativeCrossingClosure": {
+      "source": "Trefoil/RelativeCrossingClosure.lean",
+      "source_sha256": "33396c068641c8304783195c28ee15edd4d265cd3a6c09a5028009940cc363f2",
+      "olean_sha256": "db4aa18cb6b906ffaa7043d6eb489d22caad55f644b21157bb388d0b536d04aa"
+    },
+    "Trefoil.IsolatedSplitPassage": {
+      "source": "Trefoil/IsolatedSplitPassage.lean",
+      "source_sha256": "8f70a6dd818bf0cdbd1c877686697bf22465862dcbb9b7f9ce40eff96d90494a",
+      "olean_sha256": "45a77ea47a1142fa4f4c41a1eb43c04946d07a4eb59ad963d18626e467ad648d"
+    },
+    "Trefoil.IsolatedSourceCut": {
+      "source": "Trefoil/IsolatedSourceCut.lean",
+      "source_sha256": "d86c2b34fa54f5cc9869192d1af639c976b75dc7289353adc0c64ec58a84e3dd",
+      "olean_sha256": "e1255099e48b289e3a3bdef710372ccd66d99af7bb33a31ade0ae1cae0206ed8"
+    },
+    "Trefoil.PrivateCapTransport": {
+      "source": "Trefoil/PrivateCapTransport.lean",
+      "source_sha256": "d989a42992ef1e6c00d2a69e929a17910ed1ad892a3a9ba3a4835a27a11277ea",
+      "olean_sha256": "b799c356c804071b14dd75ba74b31bb3289123179a60fcbd730abceefd732673"
+    },
+    "Trefoil.CappedPersistence": {
+      "source": "Trefoil/CappedPersistence.lean",
+      "source_sha256": "4d8bb7b667cb1da76a57d68c5b75b35fa1dbe277a78fb0abda317fafa186fe8d",
+      "olean_sha256": "532d1a1a6bb0746e1e9f99262ac762c703fe73bf3745d7e74a0ed721249be64c"
+    },
+    "Trefoil.RadialSeparatingSphere": {
+      "source": "Trefoil/RadialSeparatingSphere.lean",
+      "source_sha256": "3ab34b746c33ff450929e26081ba4e7840266c8e83385d27a6d578109606d1bd",
+      "olean_sha256": "30c1769c6bcdac36713cddc992d5418c3c377c0a2252895d5bd7878928977558"
+    },
+    "CentralCornerTraces": {
+      "source": "CentralCornerTraces.lean",
+      "source_sha256": "ade0b5298afc3e9b6ed45895d7ef62212ee5db206e703e479d093aedfcff1390",
+      "olean_sha256": "0da8faed7099aea42d7dfeee43d83e164b58ceb8f36cf2f1684960a5c8d4cb6f"
+    },
+    "CentralCapGeometry": {
+      "source": "CentralCapGeometry.lean",
+      "source_sha256": "99449ede3fccfb811ac2fc04b7c5a125561945321cad5bf4d097f039bceba6c3",
+      "olean_sha256": "7bc185004da89aa92ccf13eabba302dcf9ba869cab0655121410ea3506389c87"
+    },
+    "CentralAffineCaps": {
+      "source": "CentralAffineCaps.lean",
+      "source_sha256": "1f9e0295c1217d696a8cf6d5fffe2763a0969f1c18b02013a2c45f118f4c4a70",
+      "olean_sha256": "e391e2f375f64eb414981d1d57304eee96d0eaeb6feb45f6b1711d29e4252fc3"
+    },
+    "CentralAffineMarkedChart": {
+      "source": "CentralAffineMarkedChart.lean",
+      "source_sha256": "cfa32013cdba2d443f2fdc10772c7eddf58bd21aecaf60d6d11c22886574521b",
+      "olean_sha256": "4e6e37ad92bdebd4d8503908f5522f83378d5e8d87fcc0f96d5237ee75ee2a85"
+    },
+    "CentralAffineLocalBox": {
+      "source": "CentralAffineLocalBox.lean",
+      "source_sha256": "99eb2e99b57a7979157685530ba6fe35fd9b89e58f9f183bf212c8660c7d2e55",
+      "olean_sha256": "895e62ced906fa7501d9a30dbddb26a3293cb905531c461cb0dd585be961a785"
+    },
+    "CentralAffineCrossing": {
+      "source": "CentralAffineCrossing.lean",
+      "source_sha256": "2afbc575a9ed2ae079ea1037f7eab6dcb8513d7a24da08bf800af13fd9325ed5",
+      "olean_sha256": "7abad12560ee9996b9a058841bde3a4cba063fab271bd46a119a8198a115cb3d"
+    },
+    "CentralAffineCrossingHelpers": {
+      "source": "CentralAffineCrossingHelpers.lean",
+      "source_sha256": "7657f4de2614fe72f7ca063cbd6e3abb24279491a91a52fe0cf45335cd6c309c",
+      "olean_sha256": "888c37f2c84115a3f6515e70b4153af1790872e6400cb98870bf295aeb494a9a"
+    },
+    "AsymmetricCapIsotopy": {
+      "source": "AsymmetricCapIsotopy.lean",
+      "source_sha256": "bf37ce9d29f76c0ac5c4e0de77668eaa01350d77402cc73c18076f259db50a08",
+      "olean_sha256": "2ee8e89f04f8c1b33b4fa7a19946d363c478b4ac083b01c106ad6e78bbc26cea"
+    },
+    "AsymmetricCorner": {
+      "source": "AsymmetricCorner.lean",
+      "source_sha256": "f06a33741c016893910cdcf06b44bf48609560b11cdf5132f0a8f3b457e0c4f6",
+      "olean_sha256": "42ec5f2ff78188a9c0484bf1f6ad3e8e0d2acd66f73e75979d5b4b9cb2e295d1"
+    },
+    "RelativeCapProfiles": {
+      "source": "RelativeCapProfiles.lean",
+      "source_sha256": "3493358e946c9f6a851d7400755ab70911e60944d4de7a58228132af670839c8",
+      "olean_sha256": "ca32ef5b358ef83ed82620a1e6a59e27f12fed39a94313144b7fb06e1482b64f"
+    },
+    "FocusCasesEditedClosures": {
+      "source": "FocusCasesEditedClosures.lean",
+      "source_sha256": "f6c9f7ac2691500943383ae6f8b52b4163b447a6c0b7617fb3a35d031991d4f2",
+      "olean_sha256": "985fad3566493fbf00944db216519ea9a4d49d525c64413a7fc56ddbe9345071"
+    },
+    "Trefoil.BufferedPhysicalSmoothing": {
+      "source": "Trefoil/BufferedPhysicalSmoothing.lean",
+      "source_sha256": "3a5ece3c6411249200fd47213688da1d31babb242f04009e5cbe9e2bc074d072",
+      "olean_sha256": "8231224e7a8e7efe29d5b63381e803e18ec970ba5adcf56edb0747c65d9ac65b"
+    },
+    "Trefoil.SmallCornerBend": {
+      "source": "Trefoil/SmallCornerBend.lean",
+      "source_sha256": "7a09524e54e1634e6622ba8da795c2ec881867b0573d52e170acd72035c2eaa3",
+      "olean_sha256": "16808d54791fcb119b35bbebeeb3d3beeaf8eca2181c520598e81a836fec7207"
+    },
+    "Trefoil.MovingFocusFourAttachments": {
+      "source": "Trefoil/MovingFocusFourAttachments.lean",
+      "source_sha256": "1c4dc079e686e628005aae95586b0f037840f923e1807e8430cc20a477e91222",
+      "olean_sha256": "e2907cee935bf7269c7e4203a081d15554c60a0aa0ec529e2b563d367889544b"
+    },
+    "EventPrivateCuts": {
+      "source": "EventPrivateCuts.lean",
+      "source_sha256": "6228bd79b40b8dc402497319979b047d11552451333011f36c2a66f8e785426d",
+      "olean_sha256": "e0f89781ebe42d9ad1d7057c74861a08c5512a3de61bf6858fefa7242b9d2fe7"
+    },
+    "Trefoil.RelativePrivateAttachments": {
+      "source": "Trefoil/RelativePrivateAttachments.lean",
+      "source_sha256": "ba269fb0477772ca2bc4175b7c8217c161877c3f7975bfb744654191af3426dc",
+      "olean_sha256": "714236054d746f280e85df606dccb032d75436d77c19744bc7b4cd5b532f5bd0"
+    },
+    "FocusCasesPhysicalTransfer": {
+      "source": "FocusCasesPhysicalTransfer.lean",
+      "source_sha256": "0324899375d3d130afc9f719bc38d14fba6b3af53c045697af6abfe961f7b560",
+      "olean_sha256": "7c2a40ee6e85b8935d84ae6f487f4bb13e16703f388642333649e5cec90b7499"
+    },
+    "FocusPhysicalLabelledSplit": {
+      "source": "FocusPhysicalLabelledSplit.lean",
+      "source_sha256": "ba4cc54230eb32fd221d28bbef9e6446e2d061b732e85c35335d5761505b61d7",
+      "olean_sha256": "4c05af219c1a15179c5b012f05640f564a8440dffa80dad9c91334fde979375b"
+    },
+    "FocusPhysicalSplitTransfer": {
+      "source": "FocusPhysicalSplitTransfer.lean",
+      "source_sha256": "ccc4be9b00f7ca1998c4314b00571923100cbdaf9ff4442abd65b93d03779bfc",
+      "olean_sha256": "a73cc1673161b244790a869c8999d32aad3c425465e59f5583677e3056c1c15b"
+    },
+    "FocusPhysicalTrace": {
+      "source": "FocusPhysicalTrace.lean",
+      "source_sha256": "208a21c8c42d3d62045d7c43e7e7d9c214af3322f9b2e0c3bc0361f7b1179bcc",
+      "olean_sha256": "1f635c47002905f221edc063dbc6c067668d8d87844551412b92092fc4f16f24"
+    },
+    "FocusPhysicalCentralCaps": {
+      "source": "FocusPhysicalCentralCaps.lean",
+      "source_sha256": "9336f44a341279e140b81ece0e942ec413e305456c40e7649313feb959cefb1a",
+      "olean_sha256": "6cc19a62cfaf2f32e7e57d4b999978c814ea8617ddc2606117679cefae5604ed"
+    },
+    "FocusPhysicalAffineChart": {
+      "source": "FocusPhysicalAffineChart.lean",
+      "source_sha256": "d926bf4b732dedb432d2858c15ceb366a526d32ba7295904ab1494911518b229",
+      "olean_sha256": "90655a83c45b9cd24c4693c70113270de69531cd77fdae4f8a575470f1474c92"
+    },
+    "MarkedFocusCollarTransport": {
+      "source": "MarkedFocusCollarTransport.lean",
+      "source_sha256": "77b8a476cca4c0c5ef60297d1692106b5684cde6d2b9249011a2ad735089fba9",
+      "olean_sha256": "d8b95a3ac3821bcd7d3bd36b48ece69ae2af31892bbfd56e6f5bbeec4286515f"
+    },
+    "MovingFocusCollaredSmoothing": {
+      "source": "MovingFocusCollaredSmoothing.lean",
+      "source_sha256": "f17d3b6e8bfdb60b35f00d89fd979911341991be2aa24320877a29f4d6900a06",
+      "olean_sha256": "c892302544c5e34bc87bdd0483acf485206892fda8c0bc645d1dea5d32196e74"
+    },
+    "MovingFocusPhysicalTransport": {
+      "source": "MovingFocusPhysicalTransport.lean",
+      "source_sha256": "2e2830f4f022f373320dd746a2a494ca2f7d10f8b736a1dc2e165107249203b4",
+      "olean_sha256": "0138a723f3b0ab21ab7beb8ee0bc39ab319fa89ed55c96ae6d5bbc759545e420"
+    },
+    "MovingFocusRelativeBoundary": {
+      "source": "MovingFocusRelativeBoundary.lean",
+      "source_sha256": "6f8eb7577194c7603a3bbb397300dc54f76bc19cc74e5e47a56b9ff4b80694b6",
+      "olean_sha256": "efa5f5f13d3e6019fce92a73c4c0ff9f1feeff37a41038351671b6e3196b1faa"
+    },
+    "MovingFocusHeights": {
+      "source": "MovingFocusHeights.lean",
+      "source_sha256": "534ce2c3607d82e9e1bf6afd640418c2de7346f14aabd74e31ea9db2d79f4d87",
+      "olean_sha256": "4fc934ad8a74563d6d955499bd972ac1f1d4bcd3ba0b9f97d555c8bac0699725"
+    },
+    "MovingFocusBoundary": {
+      "source": "MovingFocusBoundary.lean",
+      "source_sha256": "d27a43c77d3e6f14cf55199e9a33be18155094b827eee4bf0fd24479faba1626",
+      "olean_sha256": "8cdb49754840a058fdf8f04e8968704f447b63a62825e17e475525128f6b0ef7"
+    },
+    "MovingFocus": {
+      "source": "MovingFocus.lean",
+      "source_sha256": "039197d71a7f9ba627357c6564464278ff423e7eed9bbaaeb159ad6770402e44",
+      "olean_sha256": "d04c44a73198a0ae9d5706aa70615230227ed03c6c90b1819ea4a21bb69af01a"
+    },
+    "MarkedFocusExteriorLabels": {
+      "source": "MarkedFocusExteriorLabels.lean",
+      "source_sha256": "3dba5362f3ad5716c483dee8b03d6329de6468417d1d717851727fb27f847309",
+      "olean_sha256": "bc976213034feb140e658b9c507224c1d6c1742ebc925c2853aa9317b3d81b7c"
+    },
+    "FocusPhysicalCornerProfiles": {
+      "source": "FocusPhysicalCornerProfiles.lean",
+      "source_sha256": "6a0333565957ca383612b51209f858fa8200cd7b40d5f0f663a4c4bcb256fb74",
+      "olean_sha256": "4047738d89cff4a1bbaf7bfb8327edb042f56d032529089640668dca739c2848"
+    },
+    "FocusCasesEventLabels": {
+      "source": "FocusCasesEventLabels.lean",
+      "source_sha256": "e4d3acab8c668d5e5276ce5863eba5e132f8439960b4be763fd3a05bfa63bb5a",
+      "olean_sha256": "6ff5982b19a39b4046e1b12a00654a90abdfbff32489442d4c034e95b35d650a"
+    },
+    "FocusCasesMarkPersistence": {
+      "source": "FocusCasesMarkPersistence.lean",
+      "source_sha256": "010c943051224d90d9da5ae955183793506c6d91a764a576909f208e90e72eeb",
+      "olean_sha256": "7e866559c84b5462e127290aa0b45c9ab497ac98057f4005751b45f48354b2dd"
+    },
+    "PhysicalWallFixedEvent": {
+      "source": "PhysicalWallFixedEvent.lean",
+      "source_sha256": "88d42c1d1951421852cc6ca4fba3273fb66a67b09163d30f9c21db09cf6a564a",
+      "olean_sha256": "238d6eca8eef312e9a0c398738b27039cc71a14120e4621ff2839f1743606cfc"
+    },
+    "PhysicalWallSplit": {
+      "source": "PhysicalWallSplit.lean",
+      "source_sha256": "b720c053f0dc33b5abe407d37336eb939983ab24ead13b7434a2d9ebc68618bc",
+      "olean_sha256": "7ec1c61bf1abb57632b1f3ed14684203e48d6d7779c9f1b7fb273d596b242836"
+    },
+    "PhysicalWallCoordinates": {
+      "source": "PhysicalWallCoordinates.lean",
+      "source_sha256": "c6365d708597e4f1889b5bcc8c579be98db8517f203d55ac918a4a484ae40a76",
+      "olean_sha256": "a491bafa2f8eb5b93be3848e478a0fc2e43c7689331e701c2f9ef4f01ba26d8a"
+    },
+    "PhysicalWallRooms": {
+      "source": "PhysicalWallRooms.lean",
+      "source_sha256": "6e01d79b53eb5a525943eea41934a4a9440970644493f5aa991adc3fdc79d4cf",
+      "olean_sha256": "c49a40c3dc92a8099966843deba3e35bfe4eeed972824665853bf30da2d59ddc"
+    },
+    "PhysicalWallActiveCuts": {
+      "source": "PhysicalWallActiveCuts.lean",
+      "source_sha256": "c24b2a6ad0bb46cbe79984c59af3f1a6aa698ec95374551c3d9f2241bc4e4e43",
+      "olean_sha256": "2b3a1075ad35db11d4d0b72152391d53b9efc84435ce3045f45b7d19828e41cc"
+    },
+    "PhysicalWallProtection": {
+      "source": "PhysicalWallProtection.lean",
+      "source_sha256": "d96e832974f0ebc2d2ab608187463b28f7bfacb8f6abc131f5fdf6503d89ac99",
+      "olean_sha256": "4667d242b9de162d5d8cb0356f402bb40589c5a62fa8e89efd73e8737ee4c4f7"
+    },
+    "PhysicalWallPrivateArcs": {
+      "source": "PhysicalWallPrivateArcs.lean",
+      "source_sha256": "0e03b7661a6ee3fe27e68d9555a39125cb6c333fe78ffab1d8d2fd545ce695d0",
+      "olean_sha256": "11033706346079ec79e9e63599f6c9b38eb07eedce33fc174a3cb6ba0b0d02e9"
+    },
+    "PhysicalWallInversion": {
+      "source": "PhysicalWallInversion.lean",
+      "source_sha256": "68e781360fa0605eff74fc5e0c232da20d827ac72e05b1fc6da8476fab6eac7b",
+      "olean_sha256": "92462658e440a3c9b5ad9a55c2e17e265fccac4ed04ead458868095b118a4443"
+    },
+    "PhysicalCornerTransport": {
+      "source": "PhysicalCornerTransport.lean",
+      "source_sha256": "c713dcfd95737e540bd915e21fdc5c1d826b9805746894f269e6aebc5f28d91f",
+      "olean_sha256": "2291f92a121ae42a99b5c94d7a6e078904ac7132af75d7a1f00a17e5f387ae66"
+    },
+    "CapPairTransport": {
+      "source": "CapPairTransport.lean",
+      "source_sha256": "4f653d578c3f0d3fd3a2976b084ab5acbb12f007cab7a35b5a34c6db158b649e",
+      "olean_sha256": "3badb92e93f4ab867432c21694c476343b9b4f263cc7054bc2295c4b4ecfb441"
+    },
+    "FocusCasesOriginalFrame": {
+      "source": "FocusCasesOriginalFrame.lean",
+      "source_sha256": "b27ab7391092939138c524b031c48de2de9fbe3affdd14c498206d92ac23377f",
+      "olean_sha256": "d6f42e05acbbf5aa024927a732ab32218920f3ebadc597a01f63ab0fae117243"
+    },
+    "KnotAffineTransport": {
+      "source": "KnotAffineTransport.lean",
+      "source_sha256": "c3751a6790cf10f59564faa8f99a2d08c2a6025e9a40234507e0767abca14faa",
+      "olean_sha256": "9f7d105115acde40363210aba1f3e12510344c401729ea9d7442229bc4677d68"
+    },
+    "FocusCasesSplitting": {
+      "source": "FocusCasesSplitting.lean",
+      "source_sha256": "c200d9480302463956e89b5161190fa5b3762eb34cad3e4438b39460ff48d626",
+      "olean_sha256": "e7219a51e73764fd2b7458284c559373c06d5fc6719e412895b57f0bdf3adfcc"
+    },
+    "FocusCasesAligned": {
+      "source": "FocusCasesAligned.lean",
+      "source_sha256": "de7cf352f7f7d01f291b06de434caf7a6ebfc939086edcffd4a216dc10f17daf",
+      "olean_sha256": "c0117b51cdd4c3e278f92b46b3793d2b8d4e8e65c268c0501624d4da8cfca85d"
+    },
+    "FocusCasesSymmetry": {
+      "source": "FocusCasesSymmetry.lean",
+      "source_sha256": "527515ca65e27f5145c9a555f0812526997161a253522eaa7959b6668e1172b6",
+      "olean_sha256": "2072bc121ab7c11ec17eb2bd2c3e8786d7401cb50d8de09c089ae2d0dd44b5d3"
+    },
+    "StationaryConeSymmetry": {
+      "source": "StationaryConeSymmetry.lean",
+      "source_sha256": "a7218899b2d966250536c1977a3c915bb879fdae44e9088240e85698e473ce75",
+      "olean_sha256": "2abe65f50935fc503ee5c5abdf98ccedefc493d5ea77d17ba14f15be5f0ab95f"
+    },
+    "StationaryConeSampling": {
+      "source": "StationaryConeSampling.lean",
+      "source_sha256": "33f0d5285bb461bcbf1dc58cbdc5d3c2537bf7de09a86a7234cab5d40bac5e28",
+      "olean_sha256": "8c70fa71dc1d39b1dd651ad2f05eb296ef8dc2aafe59c56dedf3a5ba07fe8013"
+    },
+    "FocusCasesInversions": {
+      "source": "FocusCasesInversions.lean",
+      "source_sha256": "4db6810d2ff9b17b445f9cd09627a51ff745180bbb2bd49e53a703b0b4039a12",
+      "olean_sha256": "2a173afc4339eed9f9e6d9ea6cebc18f3658f6723489b98fc913b45621b750c3"
+    },
+    "StationaryConeReference": {
+      "source": "StationaryConeReference.lean",
+      "source_sha256": "d563e01d6a3973f3aad6ee9f260375881014839a8d793acfcbb81c3e700b2ec6",
+      "olean_sha256": "1bc22897c7fd4494c9b2bbe4c6ec3ef53307ece5654c9a04663ad5bcfb4e8529"
+    },
+    "StationaryConeBridge": {
+      "source": "StationaryConeBridge.lean",
+      "source_sha256": "2f261988f26fe7584658c1fe75b5f768c6e0fa50ab96d7013abdcbcf6e602c55",
+      "olean_sha256": "2ce68b12dcee08d6104f32b0b7bc09dfd83c9e1473b0f4e3ec42d7bef97d490a"
+    },
+    "ConeSpacingCoordinates": {
+      "source": "ConeSpacingCoordinates.lean",
+      "source_sha256": "04bc02e0563e399ba1663eb66e2b9213c72aa49889a9a4547efb344e9e99ea4e",
+      "olean_sha256": "225e73ebd21b63b42ade2f3a1c4955e9e14d0b68f1031091fdf058a3266bed64"
+    },
+    "ConeProjectiveSpacing": {
+      "source": "ConeProjectiveSpacing.lean",
+      "source_sha256": "2d9879ad54e43a2a53820c47f6119d3e22312f2342d42c2994e8976e5b771290",
+      "olean_sha256": "19e556e624b02b481fd89264cab327936fa4ad4e9ce3c6eb08f6a2a0be433379"
+    },
+    "FocusCasesSampling": {
+      "source": "FocusCasesSampling.lean",
+      "source_sha256": "936729ef85a264b7590b2c794c3e230815c7ad7ed815d6710a8dcc47a75cfcfb",
+      "olean_sha256": "b17ac69e3abc92b01164ff227260f994bd87eed54c24133009ecec296c35e477"
+    },
+    "PhysicalSpectatorTransfer": {
+      "source": "PhysicalSpectatorTransfer.lean",
+      "source_sha256": "0eda9770efefc172cd700eae462915c7c4fae95b2ad64917341b380b2854ef9e",
+      "olean_sha256": "e24cfb19ad94bcddae572f22cf05140e43d71dfe0e01f7069dc5edcaacc54c1f"
+    },
+    "PhysicalSpectatorTangles": {
+      "source": "PhysicalSpectatorTangles.lean",
+      "source_sha256": "4d3e944add83805dcd30eb58dd4b869ed6523bcaab13df12fe81ac45a71f8812",
+      "olean_sha256": "aa16a8b422fe9f7571b38f42389bc56971ea00c184328c6f30e1c37a18da798c"
+    },
+    "IntrexagonRelativeGraph436": {
+      "source": "IntrexagonRelativeGraph436.lean",
+      "source_sha256": "5f7acafc4c13f3eae79a7a04adf153ee3bd8d8dc9816d6a9808a2b9deeed5e9b",
+      "olean_sha256": "6ba9c36c89627fa92ea3e8df104240de88503fbf5e44a31a450ff1c81a3c5850"
+    },
+    "IntrexagonGraphCutData436": {
+      "source": "IntrexagonGraphCutData436.lean",
+      "source_sha256": "aa87ae80b94f99e0320d1743f0e49b3035d389312a3224bec86802c1ffa7d633",
+      "olean_sha256": "6f8085b7efc423b72b7f560c54808790351aee87fe637e3bebb567346d7aecff"
+    },
+    "Trefoil.SpectatorTrackClearance": {
+      "source": "Trefoil/SpectatorTrackClearance.lean",
+      "source_sha256": "6b61f27db41faa9babc68c197d76f57732183e3d37292a69e0eaf1c3af719a6c",
+      "olean_sha256": "8979ade6b6aa248e02230695cde4eeab8dc7a58a11751d8724aa5bfaa14de04a"
+    },
+    "Trefoil.SpectatorHeightWindows": {
+      "source": "Trefoil/SpectatorHeightWindows.lean",
+      "source_sha256": "4216b92b887cce833c116609575579cc15e398268220853dfe0effde9143d37d",
+      "olean_sha256": "4f9216ea0fb75f6b90bc0c36f38265e8e1ad21732851dcd4f34847cdfa35bdeb"
+    },
+    "Trefoil.FourMarkedSmoothing": {
+      "source": "Trefoil/FourMarkedSmoothing.lean",
+      "source_sha256": "78b1e2759073130f7b2dd7c52d2bc1b183618a1c2d2631be231ebec5fd0cdd31",
+      "olean_sha256": "196ef09a9867654668e5d6f0481a7a0bfc82bd281c252a183cbda2c393756e88"
+    },
+    "Trefoil.LocalizedSpectatorMarks": {
+      "source": "Trefoil/LocalizedSpectatorMarks.lean",
+      "source_sha256": "ee60b4f92c38ef2a9ecaa93e349b13f2b87ca2d2b62925d628003aed4dd3ab02",
+      "olean_sha256": "549ecc7a4d09fca8abd491d29a6b1069289f93bd555b2d727dd4ef9b6b29245f"
+    },
+    "Trefoil.SpectatorIntersectionParameters": {
+      "source": "Trefoil/SpectatorIntersectionParameters.lean",
+      "source_sha256": "b6d46dfddb907bbbde7528fe869521f363e546e5f1cb1a16c8a85a2c2cdb2a8c",
+      "olean_sha256": "76482a05e5be56ef6d89b4936ac1c8aca630ccc30a3af31a52c6f72a92c6e8f2"
+    },
+    "Trefoil.SpectatorSphereCuts": {
+      "source": "Trefoil/SpectatorSphereCuts.lean",
+      "source_sha256": "a18f49eda895d0c58bbd36be355ec6cd92334c67e1167f66d48bac966c85f1d2",
+      "olean_sha256": "6c7257a10cfeeab095c17a001d3abb25c08728d36745bcfa9174d24c913cf828"
+    },
+    "Trefoil.SpectatorBoundaryMarks": {
+      "source": "Trefoil/SpectatorBoundaryMarks.lean",
+      "source_sha256": "846043d77b46dff703a31f5ff06e17e92cf838d52290234745052a297598a4da",
+      "olean_sha256": "e9ad20dfbe7bc6f1e93df9d0f9805ea74622088d6a0b60eac29eced3d8831f4e"
+    },
+    "Trefoil.AccessiblePhysicalSmoothing": {
+      "source": "Trefoil/AccessiblePhysicalSmoothing.lean",
+      "source_sha256": "43713e8d9f3b27ba5f334ac1327f416040ca496068305d0f6e79b0fa5d52d60e",
+      "olean_sha256": "a2a0b946fef43628a08ff7a42d7c2d3653b563a83d7fcbbf0a2af69cad4c0d14"
+    },
+    "Trefoil.MarkedConnectorStraightening": {
+      "source": "Trefoil/MarkedConnectorStraightening.lean",
+      "source_sha256": "bf103a7304ac380c368fc9929f74323280eef92eabd002f5994ca008a0f9cdf9",
+      "olean_sha256": "e312aca475e6dcae4cda255f942db790a3ec57eb00e2c9fba68717cd53ef91dd"
+    },
+    "Trefoil.SpectatorSmoothingMotion": {
+      "source": "Trefoil/SpectatorSmoothingMotion.lean",
+      "source_sha256": "a4b2fbc95da8899e365c80c8dde7e6a26b5822cd704bfb09e6e3002b503e0865",
+      "olean_sha256": "298b85a156665a4b08c1237b087297500a5499ac40467b787c7ccbe3516e61a1"
+    },
+    "IntrexagonFiniteRestoration436": {
+      "source": "IntrexagonFiniteRestoration436.lean",
+      "source_sha256": "b5c82ff17ebe927c663f50cfaa151db901231948c6e921c4bc1c33f7a2237187",
+      "olean_sha256": "2a091f3ed11717042177f0eb68d61fc36e2239a1591d2f16a82be3f3dd6cf782"
+    },
+    "IntrexagonUnavailableRestoration436": {
+      "source": "IntrexagonUnavailableRestoration436.lean",
+      "source_sha256": "268069bc0cc1370e5c7b7c4fc99ac3918f22cc0bc790d1503ce20cf64ddab383",
+      "olean_sha256": "f2eef372fe6e8fcea3b0e46e2648594f4ed4e4ffe592644873a972a3a74f6a92"
+    },
+    "IntrexagonOrderedEvent436": {
+      "source": "IntrexagonOrderedEvent436.lean",
+      "source_sha256": "7097f719e12f314e7788d73ccd5f66574e6a1af57f6c1c16e07abcbd75e76968",
+      "olean_sha256": "a0ef5aa41e47f291c10c538d8ef5986ab68587e7dd3310ab8a49f15a9cc81018"
+    },
+    "Trefoil.SimultaneousGoodPlaneCuts": {
+      "source": "Trefoil/SimultaneousGoodPlaneCuts.lean",
+      "source_sha256": "4579fc64955c3cb4e995b3790a440b1862eea223715f6e813ce5dda9984d3306",
+      "olean_sha256": "3d77ab3e5f40e875c8af612dbc8c0decfd378e5e158a3feecccb0c3e0830cff9"
+    },
+    "Trefoil.AnchoredLossResolution": {
+      "source": "Trefoil/AnchoredLossResolution.lean",
+      "source_sha256": "d65a73649739e79896ad0f8a9951df1be877f085d9c9807e7e6f03dc89d488cf",
+      "olean_sha256": "64610a10c6dbe2768d6048bdfd2e88bc75f11a268c3dfcd0f428d53864a7c844"
+    },
+    "Trefoil.AnchoredSecantSelection": {
+      "source": "Trefoil/AnchoredSecantSelection.lean",
+      "source_sha256": "d43cdfa23979dc1944d78684ec0acad66d89e48222f053f12e4b034a98e627df",
+      "olean_sha256": "9ed4c26808a8ff59fedeade32f5274a8e4f6ea702298f670257d64280d068d61"
+    },
+    "Trefoil.PlanesThroughAnchor": {
+      "source": "Trefoil/PlanesThroughAnchor.lean",
+      "source_sha256": "3eaa8e9ffcd8cf47d2279683ed02e16cc84703e9233bfe9d45dc5de850b6f48e",
+      "olean_sha256": "d4c168ad9ca4fbce6c3238a6615b2a723277c8fd9dc9a9cd65154db1a39e2666"
+    },
+    "RegularCutLevels": {
+      "source": "RegularCutLevels.lean",
+      "source_sha256": "0296c2ff069f1994337dd9b20bb5792b401b97fb388e78c0dfc62866ce89dd2b",
+      "olean_sha256": "60d8de503d8d62ce644cc7e6a9307b76615f920c61e820987ab96b58173b0950"
+    },
+    "Trefoil.IsolatedGoodPlane": {
+      "source": "Trefoil/IsolatedGoodPlane.lean",
+      "source_sha256": "e42d27308dced89fea2e594438668b1430da118dae097a5a3f94564601814cdb",
+      "olean_sha256": "234010ba55dfdbd49e940c5df732733cbcc7f04b2561f2276fb7309bd51e6f0b"
+    },
+    "Trefoil.PrivateCutCrossing": {
+      "source": "Trefoil/PrivateCutCrossing.lean",
+      "source_sha256": "e8938605e9b2c4315157e2c06e93ded13d2c4264439e5a149098720c332c046b",
+      "olean_sha256": "ce15de75459df491edf959677cccc73ea3c95e9c7f3f46f7babd856e93fdba92"
+    },
+    "Trefoil.PrivateSphereAtContact": {
+      "source": "Trefoil/PrivateSphereAtContact.lean",
+      "source_sha256": "60f2984bd28fc1b6b606fecb69951b54b1e4145ee9a53811a8e5d4c65288eae1",
+      "olean_sha256": "3b70a8e511871108f92a24286f742b4a4fbf3ebb9beada3d0f537200f2401a23"
+    },
+    "Trefoil.PrivateReturnBand": {
+      "source": "Trefoil/PrivateReturnBand.lean",
+      "source_sha256": "69f47e3d886ed682877e58a526192c1c263563d98c91dc0fe838ddb5d131964b",
+      "olean_sha256": "305aa109c54033d7310b4b39a3865559a9fa25b7e67627cd2a803475e484f6e8"
+    },
+    "SplitBandOriginalReturn": {
+      "source": "SplitBandOriginalReturn.lean",
+      "source_sha256": "8db3382f4589cf8b1e0689d8bc137521b1bdf1bd84096219aa9b624fc650c851",
+      "olean_sha256": "a3ec7c2c96a6cc58af4599e981ea4b73f3edd8f96e68e6110a95c0f6349dbccc"
+    },
+    "SplitBandMarkedContraction": {
+      "source": "SplitBandMarkedContraction.lean",
+      "source_sha256": "d45763509c3409b168d69980d21296e5df51a4037d3482c66e83c440930f6b0f",
+      "olean_sha256": "a047840ec3e8c64a7aa664aa677186268559a2a0c3370235bbd843daeea5163c"
+    },
+    "Trefoil.MarkedCornerReturn": {
+      "source": "Trefoil/MarkedCornerReturn.lean",
+      "source_sha256": "119d8f5377eef6b6645258724a3fec55ebbe21d87ce53eafaf20d2276fad6dcc",
+      "olean_sha256": "171d9373087405a636cc5d4a87229dcb98006b053f442727caabf57b9bd4fc0d"
+    },
+    "Trefoil.CornerFootSlide": {
+      "source": "Trefoil/CornerFootSlide.lean",
+      "source_sha256": "8c0bbb4331ef8aa2130b0b5774a9c86cd3f0a0a4c0922d94503d611cb84e381d",
+      "olean_sha256": "da7f2dd83043e3b7c623ecb1ea710f92edbe024ee5f0095bb451af8e6fe6d0e6"
+    },
+    "IntrexagonSourceOrderedCuts436": {
+      "source": "IntrexagonSourceOrderedCuts436.lean",
+      "source_sha256": "506c80b45b43d9bf267438a74065b0a9eb0527bcf56ee175a78edf211b493e1c",
+      "olean_sha256": "9542a3c49aa8737fe550d81c3e2ff58af96484f86498051285a774a72e35282d"
+    },
+    "IntrexagonPreparedEvent436": {
+      "source": "IntrexagonPreparedEvent436.lean",
+      "source_sha256": "d87893a72f89e50101193fc9a9d979765898fdb202a70aa410a14635b9a9a1bc",
+      "olean_sha256": "524e08cbcaac76483ae5ca2f8381e0a6a1dba65181c6d00e4229db19019d2a24"
+    },
+    "IntrexagonCenterSelection436": {
+      "source": "IntrexagonCenterSelection436.lean",
+      "source_sha256": "4ada8fa11d497d230ccd99ced802a1caeebf5912ceb87ffd35519be6f5a4e90d",
+      "olean_sha256": "605e6e02f0af0c16a6e703f87312554ad0fc89e24d024d21917518a58f419f1a"
+    },
+    "IntrexagonCenterPlanes436": {
+      "source": "IntrexagonCenterPlanes436.lean",
+      "source_sha256": "24f77f86844106fd30e5008648df4d2deda3a916b615164eefbc4e5d69dc6960",
+      "olean_sha256": "c0eb1c0f5388e4d6def521ad6f9b6e3c18df55953e99e41f1f15fbf5e12d31d9"
+    },
+    "Trefoil.ExposedPlaneAnchor": {
+      "source": "Trefoil/ExposedPlaneAnchor.lean",
+      "source_sha256": "6de2dfdc26f7ac11d8488c268c57a2725e244bea250d141ea0d2214030e26c30",
+      "olean_sha256": "9b3c7968805a0db5975e9525ca606ac0280578d774d6da9f12cd5e474895d0d4"
+    },
+    "ManuscriptStatement": {
+      "source": "ManuscriptStatement.lean",
+      "source_sha256": "fd32e67ac0627f3bb8b444b699702539199a985f5e8e30d335ae9f95fa50484a",
+      "olean_sha256": "1ca35185f342be207b0432255294ff057a4add66f562e1fa75f8e65bf42ad3c9"
+    }
+  },
+  "preexisting_project_objects": 389,
+  "preexisting_object_modules": [
+    "IntrexagonNewApproach436",
+    "IntrexagonContactWindows436",
+    "IntrexagonConeBudget436",
+    "IntrexagonOrderedCone436",
+    "IntrexagonSpectatorClearance436",
+    "AlignedSpectatorClearance",
+    "TrexagonCompat",
+    "Trefoil.Clearance",
+    "GoodPlaneExtraction",
+    "ExtractFromLoops",
+    "InscribedTrefoilWithHole",
+    "Trefoil",
+    "Trefoil.Statement",
+    "Trefoil.Anchor",
+    "Trefoil.Incidence",
+    "Trefoil.Trisecant",
+    "Trefoil.CriticalContact",
+    "Trefoil.TerminalCap",
+    "Trefoil.StartingCap",
+    "Trefoil.Shear",
+    "Trefoil.Initial",
+    "Trefoil.ShortcutCap",
+    "Trefoil.Cap",
+    "Trefoil.PlaneMotion",
+    "Trefoil.Diagram",
+    "Trefoil.Representatives",
+    "Trefoil.Relabel",
+    "Trefoil.Families",
+    "Trefoil.Stability",
+    "Trefoil.Ambient",
+    "Trefoil.Interpolation",
+    "Trefoil.Polygon",
+    "Trefoil.Cone",
+    "Trefoil.DiagramLift",
+    "Trefoil.Normalize",
+    "Trefoil.JetWitness",
+    "Trefoil.Jets",
+    "Trefoil.ArcReplacement",
+    "Trefoil.FiberTrackMotion",
+    "Trefoil.Tube",
+    "Trefoil.Cube",
+    "Trefoil.Piercing",
+    "Trefoil.Ruling",
+    "Trefoil.Repair",
+    "Trefoil.Cylinder",
+    "Trefoil.TorusDiagram",
+    "Trefoil.ConeWitness",
+    "Trefoil.EndpointTangents",
+    "Trefoil.SweepSamples",
+    "Trefoil.FiniteSweep",
+    "Trefoil.GenericContacts",
+    "Trefoil.IncidenceChart",
+    "Trefoil.IncidenceRectangle",
+    "Trefoil.ContactIntervals",
+    "Trefoil.ContactBoundary",
+    "Trefoil.ContactBranch",
+    "Trefoil.GenericSweep",
+    "Trefoil.Planarity",
+    "Trefoil.OsculatingPlane",
+    "Trefoil.ContactFiniteness",
+    "Trefoil.ContactLimits",
+    "Trefoil.RadialJet",
+    "Trefoil.TransverseContact",
+    "Trefoil.AnalyticBranches",
+    "Trefoil.PowerCoordinate",
+    "Trefoil.PlanarUnknot",
+    "Trefoil.SimpleProjection",
+    "Trefoil.AnalyticDirection",
+    "Trefoil.AngularObservation",
+    "Trefoil.AngleSlide",
+    "Trefoil.FiberFrame",
+    "Trefoil.PhysicalTransition",
+    "Trefoil.ShortcutFan",
+    "Trefoil.FanClearance",
+    "Trefoil.SourceFan",
+    "Trefoil.FanMotion",
+    "Trefoil.MaskedSlide",
+    "Trefoil.CrossedCuts",
+    "Trefoil.RadialSplit",
+    "Trefoil.SpectatorCut",
+    "Trefoil.SingleTangle",
+    "Trefoil.LocalCrossingBox",
+    "Trefoil.PhysicalCrossingChart",
+    "Trefoil.SingleCrossing",
+    "Trefoil.CrossingModel",
+    "Trefoil.TangleWinding",
+    "Trefoil.TangleMotion",
+    "Trefoil.ContactPiercing",
+    "Trefoil.ContactWinding",
+    "Trefoil.ContactPatches",
+    "Trefoil.OrientedSmoothing",
+    "Trefoil.OrdinaryTransition",
+    "Trefoil.CutMovie",
+    "Trefoil.SimultaneousCuts",
+    "Trefoil.GenericSecants",
+    "Trefoil.DisplacedContraction",
+    "Trefoil.RadialPiercing",
+    "Trefoil.SmoothingIsotopy",
+    "Trefoil.SmoothingContacts",
+    "SourceCrossingResolution",
+    "PhysicalEventApproximation",
+    "TransferProgress",
+    "TransferGeometry",
+    "NearbyQuad",
+    "ClosedArcClearance",
+    "PlaneAtMarks",
+    "PlaneSelection",
+    "Trefoil.CrossingWindow",
+    "IntrexagonContactOrder436",
+    "IntrexagonAvailability436",
+    "IntrexagonReversedChords436",
+    "TrexagonDirectSamplingEndpoint",
+    "TrexagonDirectSamplingPolygon",
+    "TrexagonDirectSamplingChamber",
+    "TrexagonDirectSamplingIdentities",
+    "TrexagonDirectSamplingCore",
+    "CurvedModelCoordinates",
+    "NondevelopableTemplate",
+    "RulingTemplateCoordinates",
+    "CurvedModelClassification",
+    "CurvedModelSource",
+    "SideSourceModel",
+    "SideCanonicalModel",
+    "SideRegularDiagram",
+    "PiercingCoordinates",
+    "EmbeddedHexagonMotion",
+    "ResolvedHexagon",
+    "AffineHexagonType",
+    "SideCrossingDiagram",
+    "SixSourceResolutions",
+    "SmoothedDiskPiercing",
+    "StraightResolutions",
+    "ResolutionPair",
+    "CompletedPlaneSelection",
+    "TrefoilSmoothedResolutions",
+    "TrefoilProofStatus",
+    "LoopPersistence",
+    "EndpointBall",
+    "TrimmedMotion",
+    "CyclicSourceOrder",
+    "CurvedResolutionWinding",
+    "LocalMeridianCrossing",
+    "WindingGeometry",
+    "MeridianWinding",
+    "PiercingMeridian",
+    "SmoothingBoundary",
+    "FlattenSmoothedDisk",
+    "ResolutionWinding",
+    "CurvedModelFrame",
+    "CurvedChamber",
+    "StandardTorusIdentification",
+    "StandardTorusTrace",
+    "StandardTorusLiftedProfile",
+    "StandardTorusHeights",
+    "StandardBraidView",
+    "StandardTorusProfiles",
+    "StandardTorusLift",
+    "StandardTorusPhase",
+    "StandardTorusMatching",
+    "StandardTorusTarget",
+    "StandardTorusCrossings",
+    "StandardTorusSourceAngles",
+    "StandardTorusAngles",
+    "StandardTorusAlignment",
+    "StandardTorusDiagramLift",
+    "StandardTorusSheetMatch",
+    "StandardTorusRadialMatch",
+    "StandardTorusRadialMarks",
+    "StandardTorusRadial",
+    "StandardTorusProfileExtension",
+    "StandardTorusGaugeOrder",
+    "StandardTorusCrossingOrder",
+    "TrexagonDirectSamplingAffine",
+    "TrexagonDirectSamplingExclusions",
+    "TrexagonDirectSampling",
+    "TrexagonDirectSamplingOuterNegative",
+    "TrexagonDirectSamplingOuterPositive",
+    "TrexagonDirectSamplingMiddleLow",
+    "TrexagonDirectSamplingOuterSector",
+    "TrexagonDirectSamplingSource",
+    "TrexagonDirectSamplingCoordinates",
+    "TrexagonDirectSamplingTransfer",
+    "RulingSourceSamples",
+    "IntrexagonSecantCenters436",
+    "IntrexagonSecantCharts436",
+    "IntrexagonSecantRectangle436",
+    "IntrexagonRadialChart436",
+    "IntrexagonOriginalArcCone436",
+    "IntrexagonUniformCone436",
+    "PrivateRadialClearance",
+    "PrivateCutExtraction",
+    "Trexagon",
+    "TrexagonAssembly",
+    "RationalModelWitness",
+    "RestoreSpectators",
+    "IntrexagonSelectedRestoration436",
+    "IntrexagonAssembleRestoration436",
+    "IntrexagonEventRestoration436",
+    "IntrexagonLocalBuffers436",
+    "IntrexagonSingleCrossing436",
+    "IntrexagonCorner436",
+    "IntrexagonNewConeAlgebra436",
+    "IntrexagonConeAlgebra436",
+    "TrexagonDirectAligned",
+    "TrexagonDirectAlignedIncidence",
+    "TrexagonDirectAlignedLevel",
+    "TrexagonDirectAlignedMotion",
+    "TrexagonDirectAlignedLocalization",
+    "ReversePrivateProtection",
+    "SplitBandCoreClearance",
+    "Trefoil.SourceReturnCrossing",
+    "Trefoil.PhysicalRadialObstruction",
+    "Trefoil.PhysicalCrossingConvexHulls",
+    "Trefoil.RoundPhysicalCrossing",
+    "Trefoil.RoundRailGeometry",
+    "Trefoil.TransverseLevel",
+    "Trefoil.ThinBandSpanningArc",
+    "Trefoil.SplitBandRibbon",
+    "SplitBandTwist",
+    "Trefoil.IsolatedBandSphere",
+    "Trefoil.ReflectedCrossingBand",
+    "Trefoil.SpanningArcCrossing",
+    "Trefoil.PhysicalRailClosure",
+    "Trefoil.RegularBandSphere",
+    "Trefoil.RegularRailSphere",
+    "Trefoil.TransverseRailCrossing",
+    "Trefoil.LocalProductCrossing",
+    "Trefoil.CommonRailShell",
+    "Trefoil.SphericalRailMotion",
+    "Trefoil.CrossingBandShell",
+    "Trefoil.BandTwistOffSphere",
+    "Trefoil.FullBandSpanningArc",
+    "Trefoil.BandTwistLocalization",
+    "CrossingBands",
+    "MarkedChordFamily",
+    "MarkedChordBandTrace",
+    "MarkedChordEmbeddedMovie",
+    "MarkedChordFaces",
+    "MarkedChordSmoothingMovie",
+    "MarkedChordMovie",
+    "MarkedChordLoss",
+    "MarkedChordEvent",
+    "MarkedChordExterior",
+    "MarkedChordNear",
+    "MarkedChordSlide",
+    "AlternateWallParametrization",
+    "AlternateWallCircle",
+    "AlternateWallComponents",
+    "AlternateWallSurgery",
+    "AlternateWallCircleFamily",
+    "Trefoil.FixedCrossingDetour",
+    "Trefoil.PhysicalExteriorTransport",
+    "Trefoil.MatchedCrossingExterior",
+    "Trefoil.CappedSmoothing",
+    "Trefoil.IsolatedCappedStrips",
+    "Trefoil.TerminalCapClearance",
+    "Trefoil.SingleSiteEndpointFocus",
+    "Trefoil.IntermediateSingleSite",
+    "Trefoil.CentralPrivateSmoothing",
+    "Trefoil.TerminalCornerMotion",
+    "Trefoil.RelativeGraphBend",
+    "Trefoil.AsymmetricSmoothing",
+    "RestoreSingleContact",
+    "RestoreEndpointSectors",
+    "RestoreTransverseSite",
+    "RestoreSectorLimits",
+    "RestoreSourceParameters",
+    "Trefoil.AngularSiteClearance",
+    "SplitnessTransfer",
+    "PhysicalWallTransition",
+    "PhysicalWallClearance",
+    "Trefoil.PrivateCutMotion",
+    "Trefoil.SingleSiteCornerSplit",
+    "Trefoil.SingleSitePhysicalSplit",
+    "Trefoil.SingleSiteChartTrace",
+    "MarkedChordSplitNeighborhood",
+    "Trefoil.SingleSitePassage",
+    "Trefoil.SelectedContact",
+    "Trefoil.LossStatus",
+    "Trefoil.SharedRulingBranch",
+    "Trefoil.SupportingLineBranch",
+    "Trefoil.ClassifiedLoss",
+    "Trefoil.ContactClassification",
+    "Trefoil.FullLineBranches",
+    "Trefoil.RegularRootBranches",
+    "Trefoil.AnalyticRootCharts",
+    "Trefoil.TangentRulingBranch",
+    "Trefoil.TangentRulingJets",
+    "Trefoil.RulingSpeeds",
+    "Trefoil.RulingKinematics",
+    "Trefoil.StationaryRulingVertex",
+    "Trefoil.RelativeCrossingClosure",
+    "Trefoil.IsolatedSplitPassage",
+    "Trefoil.IsolatedSourceCut",
+    "Trefoil.PrivateCapTransport",
+    "Trefoil.CappedPersistence",
+    "Trefoil.RadialSeparatingSphere",
+    "CentralCornerTraces",
+    "CentralCapGeometry",
+    "CentralAffineCaps",
+    "CentralAffineMarkedChart",
+    "CentralAffineLocalBox",
+    "CentralAffineCrossing",
+    "CentralAffineCrossingHelpers",
+    "AsymmetricCapIsotopy",
+    "AsymmetricCorner",
+    "RelativeCapProfiles",
+    "FocusCasesEditedClosures",
+    "Trefoil.BufferedPhysicalSmoothing",
+    "Trefoil.SmallCornerBend",
+    "Trefoil.MovingFocusFourAttachments",
+    "EventPrivateCuts",
+    "Trefoil.RelativePrivateAttachments",
+    "FocusCasesPhysicalTransfer",
+    "FocusPhysicalLabelledSplit",
+    "FocusPhysicalSplitTransfer",
+    "FocusPhysicalTrace",
+    "FocusPhysicalCentralCaps",
+    "FocusPhysicalAffineChart",
+    "MarkedFocusCollarTransport",
+    "MovingFocusCollaredSmoothing",
+    "MovingFocusPhysicalTransport",
+    "MovingFocusRelativeBoundary",
+    "MovingFocusHeights",
+    "MovingFocusBoundary",
+    "MovingFocus",
+    "MarkedFocusExteriorLabels",
+    "FocusPhysicalCornerProfiles",
+    "FocusCasesEventLabels",
+    "FocusCasesMarkPersistence",
+    "PhysicalWallFixedEvent",
+    "PhysicalWallSplit",
+    "PhysicalWallCoordinates",
+    "PhysicalWallRooms",
+    "PhysicalWallActiveCuts",
+    "PhysicalWallProtection",
+    "PhysicalWallPrivateArcs",
+    "PhysicalWallInversion",
+    "PhysicalCornerTransport",
+    "CapPairTransport",
+    "FocusCasesOriginalFrame",
+    "KnotAffineTransport",
+    "FocusCasesSplitting",
+    "FocusCasesAligned",
+    "FocusCasesSymmetry",
+    "StationaryConeSymmetry",
+    "StationaryConeSampling",
+    "FocusCasesInversions",
+    "StationaryConeReference",
+    "StationaryConeBridge",
+    "ConeSpacingCoordinates",
+    "ConeProjectiveSpacing",
+    "FocusCasesSampling",
+    "PhysicalSpectatorTransfer",
+    "PhysicalSpectatorTangles",
+    "IntrexagonRelativeGraph436",
+    "IntrexagonGraphCutData436",
+    "Trefoil.SpectatorTrackClearance",
+    "Trefoil.SpectatorHeightWindows",
+    "Trefoil.FourMarkedSmoothing",
+    "Trefoil.LocalizedSpectatorMarks",
+    "Trefoil.SpectatorIntersectionParameters",
+    "Trefoil.SpectatorSphereCuts",
+    "Trefoil.SpectatorBoundaryMarks",
+    "Trefoil.AccessiblePhysicalSmoothing",
+    "Trefoil.MarkedConnectorStraightening",
+    "Trefoil.SpectatorSmoothingMotion",
+    "IntrexagonFiniteRestoration436",
+    "IntrexagonUnavailableRestoration436",
+    "IntrexagonOrderedEvent436",
+    "Trefoil.SimultaneousGoodPlaneCuts",
+    "Trefoil.AnchoredLossResolution",
+    "Trefoil.AnchoredSecantSelection",
+    "Trefoil.PlanesThroughAnchor",
+    "RegularCutLevels",
+    "Trefoil.IsolatedGoodPlane",
+    "Trefoil.PrivateCutCrossing",
+    "Trefoil.PrivateSphereAtContact",
+    "Trefoil.PrivateReturnBand",
+    "SplitBandOriginalReturn",
+    "SplitBandMarkedContraction",
+    "Trefoil.MarkedCornerReturn",
+    "Trefoil.CornerFootSlide",
+    "IntrexagonSourceOrderedCuts436",
+    "IntrexagonPreparedEvent436",
+    "IntrexagonCenterSelection436",
+    "IntrexagonCenterPlanes436",
+    "Trefoil.ExposedPlaneAnchor",
+    "ManuscriptStatement"
+  ],
+  "verification_scope": "incremental against existing project objects",
+  "stages": [
+    {
+      "name": "build",
+      "command": [
+        "/workspace/scratch/4bf4d54cda61/lean_pass436/environment/toolchain/lean-4.36.0-linux/bin/lake",
+        "--no-ansi",
+        "--fail-fast",
+        "build",
+        "+IntrexagonNewApproachManuscript436:olean"
+      ],
+      "status": "passed",
+      "exit_code": 0,
+      "elapsed_seconds": 41.165,
+      "log_sha256": "bc4ac735bc77f83b674361a7b82f4aa9d5028768c23798c79d29a8a251acca21"
+    },
+    {
+      "name": "endpoint-and-dependency-audit",
+      "command": [
+        "/workspace/scratch/4bf4d54cda61/lean_pass436/environment/toolchain/lean-4.36.0-linux/bin/lake",
+        "env",
+        "lean",
+        "-s",
+        "65536",
+        "-Dbackward.isDefEq.respectTransparency=false",
+        "-Dbackward.isDefEq.respectTransparency.types=false",
+        "-Dbackward.isDefEq.respectTransparency.instanceSearchTypes=false",
+        "-Dbackward.defeqAttrib.useBackward=true",
+        "-Dbackward.whnf.reducibleClassField=true",
+        "-DmaxHeartbeats=800000",
+        "verification/IntrexagonNewApproachAudit.lean"
+      ],
+      "status": "passed",
+      "exit_code": 0,
+      "elapsed_seconds": 7.352,
+      "log_sha256": "af37512d9425a7944588584f6bc010a600eb4fb5db2df46fcb8ecad8bb8e7d68"
+    }
+  ],
+  "finished_utc": "2026-12-06T09:19:42.081266+00:00",
+  "changed_sources_during_run": [],
+  "missing_project_objects": [],
+  "compiled_closure_count": 390
+}

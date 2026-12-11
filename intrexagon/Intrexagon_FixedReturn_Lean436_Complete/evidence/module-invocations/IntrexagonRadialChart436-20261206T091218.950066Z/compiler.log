@@ -1,0 +1,12 @@
+IntrexagonRadialChart436.lean:43:45: error: unsolved goals
+v : Space
+nonzero : v ≠ 0
+j : Fin 3
+vj : v.ofLp j ≠ 0
+e : Equiv.Perm (Fin 3) := Equiv.swap 0 j
+Q : Fin 3 → StrongDual ℝ (EuclideanSpace ℝ (Fin 3)) := fun k => EuclideanSpace.proj (e k)
+ρ : Space →L[ℝ] ℝ := (v.ofLp j)⁻¹ • EuclideanSpace.proj j
+P : Space →L[ℝ] ℂ := ↑Complex.equivRealProdCLM.symm ∘SL ContinuousLinearMap.prod (Q 1) (Q 2)
+F : Space →L[ℝ] ℝ × ℂ := ρ.prod P
+injective : Function.Injective ⇑F
+⊢ 3 = 1 + Module.finrank ℝ ℂ

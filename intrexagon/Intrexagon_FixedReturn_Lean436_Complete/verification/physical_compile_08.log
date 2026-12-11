@@ -1,0 +1,19 @@
+COMMAND: ['/workspace/scratch/2b95c89360f4/work/fixed_return/environment/runtime/lean-4.36.0-linux/bin/lake', 'env', 'lean', '-s', '65536', '-Dbackward.isDefEq.respectTransparency=false', '-Dbackward.isDefEq.respectTransparency.types=false', '-Dbackward.isDefEq.respectTransparency.instanceSearchTypes=false', '-Dbackward.defeqAttrib.useBackward=true', '-Dbackward.whnf.reducibleClassField=true', '-DmaxHeartbeats=800000', 'Intrexagon/FixedReturn/PhysicalResolution.lean']
+Intrexagon/FixedReturn/PhysicalResolution.lean:451:10: error: Application type mismatch: The argument
+  atClip
+has type
+  ContinuousAt z ↑(clip d₀)
+but is expected to have type
+  ContinuousAt (fun s => ↑(clip s)) (?m.128 ?m.129)
+in the application
+  ContinuousAt.comp atClip
+Intrexagon/FixedReturn/PhysicalResolution.lean:464:14: error: Application type mismatch: The argument
+  fun v => v.1.2
+has type
+  (ℝ × ℝ) × ↑(Icc c e) → ℝ
+but is expected to have type
+  ℝ → ℝ
+in the application
+  @ContinuousAt.comp ℝ ℝ ℝ ?m.304 ?m.305 ?m.306 (fun s => z ↑(clip s)) ?m.307 fun v => v.1.2
+
+EXIT: 1

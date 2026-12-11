@@ -1,0 +1,11 @@
+{
+  "command": [
+    "/workspace/scratch/2b95c89360f4/work/fixed_return/environment/runtime/lean-4.36.0-linux/bin/lake",
+    "build",
+    "+Intrexagon.FixedReturn.OrderedMotion:olean"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 4.715205590999176,
+  "log": "/workspace/scratch/2b95c89360f4/work/fixed_return/evidence_round2/orderedmotion-04.log",
+  "source_sha256": "d5dc69e22bffeff4764186e6b84ac4b3ca27befebd16244800e7e79f11f4c859"
+}

@@ -1,0 +1,11 @@
+COMMAND: ['/workspace/scratch/2b95c89360f4/work/fixed_return/environment/runtime/lean-4.36.0-linux/bin/lake', 'env', 'lean', '-s', '65536', '-Dbackward.isDefEq.respectTransparency=false', '-Dbackward.isDefEq.respectTransparency.types=false', '-Dbackward.isDefEq.respectTransparency.instanceSearchTypes=false', '-Dbackward.defeqAttrib.useBackward=true', '-Dbackward.whnf.reducibleClassField=true', '-DmaxHeartbeats=800000', 'Intrexagon/FixedReturn/GraphFamilyMotion.lean']
+Intrexagon/FixedReturn/GraphFamilyMotion.lean:105:12: error(lean.unknownIdentifier): Unknown identifier `range_congr`
+Intrexagon/FixedReturn/GraphFamilyMotion.lean:115:8: error: invalid `▸` notation, expected result type of cast is 
+  AmbientIsotopicFixing (R ∪ {y | p y ≤ c ∨ e ≤ p y}) (range (F 0)) (range (F 1))
+however, the equality 
+  equal
+of type 
+  P 0 = P 1
+does not contain the expected result type on either the left or the right hand side
+
+EXIT: 1

@@ -1,0 +1,11 @@
+import Intrexagon.FixedReturn.Restoration
+
+#print axioms Trefoil.FixedReturn.AnchoredGoodCut.strict_endpoint
+#print axioms Trefoil.FixedReturn.original_interval_misses_regular_return
+#print axioms Trefoil.FixedReturn.halfspace_cut_graph_track_clear
+#print axioms Trefoil.FixedReturn.restore_halfspace_cut
+#print axioms Trefoil.FixedReturn.restore_halfspace_cut_relative
+#print axioms Trefoil.FixedReturn.unavailable_interval_graph_track_clear
+#print axioms Trefoil.FixedReturn.restore_unavailable_cut_relative
+
+#print Trefoil.FixedReturn.restore_unavailable_cut_relative

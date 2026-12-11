@@ -1,0 +1,57 @@
+⚠ [5203/5583] Replayed TrexagonCompat
+warning: TrexagonCompat.lean: imports `Mathlib.Analysis.Analytic.Order` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: TrexagonCompat.lean: imports `Mathlib.Analysis.Calculus.FDeriv.Analytic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: TrexagonCompat.lean: imports `Mathlib.Analysis.Calculus.Deriv.Inv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: TrexagonCompat.lean: imports `Mathlib.Analysis.Calculus.Deriv.Mul` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: TrexagonCompat.lean: imports `Mathlib.Analysis.Calculus.Deriv.Comp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: TrexagonCompat.lean: imports `Mathlib.Analysis.Calculus.Deriv.Slope` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: TrexagonCompat.lean: imports `Mathlib.Analysis.InnerProductSpace.Calculus` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: TrexagonCompat.lean: imports `Mathlib.Topology.MetricSpace.HausdorffDistance` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5204/5583] Ran TrexagonCompat:irArts
+warning: TrexagonCompat.lean: imports `Mathlib.Analysis.Analytic.Order` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: TrexagonCompat.lean: imports `Mathlib.Analysis.Calculus.FDeriv.Analytic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: TrexagonCompat.lean: imports `Mathlib.Analysis.Calculus.Deriv.Inv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: TrexagonCompat.lean: imports `Mathlib.Analysis.Calculus.Deriv.Mul` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: TrexagonCompat.lean: imports `Mathlib.Analysis.Calculus.Deriv.Comp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: TrexagonCompat.lean: imports `Mathlib.Analysis.Calculus.Deriv.Slope` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: TrexagonCompat.lean: imports `Mathlib.Analysis.InnerProductSpace.Calculus` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: TrexagonCompat.lean: imports `Mathlib.Topology.MetricSpace.HausdorffDistance` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6692/6696] Replayed Trefoil.Statement
+warning: Trefoil/Statement.lean: imports `Mathlib.Analysis.InnerProductSpace.PiL2` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Trefoil/Statement.lean: imports `Mathlib.Analysis.Analytic.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Trefoil/Statement.lean: imports `Mathlib.Analysis.Calculus.Deriv.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Trefoil/Statement.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Trefoil/Statement.lean: imports `Mathlib.Topology.Homeomorph.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Trefoil/Statement.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Trefoil/Statement.lean:76:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [6693/6696] Ran Trefoil.Statement:irArts
+warning: Trefoil/Statement.lean: imports `Mathlib.Analysis.InnerProductSpace.PiL2` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Trefoil/Statement.lean: imports `Mathlib.Analysis.Analytic.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Trefoil/Statement.lean: imports `Mathlib.Analysis.Calculus.Deriv.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Trefoil/Statement.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Trefoil/Statement.lean: imports `Mathlib.Topology.Homeomorph.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Trefoil/Statement.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6694/6696] Replayed Intrexagon.FixedReturn.AdvancingChord
+warning: Intrexagon/FixedReturn/AdvancingChord.lean: imports `Mathlib.Analysis.Calculus.DSlope` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Intrexagon/FixedReturn/AdvancingChord.lean: imports `Mathlib.Topology.Order.OrderClosed` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6695/6696] Ran Intrexagon.FixedReturn.AdvancingChord:irArts
+warning: Intrexagon/FixedReturn/AdvancingChord.lean: imports `Mathlib.Analysis.Calculus.DSlope` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Intrexagon/FixedReturn/AdvancingChord.lean: imports `Mathlib.Topology.Order.OrderClosed` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6696/6696] Built Intrexagon.FixedReturn.HeightGraph (2.4s)
+warning: Intrexagon/FixedReturn/HeightGraph.lean: imports `Mathlib.Analysis.Calculus.Deriv.Inverse` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Intrexagon/FixedReturn/HeightGraph.lean: imports `Mathlib.Topology.Homeomorph.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Intrexagon/FixedReturn/HeightGraph.lean: imports `Mathlib.Topology.Order.IntermediateValue` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Intrexagon/FixedReturn/HeightGraph.lean: imports `Mathlib.Topology.Order.ProjIcc` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Intrexagon/FixedReturn/HeightGraph.lean:196:5: Variable name `ce` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ce
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Build completed successfully (6696 jobs).

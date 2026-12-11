@@ -1,0 +1,22 @@
+IntrexagonSpectatorClearance436.lean:42:26: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  1 • ?b
+in the target expression
+  x • d = (1 - 0) • d + 0
+
+case inl
+E : Type u_1
+inst✝¹ : NormedAddCommGroup E
+inst✝ : NormedSpace ℝ E
+d : E
+nonzero : d ≠ 0
+x : ℝ
+before_terminal : x < 1
+T : Set E
+later_hits : ∀ (z : ℝ), z • d ∈ T → x < z
+r : ℝ
+hr : r ∈ Icc 0 1
+Y : E
+hY : Y ∈ T
+hit : x • d = (1 - 0) • d + 0
+zero : 0 = r
+⊢ 0 < r

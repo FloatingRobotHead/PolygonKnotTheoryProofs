@@ -1,0 +1,82 @@
+IntrexagonLocalBuffers436.lean:290:18: error: don't know how to synthesize implicit argument `R`
+  @corner_subset_triangle ?m.107 ?m.108 ?m.109 m' n' hm' hn'
+context:
+K : AnalyticKnot
+a l r b v w m n m' n' : ℝ
+G : GoodCut K
+P : Space
+cut : OriginalArcCut K a l r b G
+noHex : ¬HasTrefoilHexagon K
+hv : v ∈ Ioo 0 1
+hw : w ∈ Ioo 0 1
+pl : P = edge (K.curve l) (K.curve r) v
+pa : P = edge (K.curve a) (K.curve b) w
+hm : m ∈ Ioo 0 1
+hn : n ∈ Ioo 0 1
+hm' : m' ∈ Ioo 0 1
+hn' : n' ∈ Ioo 0 1
+J : Set Space
+spectators : Disjoint (AlignedCut.sweep (K.curve b) (originalArc K r b ∪ triangleDisk P (K.curve b) (K.curve r))) J
+⊢ Space
+IntrexagonLocalBuffers436.lean:290:18: error: don't know how to synthesize implicit argument `B`
+  @corner_subset_triangle ?m.107 ?m.108 ?m.109 m' n' hm' hn'
+context:
+K : AnalyticKnot
+a l r b v w m n m' n' : ℝ
+G : GoodCut K
+P : Space
+cut : OriginalArcCut K a l r b G
+noHex : ¬HasTrefoilHexagon K
+hv : v ∈ Ioo 0 1
+hw : w ∈ Ioo 0 1
+pl : P = edge (K.curve l) (K.curve r) v
+pa : P = edge (K.curve a) (K.curve b) w
+hm : m ∈ Ioo 0 1
+hn : n ∈ Ioo 0 1
+hm' : m' ∈ Ioo 0 1
+hn' : n' ∈ Ioo 0 1
+J : Set Space
+spectators : Disjoint (AlignedCut.sweep (K.curve b) (originalArc K r b ∪ triangleDisk P (K.curve b) (K.curve r))) J
+⊢ Space
+IntrexagonLocalBuffers436.lean:290:18: error: don't know how to synthesize implicit argument `P`
+  @corner_subset_triangle ?m.107 ?m.108 ?m.109 m' n' hm' hn'
+context:
+K : AnalyticKnot
+a l r b v w m n m' n' : ℝ
+G : GoodCut K
+P : Space
+cut : OriginalArcCut K a l r b G
+noHex : ¬HasTrefoilHexagon K
+hv : v ∈ Ioo 0 1
+hw : w ∈ Ioo 0 1
+pl : P = edge (K.curve l) (K.curve r) v
+pa : P = edge (K.curve a) (K.curve b) w
+hm : m ∈ Ioo 0 1
+hn : n ∈ Ioo 0 1
+hm' : m' ∈ Ioo 0 1
+hn' : n' ∈ Ioo 0 1
+J : Set Space
+spectators : Disjoint (AlignedCut.sweep (K.curve b) (originalArc K r b ∪ triangleDisk P (K.curve b) (K.curve r))) J
+⊢ Space
+IntrexagonLocalBuffers436.lean:290:7: error: failed to infer `have` declaration type
+IntrexagonLocalBuffers436.lean:288:75: error: unsolved goals
+K : AnalyticKnot
+a l r b v w m n m' n' : ℝ
+G : GoodCut K
+P : Space
+cut : OriginalArcCut K a l r b G
+noHex : ¬HasTrefoilHexagon K
+hv : v ∈ Ioo 0 1
+hw : w ∈ Ioo 0 1
+pl : P = edge (K.curve l) (K.curve r) v
+pa : P = edge (K.curve a) (K.curve b) w
+hm : m ∈ Ioo 0 1
+hn : n ∈ Ioo 0 1
+hm' : m' ∈ Ioo 0 1
+hn' : n' ∈ Ioo 0 1
+J : Set Space
+spectators : Disjoint (AlignedCut.sweep (K.curve b) (originalArc K r b ∪ triangleDisk P (K.curve b) (K.curve r))) J
+⊢ Disjoint (AlignedCut.sweep (K.curve b) (asymmetricCorner P (K.curve b) (K.curve r) m' n' '' Icc (-1) 1))
+      (originalArc K a l ∪ (asymmetricCorner P (K.curve a) (K.curve l) m n '' Icc (-1) 1 ∪ J)) ∧
+    Disjoint (AlignedCut.sweep (K.curve b) (originalArc K r b))
+      (asymmetricCorner P (K.curve a) (K.curve l) m n '' Icc (-1) 1 ∪ J)

@@ -1,0 +1,6 @@
+["git", "init", "-q"]
+["git", "remote", "add", "origin", "https://github.com/leanprover-community/import-graph"]
+["git", "fetch", "--depth", "1", "origin", "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0"]
+From https://github.com/leanprover-community/import-graph
+ * branch            8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0 -> FETCH_HEAD
+["git", "checkout", "--detach", "-q", "FETCH_HEAD"]

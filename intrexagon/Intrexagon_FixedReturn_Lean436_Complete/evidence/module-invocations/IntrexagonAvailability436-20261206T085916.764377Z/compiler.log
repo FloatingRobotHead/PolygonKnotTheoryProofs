@@ -1,0 +1,53 @@
+IntrexagonAvailability436.lean:198:35: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+IntrexagonAvailability436.lean:198:35: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+IntrexagonAvailability436.lean:307:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  deriv (f / g) s
+in the target expression
+  deriv (fun s => f s / g s) s = 0
+
+f g : ℝ → ℝ
+a b x : ℝ
+af : AnalyticOnNhd ℝ f (Icc a b)
+ag : AnalyticOnNhd ℝ g (Icc a b)
+hx : x ∈ Ioo a b
+gx : g x ≠ 0
+flat : ∀ s ∈ Icc a b, deriv f s * g s - f s * deriv g s = 0
+xc : x ∈ Icc a b
+c : ℝ := f x / g x
+analyticRatio : AnalyticAt ℝ (fun s => f s / g s) x
+s : ℝ
+hs : s ∈ Ioo a b
+nz : g s ≠ 0
+⊢ deriv (fun s => f s / g s) s = 0
+IntrexagonAvailability436.lean:401:76: error: Invalid field notation: Identifier or numeral expected
+IntrexagonAvailability436.lean:401:11: error: Tactic `rcases` failed: `x✝ : ?m.841` is not an inductive datatype
+IntrexagonAvailability436.lean:417:2: error: ring failed, ring expressions not equal
+f : ℝ → ℂ
+a b : ℝ
+p : ℂ
+ab : a < b
+af : AnalyticOnNhd ℝ f (Icc a b)
+avoid : ∀ s ∈ Icc a b, f s ≠ p
+inside : p ∈ interior ((convexHull ℝ) (f '' Icc a b))
+R : ℝ → ℝ := ⋯
+I : ℝ → ℝ := ⋯
+ar : AnalyticOnNhd ℝ R (Icc a b)
+ai : AnalyticOnNhd ℝ I (Icc a b)
+dr : ∀ s ∈ Icc a b, deriv R s = (deriv f s).re
+di : ∀ s ∈ Icc a b, deriv I s = (deriv f s).im
+W : ℝ → ℝ := ⋯
+aw : AnalyticOnNhd ℝ W (Icc a b)
+notFlat : ¬∀ s ∈ Icc a b, W s = 0
+finiteW : {s | s ∈ Icc a b ∧ W s = 0}.Finite
+s : ℝ
+hs : s ∈ {s | s ∈ Icc a b ∧ ¬LinearIndependent ℝ ![f s - p, deriv f s]}
+nonzero : ¬W s = 0
+zero : (f s - p).re * (deriv f s).im - (f s - p).im * (deriv f s).re = 0
+⊢ (deriv f s).re * (f s).im - (deriv f s).re * p.im - (deriv f s).re * (f s - p).im - (f s).re * (deriv f s).im +
+        p.re * (deriv f s).im +
+      (deriv f s).im * (f s - p).re =
+    0

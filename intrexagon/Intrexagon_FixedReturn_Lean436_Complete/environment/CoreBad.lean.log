@@ -1,0 +1,6 @@
+/workspace/scratch/2b95c89360f4/work/fixed_return/environment/CoreBad.lean:2:50: error: Type mismatch
+  True.intro
+has type
+  True
+but is expected to have type
+  False

@@ -1,0 +1,5 @@
+'Intrexagon.ReversedChords.hexagon_of_two_reversed_chords' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Intrexagon.ContactOrder.available_contacts_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Intrexagon.ContactOrder.available_iff_hull_at_regular_return' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
