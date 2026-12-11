@@ -1,5 +1,7 @@
 # Intrexagon theorem
 
-Every nontrivial regular real-analytic knot $K:\mathbb{R}/\mathbb{Z}\to\mathbb{R}^3$ has six distinct points, in their cyclic order on $K$, whose consecutive straight segments form an embedded trefoil or its mirror.
+Every nontrivial regular real-analytic knot K: ℝ/ℤ → ℝ³ has six distinct points, in their cyclic order on K, whose consecutive straight segments form an embedded trefoil or its mirror.
 
-[Hand proof](https://github.com/FloatingRobotHead/PolygonKnotTheoryProofs/raw/refs/heads/main/intrexagon/Hand%20proof.pdf) · [Lean proof](https://github.com/FloatingRobotHead/PolygonKnotTheoryProofs/raw/refs/heads/main/intrexagon/Lean%20proof.zip)
+**Recorded verification:** Compiled and checked with Lean 4.36.0. The saved build and recursive dependency and axiom audit passed, permitting only propext, Classical.choice, and Quot.sound. No separate independent kernel check is recorded for this release. The verification logs are included in the Lean proof download.
+
+[Hand proof](https://github.com/FloatingRobotHead/PolygonKnotTheoryProofs/raw/refs/heads/main/intrexagon/Hand%20Proof.pdf) · [Lean proof](https://github.com/FloatingRobotHead/PolygonKnotTheoryProofs/raw/refs/heads/main/intrexagon/Lean%20Proof.zip)
